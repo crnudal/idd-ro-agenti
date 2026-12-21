@@ -1,0 +1,801 @@
+PROIECT ASF – NORMĂ PRIVIND DISTRIBUȚIA DE ASIGURĂRI (17.12.2026)
+Extras text: Capitolele I–II: dispoziții generale, definiții, categorii de intermediari, autorizare, avizare, înregistrare (art. 1–15)
+Sursa: ASF_2026-12_Proiect_Norma_distributia_de_asigurari_abroga_N22-2021.pdf, extragere automată de text; tabelele din anexe pot fi deformate. Proiectul nu este în vigoare.
+
+CAPITOLUL I
+Dispoziții generale
+Articolul 1 Obiectul normei
+Prezenta normă reglementează:
+a) tipurile de intermediari de asigurări, reasigurări și asigurări auxiliare și încadrarea acestora în
+categorii, intermediari principali și secundari;
+b) raporturile juridice dintre distribuitorii de asigurări și/sau reasigurări, denumiți în continuare
+distribuitori, și canalele proprii de distribuție ale acestora, după caz;
+c) procesul de înregistrare care cuprinde:
+(i) sistemul de înregistrare;
+(ii) înregistrarea tipurilor de intermediari principali de către A.S.F.: persoanele juridice autorizate,
+denumite companii de brokeraj și agenți generali de management, și persoanele juridice avizate,
+instituțiile de credit și firmele de investiții;
+(iii) înregistrarea intermediarilor secundari de către societăți și intermediarii principali;
+(iv) înregistrarea sucursalelor intermediarilor de asigurări din state terțe aderente la Codurile de
+liberalizare privind circulația capitalului și tranzacțiile invizibile ale Organizației pentru Cooperare
+și Dezvoltare Economică, denumite în continuare Codurile OCDE;
+d) avizarea intermediarilor principali în calitate de creatori de produse de asigurare în asociere cu
+asigurătorii;
+e) procesul de supraveghere și monitorizare permanentă de către A.S.F. a activității de distribuție
+desfășurate de către distribuitori, inclusiv a respectării regulilor de conduită;
+f) următoarele cerințe:
+(i) privind menținerea înregistrării;
+(ii) organizatorice și de raportare;
+(iii) privind fuziunea și divizarea companiilor de brokeraj și a agenților generali de management;
+(iv) privind informarea și conduita în desfășurarea activității de distribuție;
+g) dreptul de stabilire și libertatea de a presta servicii pe teritoriul statelor membre pentru
+intermediarii principali și secundari;
+h) dreptul de stabilire și libertatea de a presta servicii pe teritoriul României pentru intermediarii de
+asigurări, reasigurări și asigurări auxiliare autorizați și/sau înregistrați într-un stat membru, precum
+și colaborarea acestora cu societățile și intermediarii principali și secundari;
+
+i) condițiile de autorizare pentru desfășurarea activității de distribuție de asigurări a sucursalelor
+intermediarilor din state terțe aderente la Codurile OCDE în România, condițiile de desfășurare a
+activității, de raportare și publicare, colaborarea acestora cu societățile și alți intermediari, precum
+și retragerea autorizației acordate;
+j) colaborarea societăților care desfășoară activitate de distribuție pe teritoriul României în baza
+libertății de a presta servicii și a dreptului de stabilire cu intermediarii principali și secundari, după
+caz;
+k) cerințe suplimentare pentru activitățile de distribuție de produse de asigurare cu componentă
+investițională;
+l) informațiile pe care distribuitorii le furnizează persoanelor fizice și juridice, în calitatea lor de
+clienți sau potențiali clienți;
+m) activitatea de comercializare electronică de asigurări.
+Articolul 2 Definiții
+(1) Termenii și expresiile utilizate în prezenta normă au semnificațiile prevăzute în Legea nr. 236/2018
+privind distribuția de asigurări, cu completările ulterioare, Legea nr. 237/2015 privind autorizarea și
+supravegherea activității de asigurare și reasigurare, cu modificările și completările ulterioare, precum
+și următoarele semnificații:
+1. agent exclusiv – persoană fizică, indiferent de regimul fiscal în vigoare, alta decât angajatul unei
+societăți sau al unui agent general de management, ori persoană juridică, încadrată în categoria
+intermediarilor secundari, care, în conformitate cu art. 8 alin. (4) din Legea nr. 236/2018, distribuie
+exclusiv produse ale unei societăți sau ale mai multor societăți care fac parte din același grup, în numele
+și sub deplina răspundere a acesteia/acestora ori a unui agent general de management, în limitele
+mandatului acordat acestuia de către societatea/societățile respective;
+2. agent auxiliar – persoană fizică, indiferent de regimul fiscal în vigoare, sau persoană juridică,
+încadrată în categoria intermediarilor de asigurări auxiliare definiți la art. 3 alin. (1) pct. 12 din Legea
+nr. 236/2018, care, în conformitate cu art. 8 alin. (4) din aceeași lege, desfășoară activități de distribuție
+în mod auxiliar în numele și sub deplina răspundere a unei societăți ori a mai multor societăți sau a
+unui agent general de management, în limitele mandatului acordat acestuia de către
+societatea/societățile respective;
+3. agent general de management – intermediar principal, persoană juridică română, autorizată conform
+prevederilor Legii nr. 236/2018 și ale prezentei norme, care, în baza unui mandat scris acordat de unul
+sau mai mulți asigurători din România sau din alte state membre, acționează în numele și pe seama
+acestora;
+4. asistent -persoană fizică, indiferent de regimul fiscal în vigoare, sau persoană juridică, încadrată în
+categoria intermediarilor secundari, care, în conformitate cu prevederile art. 8 alin. (4) din Legea nr.
+236/2018, acționează pentru și în numele intermediarului principal de la art. 3 alin (1) lit a)-c) pentru
+care desfășoară activități de distribuție;
+5. asistent auxiliar - persoană fizică, indiferent de regimul fiscal în vigoare, sau persoană juridică,
+încadrată în categoria intermediarilor de asigurări auxiliare definiți la art. 3 alin. (1) pct. 12 din Legea
+nr. 236/2018, care, în conformitate cu prevederile art. 8 alin. (4) din Legea nr. 236/2018, acționează
+pentru și în numele intermediarului principal de la art. 3 alin (1) lit a)-c) pentru care desfășoară
+activități de distribuție în mod auxiliar;
+6. cod LEI - codul privind identificatorul persoanei juridice, care reprezintă un cod alfanumeric de 20
+de caractere, bazat pe standardul ISO 17442, alocat intermediarilor principali de către o unitate
+operațională locală acreditată de Comitetul de Reglementare și Supraveghere, modalitatea de obținere
+a acestuia fiind publicată pe site-ul A.S.F.;
+
+7. comercializare electronică - activitatea de distribuție efectuată la distanță prin utilizarea mediului
+on-line sau prin utilizarea altor mijloace, indiferent de dispozitivul de accesare a acestora, respectiv
+unități de procesare fixe sau mobile;
+8. companie de brokeraj - intermediar principal, persoană juridică română, autorizată conform
+prevederilor Legii nr. 236/2018 și ale prezentei norme, care:
+a) în cadrul activității principale, în conformitate cu prevederile art. 12 alin. (6) lit. b) pct. (ii) din
+Legea nr. 236/2018, reprezintă interesele clienților pentru care desfășoară activitate de distribuție,
+care constă în: oferirea de consultanță clienților săi sau potențialilor clienți, propunerea de contracte
+de asigurare și/sau reasigurare, negocierea cu societățile în vederea obținerii și încheierii celor mai
+potrivite contracte de asigurare și/sau reasigurare pentru clienți, acordarea asistenței pentru
+gestionarea și derularea acestora, în special în cazul unei solicitări de despăgubiri, cum ar fi
+instrumentare de daune în serviciul/beneficiul clienților;
+b) în cadrul activităților secundare, poate efectua și activitățile prevăzute la art. 22 alin. (1) și
+activitatea de creare de produse de asigurare, în condițiile art. 25 și 26;
+9. conducere executivă:
+a) în cazul companiilor de brokeraj și al agenților generali de management, persoana fizică sau
+persoanele fizice, care, potrivit actelor constitutive și/sau hotărârilor organelor statutare ale
+companiei, este împuternicită/sunt împuternicite să conducă și să coordoneze activitatea curentă,
+precum și învestită/învestite cu competența de a angaja răspunderea companiei; în cazul
+indisponibilității sau vacantării postului, înlocuitorul de drept este administratorul, conform
+prevederilor art. 40 alin. (20);
+b) în cazul instituțiilor de credit sau al firmelor de investiții, intermediari principali, persoana fizică
+sau persoanele fizice desemnată/desemnate cu atribuții de conducere și/sau administrare a
+departamentului de distribuție; conducerea executivă este numită de către conducerea instituției de
+credit sau firmei de investiții, la nivelul sediului principal;
+c) în cazul intermediarilor secundari persoane juridice, persoana sau persoanele fizice
+desemnată/desemnate cu atribuții de conducere și/sau administrare a activității de distribuție sau, în
+situația în care activitatea de distribuție este desfășurată de o singură persoană, aceasta deține și
+atribuții de administrare a activității de distribuție;
+10. conduită - reguli de desfășurare a activității distribuitorilor, pentru asigurarea unui tratament corect
+față de clienți și evitarea practicilor incorecte, neloiale, frauduloase sau abuzive;
+11. furnizor de software - persoană juridică sau fizică autorizată, furnizoare de soluții informatice, care
+deține expertiză în domenii specializate, cu respectarea legislației specifice aplicabile;
+12. intermediar exceptat - persoană fizică, indiferent de regimul fiscal în vigoare, sau persoană juridică,
+încadrată ca intermediar de asigurări auxiliare, care este exceptată de la obligația de înregistrare în
+registrul A.S.F., dacă îndeplinește condițiile prevăzute la art. 2 alin. (1) din Legea nr. 236/2018;
+13. mandat de brokeraj - contractul dintre un client persoană fizică sau juridică și compania de brokeraj,
+împuternicirea sau un alt tip de acord, prin care clientul încredințează acesteia reprezentarea intereselor
+sale privind obținerea și negocierea ofertelor în vederea încheierii contractelor de asigurare și/sau de
+reasigurare, acordarea de asistență înainte și pe durata gestionării contractelor, în special în cazul unei
+solicitări de despăgubiri; documentele încheiate pot fi cu titlu oneros, în cazul în care părțile stabilesc
+astfel;
+14. mandat de intermediere - contractul dintre un client persoană fizică sau juridică și instituția de
+credit sau firma de investiții în calitate de intermediar principal, împuternicirea sau un alt tip de acord,
+prin care clientul încredințează acesteia reprezentarea intereselor sale privind obținerea și negocierea
+ofertelor în vederea încheierii contractelor de asigurare, acordarea de asistență înainte și pe durata
+
+gestionării contractelor, în special în cazul unei solicitări de despăgubiri; documentele încheiate pot fi
+cu titlu oneros, în cazul în care părțile stabilesc astfel;
+15. mandatar -
+a) persoana fizică din statul membru în care intermediarii sau intermediarii de asigurări auxiliare își
+stabilesc o sucursală, în baza dreptului de stabilire, care are competența de a-i reprezenta și angaja
+în relațiile cu terții și cu autoritatea națională competentă, precum și cu alte instituții și autorități din
+statul membru respectiv;
+b) persoana fizică rezidentă în România, împuternicită de către intermediarul din statul terț aderent
+OCDE care are competența de a reprezenta sucursala în relațiile cu terții, cu A.S.F., cu alte instituții
+și autorități;
+16. mediu on-line - mijloc prin care activitatea prestată se realizează în timp real prin intermediul unei
+rețele de acces informatic la distanță, preponderent prin servicii web/internet;
+17. mijloace de comercializare electronică - totalitatea elementelor prin care distribuitorii
+comercializează electronic contracte de asigurare;
+18. multiagent – persoană fizică, indiferent de regimul fiscal în vigoare, alta decât angajatul unei
+societăți sau al unui agent general de management, ori persoană juridică, încadrată în categoria
+intermediarilor secundari, care, în conformitate cu art. 8 alin. (4) și art. 12 alin. (6) lit. b) pct. (ii) din
+Legea nr. 236/2018, în condițiile art. 10 și ale art. 64 alin. (1), poate distribui produse ale mai multor
+societăți de asigurare, în numele și sub deplina răspundere a acestora ori a unui agent general de
+management, în limitele mandatului acordat acestuia de către una sau mai multe societăți;
+19. notă de acoperire – document cu caracter provizoriu, emis și semnat de brokerul de asigurare, în
+baza mandatului sau a împuternicirii acordate de asigurător, prin care se atestă realizarea acordului de
+voință a părților prinîncheierea contractului de asigurare și se garantează acoperirea riscului asigurat
+pentru o perioadă determinată menționată în acest document și care:
+a) conține date referitoare la identitatea asiguratului și a contractantului/clientului, descrierea
+riscului asigurat, prima de asigurare, suma asigurată, perioada de valabilitate a acoperirii și data de
+la care aceasta produce efecte;
+b) produce efecte în condițiile și în limitele mandatului sau ale împuternicirii acordate brokerului de
+către asigurător;
+c) își încetează de drept efectele la împlinirea termenului de valabilitate de maximum 30 de zile
+calendaristice sau la data emiterii poliței de asigurare, oricare dintre aceste termene intervine primul;
+nota de acoperire nu ține loc de poliță de asigurare pe termen nedeterminat și nu poate fi prelungită
+tacit; dacă polița de asigurare nu este emisă în interiorul termenului de valabilitate al notei de acoperire,
+acoperirea riscului încetează automat la expirarea acestui termen, fără nicio formalitate prealabilă, iar
+obligația de emitere a poliței subzistă în sarcina asigurătorului conform acordului initial.
+20. risc de conduită - riscul care provine din desfășurarea activităților societăților și/sau intermediarilor
+într-un mod care nu asigură un tratament corect și echitabil clienților;
+21. soluții informatice - aplicații on-line sau pe terminale mobile destinate comercializării electronice,
+dezvoltate ori utilizate de distribuitori, individual sau în cadrul unui proces care implică soluții
+informatice distincte ale distribuitorilor participanți;
+22. rețea proprie de distribuție gestionată de agentul general de management – ansamblul
+intermediarilor secundari care acționează în numele și sub deplina răspundere a agentului general de
+management, în limitele mandatului acordat acestuia de către asigurători, precum și al angajaților săi
+implicați în activitatea de distribuție;
+(2) Termenii consumator și client au semnificațiile prevăzute la art. 1 alin. (3) din Legea nr. 236/2018,
+atât în cuprinsul prezentei norme, cât și al actelor sau regulamentelor delegate, standardelor tehnice de
+
+reglementare, celor de aplicare, actelor de punere în aplicare și altor acte emise de Comisia Europeană
+sau de Consiliul și Parlamentul European, cu aplicabilitate directă în statele membre.
+(3) Prin comercializarea electronică prevăzută la alin. (1) pct. 7 se pot realiza, cu respectarea
+prevederilor art. 15 din Legea nr. 236/2018, și următoarele activități:
+a) promovarea, simularea, înregistrarea, centralizarea, retransmiterea, procesarea sau stocarea
+cererilor de ofertă privind contractele de asigurare, finalizate ori nu prin încheierea acestora;
+b) emiterea, prin mijloace de comercializare electronică, a unor documente de încasare;
+c) emiterea și/sau modificarea contractelor de asigurare ca urmare a unei solicitări transmise prin
+orice mijloace de comercializare electronică.
+(4) Prin utilizarea soluțiilor informatice prevăzute la alin. (1) pct. 21 se pot realiza următoarele:
+a) prezentarea produselor proprii ale creatorilor de produse de asigurare;
+b) plasarea cererilor de ofertă;
+c) efectuarea comenzilor contractelor de asigurare;
+d) emiterea contractelor de asigurare.
+(5) În sensul definiției prevăzute la art. 3 alin. (1) pct. 12 din Legea nr. 236/2018, agenții auxiliari
+și/sau asistenții auxiliari distribuie numai produse de asigurare care sunt complementare bunurilor sau
+serviciilor proprii, conform obiectelor lor de activitate, iar în situația în care acestea includ riscurile
+din asigurările de viață și/sau de răspundere civilă, acestea pot fi oferite numai împreună cu bunul sau
+serviciul oferit ca parte a activității lor profesionale principale. Agenții auxiliari exclusivi distribuie
+exclusiv produse ale unei societăți sau ale mai multor societăți care fac parte din același grup;
+multiagenții auxiliari dobândesc, prin avizare și înregistrare în condițiile art. 10, dreptul de a distribui
+produse ale mai multor societăți, cu respectarea cerințelor specifice activității auxiliare.
+(6) Instituțiile de credit și firmele de investiții, avizate de A.S.F. în calitate de intermediari principali
+conform art. 3 alin. (1) pct. 15 din Legea nr. 236/2018, desfășoară activități de distribuție în numele
+clienților, similar companiilor de brokeraj, așa cum sunt acestea menționate la alin. (1) pct. 8 lit. a).
+(7) În sensul prezentei norme, acronimele de mai jos au următoarele semnificații:
+1. A.S.F. - Autoritatea de Supraveghere Financiară;
+2. BNR - Banca Națională a României.
+(8) În cuprinsul prezentei norme, actele normative prevăzute în continuare sunt menționate utilizând
+următoarele denumiri abreviate:
+1. O.U.G. nr. 44/2008 - Ordonanța de urgență a Guvernului nr. 44/2008 privind desfășurarea
+activităților economice de către persoanele fizice autorizate, întreprinderile individuale și
+întreprinderile familiale, aprobată cu modificări și completări prin Legea nr. 182/2016;
+2. Legea nr. 237/2015 - Legea nr. 237/2015 privind autorizarea și supravegherea activității de asigurare
+și reasigurare, cu modificările și completările ulterioare;
+3. Legea nr. 236/2018 - Legea nr. 236/2018 privind distribuția de asigurări, cu completările ulterioare;
+4. Regulamentul 2017/1.469 - Regulamentul de punere în aplicare (UE) 2017/1.469 al Comisiei din
+11 august 2017 de stabilire a unui format standard de prezentare a documentului de informare privind
+produsul de asigurare (PID);
+5. Regulamentul 2014/1.286 - Regulamentul (UE) nr. 1.286/2014 al Parlamentului European și al
+Consiliului din 26 noiembrie 2014 privind documentele cu informații esențiale referitoare la produsele
+de investiții individuale structurate și bazate pe asigurări (PRIIP);
+6. Regulamentul 2017/2.358 - Regulamentul delegat (UE) 2017/2.358 al Comisiei din 21 septembrie
+2017 de completare a Directivei (UE) 2016/97 a Parlamentului European și a Consiliului în ceea ce
+
+privește cerințele de supraveghere și de guvernanță a produselor, aplicabile societăților de asigurare și
+distribuitorilor de asigurări;
+7. Regulamentul 2017/2.359 - Regulament delegat (UE) 2017/2.359 al Comisiei din 21 septembrie
+2017 de completare a Directivei (UE) 2016/97 a Parlamentului European și a Consiliului în ceea ce
+privește cerințele de informare și normele de conduită profesională aplicabile distribuției de produse
+de investiții bazate pe asigurări;
+8. Regulamentul 2019/1.935 - Regulament delegat (UE) 2019/1.935 al Comisiei din 13.05.2019 de
+modificare a Directivei (UE) 2016/97 a Parlamentului European și a Consiliului în ceea ce privește
+standardele tehnice de reglementare care adaptează valorile de bază în euro pentru asigurarea de
+răspundere civilă profesională și pentru capacitatea financiară a intermediarilor de asigurări și
+reasigurări.
+(9) În sensul prezentei norme, Decizia EIOPA-BoS/18-340 reprezintă Decizia Consiliului
+Supraveghetorilor EIOPA din 28 septembrie 2018 referitoare la cooperarea dintre autoritățile
+competente din statele membre cu privire la Directiva (UE) 2016/97 a Parlamentului European și a
+Consiliului din 20 ianuarie 2016 privind distribuția de asigurări, astfel cum a fost modificată prin
+Decizia EIOPA-BoS-24/339.
+Articolul 3 Categorii de intermediari și raporturi juridice
+(1) Din categoria intermediarilor principali fac parte următoarele tipuri de intermediari:
+a) companiile de brokeraj;
+b) instituțiile de credit;
+c) firmele de investiții;
+d) agenții generali de management.
+(2) Din categoria intermediarilor secundari fac parte următoarele tipuri de intermediari, persoane fizice
+sau juridice:
+a) agenții exclusivi;
+b) multiagenții;
+c) agenții auxiliari, care se clasifică în:
+(i) agenți auxiliari exclusivi de asigurare, atunci când distribuie produse ale unei societăți sau ale mai
+multor societăți care fac parte din același grup; și
+(ii) multiagenți auxiliari de asigurare, atunci când distribuie produse ale mai multor societăți;
+d) asistenții;
+e) asistenții auxiliari.
+(3) Instituțiile de credit și firmele de investiții care desfășoară activitate de distribuție în calitate de
+intermediari secundari se încadrează în categoria multiagenților.
+(4) Raporturile juridice ale societăților cu intermediarii prevăzuți la alin. (1) lit. a) – c) și alin. (2) sunt
+reprezentate astfel:
+a) canalele de distribuție independente, reprezentate de companiile de brokeraj, instituțiile de credit
+și firmele de investiții care:
+(i) acționează în interesul clienților proprii;
+(ii) pot încasa prime de asigurare și, în cazul companiilor de brokeraj, pot emite note de acoperire,
+în numele și în contul asigurătorului, în condițiile mandatului sau ale împuternicirii acordate de
+acesta;
+(iii) distribuie produse de reasigurare, conform împuternicirii primite de la reasigurători;
+
+b) canalele de distribuție proprii, reprezentate de intermediarii secundari, persoane fizice și juridice,
+prevăzuți la alin. (2) lit. a) - c), care desfășoară activitatea sub deplina răspundere a societăților și:
+(i) acționează numai în numele și pe răspunderea societăților;
+(ii) conform prevederilor legale și prevederilor contractelor de colaborare încheiate cu societățile,
+distribuie produse de asigurare și/sau reasigurare, după caz, în numele acestora.
+(5) Companiile de brokeraj, instituțiile de credit și firmele de investiții colaborează, în desfășurarea
+activității de distribuție, cu asistenți și asistenți auxiliari, persoane fizice și juridice, în calitate de
+intermediari secundari, care reprezintă canale proprii de distribuție.
+(6) Asistenții și asistenții auxiliari prevăzuți la alin. (2) lit. d) și e) îndeplinesc următoarele condiții:
+a) acționează numai în numele și pe răspunderea intermediarilor principali prevăzuți la alin. (1) lit.
+a) - c);
+b) conform prevederilor legale și prevederilor contractelor de colaborare încheiate cu intermediarii
+principali, distribuie produse de asigurare, în numele acestora și, după caz, cu condiția îndeplinirii
+prevederilor art. 3 alin. (1) pct. 12 din Legea nr. 236/2018;
+c) pot colabora fiecare numai cu un intermediar principal.
+(7) Companiile de brokeraj, instituțiile de credit și firmele de investiții pot avea acces, prin
+intermediul agentului general de management, la produsele asigurătorilor care desfășoară activitate
+de distribuție în România, cu respectarea obligațiilor prevăzute de Legea nr. 236/2018 și de prezenta
+normă.
+(8) Agenții generali de management desfășoară activități de distribuție prin intermediul agenților
+exclusivi, multiagenților, agenților auxiliari exclusivi și multiagenților auxiliari, persoane fizice sau
+juridice, care acționează în numele și sub deplina răspundere a acestora, în limitele mandatelor
+acordate de asigurători.
+(9) Societățile și intermediarii principali și secundari, persoane juridice, desfășoară activitate de
+distribuție și prin persoanele din conducere, respectiv din conducerea executivă, după caz, precum și
+prin angajații implicați în activitatea de distribuție.
+(10) Calitățile prevăzute la alin. (1), (2) și (9) sunt incompatibile între ele. Aceeași persoană nu poate
+desfășura simultan activitate de distribuție în calități diferite sau pentru mai mulți distribuitori, cu
+excepțiile prevăzute expres de prezenta normă.
+(11) Companiile de brokeraj, instituțiile de credit și firmele de investiții pot colabora, în desfășurarea
+activității de distribuție, pentru același client, cu respectarea cumulativă a următoarelor condiții:
+a) clientul a fost informat în prealabil asupra colaborării dintre intermediarii principali;
+b) acțiunile efectuate de fiecare intermediar principal sunt menționate expres în mandatul de
+brokeraj, respectiv intermediere, după caz, iar în cazul în care acțiunile sunt realizate în comun,
+răspunderea juridică a intermediarilor principali este solidară.
+(12) Companiile de brokeraj, instituțiile de credit și firmele de investiții pot colabora cu intermediari
+înregistrați în alte state membre, care au notificat desfășurarea de activități de distribuție în România,
+în condiții similare alin. (11).
+(13) Sintagma persoane fizice prevăzută la alin. (2) desemnează și acele entități reglementate prin
+O.U.G. nr. 44/2008.
+CAPITOLUL II
+Autorizarea, avizarea și înregistrarea
+Secțiunea 1 Dispoziții comune
+Articolul 4 Solicitările și documentele necesare înregistrării
+
+(1) Solicitările de înregistrare ale persoanelor fizice sau juridice care doresc să desfășoare activitate de
+distribuție se depun la A.S.F. de către intermediarii principali, respectiv la societăți și intermediarii
+principali de către intermediari secundari, prin unul dintre următoarele moduri:
+a) pe suport hârtie;
+b) prin poștă electronică sau fax;
+c) prin aplicație on-line.
+(2) În situația opțiunilor de transmitere a solicitărilor de înregistrare prevăzute la alin. (1) lit. b) și c),
+documentele originale necesare înregistrării sunt transmise astfel:
+a) pe suport hârtie de către intermediarii principali, în termen de 10 zile de la data depunerii solicitării
+prevăzute la alin. (1) lit. b) și c), cu excepția prevăzută la art. 53 alin. (3) lit. d);
+b) conform politicilor și procedurilor proprii ale societăților și intermediarilor principali, referitor la
+modalitatea de transmitere, evidența și arhivarea documentelor intermediarilor secundari cu care
+aceștia colaborează.
+(3) Pentru cazurile în care documentele originale prevăzute la alin. (2) sunt emise în format electronic
+de autoritățile și instituțiile publice cu semnătură electronică calificată, acestea sunt asimilate
+înscrisurilor autentice și nu se depun ulterior pe suport hârtie.
+Secțiunea 2 Intermediarii principali
+Articolul 5 Autorizarea și avizarea intermediarilor principali
+(1) În conformitate cu prevederile art. 8 și 9 din Legea nr. 236/2018, intermediarii principali desfășoară
+activitate de distribuție cu condiția înregistrării în RIP și a acordării de către A.S.F. a autorizației de
+funcționare, în cazul companiilor de brokeraj și al agenților generali de management, respectiv a
+avizului de funcționare, în cazul instituțiilor de credit și al firmelor de investiții, precum și a aprobării
+conducerii executive; în cazul companiilor de brokeraj și al agenților generali de management, A.S.F.
+aprobă și administratorii și acționarii/asociații semnificativi.
+(2) Intermediarul principal transmite solicitarea de autorizare/avizare, însoțită de documentația
+prevăzută în formularele din anexa nr. 1, pentru autorizare, respectiv din anexa nr. 2, pentru avizare,
+care cuprinde:
+a) în cazul companiilor de brokeraj și al agenților generali de management, documente cu informații
+privind asociații/acționarii, conducerea executivă și administratorii, persoane fizice și/sau juridice,
+după caz;
+b) în cazul instituțiilor de credit și al firmelor de investiții, documente cu informații privind persoana
+din conducerea entității desemnată conform art. 6 alin. (3) și conducerea executivă a activității de
+distribuție.
+(3) Intermediarul principal transmite, la solicitarea A.S.F., în termenele indicate de aceasta, dar nu mai
+târziu de 30 de zile, documente și/sau informații suplimentare necesare în cadrul procesului de
+autorizare/avizare, inclusiv privind persoanele fizice și juridice, menționate la alin. (2), precum și alte
+persoane fizice sau juridice care au legătură directă ori indirectă cu activitatea acestora, dacă cele
+prezentate nu sunt suficiente sau relevante pentru realizarea evaluării ori dacă documentația prezintă
+alte deficiențe.
+(4) A.S.F. decide asupra acordării autorizației/avizului de funcționare și înregistrării, precum și asupra
+aprobării conducerii executive și, în cazul companiilor de brokeraj și al agenților generali de
+management, a administratorilor și a acționarilor/asociaților semnificativi, ori asupra respingerii
+solicitării de înregistrare și autorizare/avizare, în termen de 120 de zile de la data depunerii
+documentației complete.
+(5) În decizia de acordare a autorizației/avizului de funcționare este prevăzută data începerii
+desfășurării activității de distribuție.
+
+(6) A.S.F. respinge solicitarea intermediarului principal privind autorizarea/avizarea în situația
+neîndeplinirii condițiilor prevăzute la art. 6.
+(7) Dacă intermediarul principal nu transmite documentația completă sau nu transmite documentele
+modificate sau completate conform solicitărilor A.S.F., în termen de 30 de zile de la data solicitării
+autorității, A.S.F. respinge solicitarea, prin decizie motivată; documentele depuse nu se restituie.
+(8) În decizia de respingere sunt prezentate motivele respingerii solicitării de autorizare/avizare.
+(9) În cazul respingerii solicitării de autorizare/avizare prevăzute la alin. (1) sau al retragerii
+documentației de către solicitant, taxa de înregistrare nu se restituie.
+(10) Decizia prin care solicitările intermediarilor au fost respinse se poate contesta în termenele și
+condițiile prevăzute la art.31 din Legea 236/2018.
+Articolul 6 Condițiile de autorizare sau avizare a intermediarilor principali
+(1) În aplicarea prevederilor art. 8 și 9 din Legea nr. 236/2018, în vederea înregistrării și acordării
+autorizației/avizului de funcționare de către A.S.F., intermediarii principali îndeplinesc și următoarele
+condiții:
+a) sunt persoane juridice române și respectă următoarele cerințe privind denumirea:
+(i) în cazul companiilor de brokeraj, denumirile nu induc în eroare publicul și cuprind, în limba
+română ori într-o limbă de circulație internațională, sintagmele broker de asigurare, broker de
+reasigurare, broker de asigurare-reasigurare sau companie de brokeraj, după caz;
+(ii) în cazul instituțiilor de credit sau firmelor de investiții, adaugă la denumirea entității sintagma
+intermediar principal de asigurări; completarea este obligatorie în documentele emise în relația cu
+terții în legătură cu activitatea de distribuție, fără a modifica denumirea entităților, înregistrate la
+oficiul registrului comerțului;
+(iii) în cazul agenților generali de management, denumirile nu induc în eroare publicul și cuprind,
+în limba română ori într-o limbă de circulație internațională, sintagma agent general de management
+- distribuitor de asigurări; sintagmele respective se utilizează și în documentele emise în relația cu
+terții și în comunicările publice în legătură cu activitatea de distribuție.
+b) intermediarii principali care solicită autorizare prezintă mecanismul de finanțare al capitalului
+prevăzut la art. 9 alin. (2) lit. d) din Legea nr. 236/2018 și dovedesc faptul că fondurile utilizate
+pentru participarea la capital provin din surse licite;
+c) dețin contracte de asigurare de răspundere civilă profesională valabile pe teritoriul statelor
+membre sau garanții conform prevederilor art. 11 alin. (1) - (3) din Legea nr. 236/2018;
+d) companiile de brokeraj și agenții generali de management au ca activitate profesională principală
+în cadrul obiectului de activitate activitatea de distribuție, iar cei prevăzuți la art. 3 alin. (1) lit. b) și
+c) au activitate secundară distribuția de asigurări în cadrul obiectului de activitate;
+e) companiile de brokeraj și agenții generali de management dispun în incinta sediului social sau
+principal și, dacă este cazul, a sediilor secundare sau a punctelor de lucru de un spațiu adecvat
+destinat desfășurării activității de distribuție, în care asigură cel puțin un sistem informatic care să
+permită desfășurarea activității în condiții optime; instituțiile de credit și firmele de investiții dispun
+de spații care îndeplinesc aceleași condiții;
+f) intermediarii principali care solicită autorizarea nu au fost declarați în faliment și nu au făcut
+obiectul unei proceduri de reorganizare judiciară și/sau de faliment la data solicitării înregistrării;
+g) persoanele din conducerea executivă nu au fapte înscrise în cazierul judiciar pentru infracțiuni
+contra patrimoniului și în cazierul fiscal pentru infracțiuni prevăzute în legislația financiar-fiscală;
+h) în cazul companiilor de brokeraj și al agenților generali de management, asociații/acționarii
+semnificativi direcți și administratorii nu au fapte înscrise în cazierul judiciar pentru infracțiuni
+contra patrimoniului și în cazierul fiscal pentru infracțiuni prevăzute în legislația financiar-fiscală;
+
+i) persoanele propuse în cadrul conducerii executive îndeplinesc următoarele condiții:
+(i) au studii superioare și experiență profesională de minimum trei ani în domeniul de activitate al
+entităților reglementate de A.S.F. și/sau în instituții de credit sau instituții financiare nebancare, cu
+atribuții și implicare directă în realizarea obiectului principal de activitate, sau de minimum un an
+în funcții de conducere în domeniul și/sau instituțiile menționate anterior;
+(ii) dețin competență profesională și probitate morală; condiția nu este îndeplinită în situația în care
+acestea au fost sancționate cu retragerea aprobării de către A.S.F., BNR sau autorități similare din
+străinătate, responsabile de supravegherea în domeniul financiar, iar persoanele nu vor fi aprobate
+pentru o perioadă de 5 ani de la data aplicării sancțiunilor;
+(iii) în cazul intermediarilor principali care solicită autorizarea, nu dețin funcții în cadrul conducerii
+executive la o altă persoană juridică română sau străină, care desfășoară activități în domeniul
+asigurărilor și/sau reasigurărilor în vederea evitării conflictului de interese, cu excepția situației în
+care persoana juridică face parte din același grup, în condițiile legii;
+(iv) în cazul intermediarilor principali care solicită avizarea, nu dețin funcții similare la o altă
+persoană juridică română sau străină cu același obiect de activitate, în vederea evitării conflictului
+de interese;
+(v) persoanele din conducerea executivă a intermediarilor principali prevăzuți la art. 3 alin. (1) lit.
+a) – c) care solicită autorizarea/avizarea sunt exceptate de la cerințele de la pct. (iii) și (iv), după caz,
+precum și de la pct. (vi), în situația deținerii unor astfel de funcții în cadrul asistenților și asistenților
+auxiliari persoane juridice aflate sub propria lor răspundere juridică, conform art. 30 din Legea nr.
+236/2018.
+(vi) în cazul intermediarilor principali care solicită autorizarea, nu dețin alte funcții de conducere în
+cadrul entităților din domeniul financiar, cu excepția funcțiilor permise potrivit pct. (iii) și (v) și a
+celor deținute în cadrul asociațiilor profesionale;
+(vii) pot desfășura activități didactice și de cercetare științifică;
+(viii) dețin dovada privind îndeplinirea cerințelor de pregătire profesională conform prevederilor
+legale privind pregătirea profesională pentru membrii din conducerea executivă;
+j) administratorii intermediarilor principali care solicită autorizarea îndeplinesc condițiile prevăzute
+de Legea societăților nr. 31/1990, republicată, cu modificările și completările ulterioare; în cazul în
+care sunt numiți și în conducerea executivă a intermediarului principal, aceștia îndeplinesc și
+condițiile prevăzute la lit. i);
+k) achită taxa de autorizare sau de avizare, după caz, conform prevederilor reglementărilor în vigoare
+privind veniturile A.S.F.;
+l) transmit A.S.F. documentația conform formularului prevăzut în anexa nr. 1 sau anexa nr. 2, după
+caz.
+(2) A.S.F. poate verifica dacă sediile sociale sau principale ale intermediarilor principali care solicită
+autorizarea/avizarea corespund cerințelor prevăzute la alin. (1) lit. e).
+(3) În vederea înregistrării ca intermediari principali, instituțiile de credit și firmele de investiții
+înființează un departament separat la nivelul sediului principal, în cadrul căruia sunt realizate numai
+activități de distribuție, și desemnează o persoană din conducerea entității, conform art. 3 alin. (1) pct.
+4 din Legea nr. 236/2018, care are în subordine acest departament și conducerea executivă a activității
+de distribuție; aceste entități transmit A.S.F. numele persoanei desemnate.
+(4) În cazul companiilor de brokeraj admise la tranzacționare pe o piață reglementată, îndeplinirea
+condițiilor prevăzute la alin. (1) lit. d), e), i) și j) se atestă prin declarația reprezentantului legal; nu este
+necesară depunerea documentelor justificative aferente în măsura în care informațiile necesare
+verificării respectivelor condiții sunt disponibile A.S.F. prin raportările și documentele publicate în
+
+temeiul Regulamentului A.S.F. nr. 5/2018 privind emitenții de instrumente financiare și operațiuni de
+piață, cu modificările și completările ulterioare.
+(5) Obligația îndeplinirii condițiilor se menține, iar A.S.F. poate solicita documente și informații
+suplimentare pentru verificarea acestora.
+(6) Ulterior obținerii avizului de funcționare, instituțiile de credit și firmele de investiții transmit A.S.F.
+certificatul de înregistrare eliberat de oficiul registrului comerțului competent, care conține înscrierea
+obiectului de activitate prevăzut la alin. (1) lit. d), în termen de 10 zile de la data obținerii acestuia.
+Secțiunea 3 Intermediarii secundari
+Articolul 7 Înregistrarea intermediarilor secundari persoane fizice
+(1) În aplicarea prevederilor art. 8 și 9 din Legea nr. 236/2018, în vederea înregistrării ca agent
+exclusiv, multiagent sau asistent, persoana fizică, având reședința sau domiciliul ori, după caz, sediul
+profesional în România, îndeplinește și următoarele condiții:
+a) este absolventă de liceu, conform documentului de absolvire prevăzut de legislația în vigoare la
+momentul absolvirii;
+b) în funcție de regimul fiscal în vigoare, are în obiectul de activitate activitatea de distribuție;
+c) respectă prevederile art. 10 alin. (5) lit. b) pct. (i) din Legea nr. 236/2018;
+d) deține o asigurare de răspundere civilă profesională în vigoare sau o garanție, conform
+prevederilor art. 11 alin. (1) - (3) din Legea nr. 236/2018;
+e) nu a fost declarată în faliment la data solicitării înregistrării;
+f) îndeplinește cerințele privind pregătirea profesională conform prevederilor legale privind
+pregătirea profesională a distribuitorilor de asigurări și/sau reasigurări;
+g) utilizează, alături de numele sau denumirea sa, în toate documentele emise în legătură cu
+activitatea de distribuție, inclusiv în corespondența cu terții și în comunicările publice, sintagma
+agent exclusiv de asigurare, multiagent de asigurare, agent auxiliar exclusiv de asigurare, multiagent
+auxiliar de asigurare, asistent în brokeraj sau asistent auxiliar în brokeraj, după caz.
+(2) În vederea înregistrării ca agent auxiliar exclusiv, multiagent auxiliar sau asistent auxiliar, persoana
+fizică îndeplinește cerințele prevăzute la alin. (1) lit. a)-c) și e)-g) și deține o asigurare de răspundere
+civilă profesională în vigoare sau o garanție, conform prevederilor art. 11 alin. (1) - (3) din Legea nr.
+236/2018, la un nivel care să reprezinte 75% din valoarea prevăzută la art. 11 alin. (1) din aceeași lege.
+(3) Îndeplinirea condițiilor de la art. 9 alin. (2) lit. a) -c) din Legea nr. 236/2018 și de la alin. (1) lit. e)
+poate fi dovedită printr-o declarație pe propria răspundere așa cum este prevăzută în anexa nr. 3.
+(4) Dobândirea calității de intermediar secundar, în cazul persoanelor fizice care sunt înregistrate
+conform prevederilor O.U.G. nr. 44/2008, este condiționată de îndeplinirea cerințelor de la alin. (1) -
+(3) și de îndeplinirea unor cerințe speciale, după cum urmează:
+a) pentru persoana fizică autorizată (PFA):
+(i) persoana titulară a PFA nu poate cumula calitatea de persoană fizică autorizată cu cea de salariat
+al unei terțe persoane care funcționează în același domeniu;
+(ii) PFA desfășoară activitatea de distribuție pentru care este înregistrată în RIS în nume propriu,
+dar poate angaja până la cel mult 3 persoane, în calitate de angajator, cu contract individual de
+muncă, încheiat și înregistrat în condițiile legii, pentru efectuarea activităților de administrare sau
+alte activități în afara activității de distribuție;
+b) pentru întreprinzătorul persoană fizică, titular al întreprinderii individuale (II):
+(i) întreprinzătorul persoană fizică titular al unei întreprinderi individuale nu poate cumula și
+calitatea de salariat al unei terțe persoane care funcționează în același domeniu;
+
+(ii) întreprinderea individuală desfășoară activitatea de distribuție pentru care este înregistrată în RIS
+în nume propriu, dar poate angaja până la cel mult 8 persoane, în calitate de angajator, cu contract
+individual de muncă, încheiat și înregistrat în condițiile legii, pentru efectuarea activităților-suport
+sau de administrare sau alte activități în afara activității de distribuție;
+(iii) în cazul decesului titularului întreprinderii individuale, moștenitorii nu pot continua activitatea
+de distribuție pentru care întreprinderea individuală a fost înregistrată în RIS; continuarea activității
+este efectuată ulterior dobândirii calității de intermediar secundar pentru noul titular al întreprinderii
+în condițiile menționate la alin. (1) - (3);
+c) pentru întreprinderea familială (IF):
+(i) membrii unei întreprinderi familiale nu pot fi simultan PFA sau titulari ai unor întreprinderi
+individuale și nu pot cumula și calitatea de salariat al unei terțe persoane care funcționează în același
+domeniu;
+(ii) reprezentantul desemnat prin acordul de constituire al întreprinderii familiale desfășoară
+activitatea de distribuție și este înregistrat în RIS în nume propriu; ceilalți membri ai familiei
+efectuează activități-suport sau de administrare sau alte activități, cu excepția activității de
+distribuție.
+Articolul 8 Înregistrarea agenților exclusivi, a multiagenților și a asistenților persoane juridice
+(1) În aplicarea prevederilor art. 8 și 9 din Legea nr. 236/2018, în vederea înregistrării ca agent
+exclusiv, multiagent sau asistent, persoana juridică îndeplinește și următoarele condiții:
+a) este persoană juridică română și adaugă la denumire, în toate documentele emise în legătură cu
+activitatea de distribuție, inclusiv în corespondența cu terții și în comunicările publice, sintagma
+agent exclusiv de asigurare, multiagent de asigurare sau, după caz, sintagma asistent în brokeraj;
+b) are în obiectul de activitate activitatea de distribuție;
+c) deține o asigurare de răspundere civilă profesională în vigoare sau o garanție, conform
+prevederilor art. 11 alin. (1) - (3) din Legea nr. 236/2018;
+d) nu a fost declarată în faliment și nu a făcut obiectul unei proceduri de reorganizare judiciară și/sau
+de faliment la data solicitării înregistrării;
+e) angajații agentului exclusiv, multiagentului sau asistentului implicați în activitatea de distribuție
+au absolvit liceul, îndeplinesc cerințele de bună reputație și de pregătire profesională prevăzute de
+Legea nr. 236/2018 și de reglementările privind pregătirea profesională a distribuitorilor;
+f) în incinta sediului social sau principal și/sau a sediilor secundare dispune de un spațiu adecvat
+destinat desfășurării activității de distribuție, în care asigură cel puțin un sistem informatic care
+permite administrarea contractelor de asigurare, în condiții optime.
+(2) Persoanele din conducerea executivă au absolvit liceul, îndeplinesc cerințele de bună reputație și
+de pregătire profesională prevăzute de lege și nu au fost declarate în faliment la data solicitării
+înregistrării.
+(3) Îndeplinirea condițiilor prevăzute la art. 9 alin. (2) lit. a)-c) din Legea nr. 236/2018 și a condițiilor
+prevăzute la alin. (1) lit. d) și la art. 7 alin. (1) lit. e), aplicabile conducerii executive potrivit alin. (2),
+poate fi dovedită prin declarații pe propria răspundere ale persoanelor vizate, conform machetei nr. 4
+din anexa nr. 1, pentru persoana juridică, și anexei nr. 3, pentru persoanele fizice din conducerea
+executivă.
+Articolul 9 Înregistrarea intermediarilor de asigurări auxiliare persoane juridice
+(1) În aplicarea prevederilor art. 8 și 9 din Legea nr. 236/2018, în vederea înregistrării ca agent auxiliar
+exclusiv, multiagent auxiliar sau asistent auxiliar, după caz, persoana juridică îndeplinește și
+următoarele condiții:
+
+a) este persoană juridică română și adaugă la denumire, în toate documentele emise în legătură cu
+activitatea de distribuție, inclusiv în corespondența cu terții și în comunicările publice, sintagma
+agent auxiliar exclusiv de asigurare, multiagent auxiliar de asigurare sau asistent auxiliar în
+brokeraj, fără a modifica denumirea înregistrată la oficiul registrului comerțului de pe lângă
+tribunalul teritorial;
+b) are ca activitate profesională secundară în cadrul obiectului de activitate activitatea de distribuție;
+c) îndeplinește cerințele prevăzute la art. 8 alin. (1) lit. d) și f) și deține o asigurare de răspundere
+civilă profesională în vigoare sau o garanție, conform prevederilor art. 11 alin. (1) - (3) din Legea
+nr. 236/2018, la un nivel care să reprezinte 75% din valoarea prevăzută la art. 11 alin. (1) din aceeași
+lege;
+d) angajații agentului auxiliar exclusiv, multiagentului auxiliar și asistentului auxiliar implicați în
+activitatea de distribuție au absolvit liceul, îndeplinesc cerințele de bună reputație și de pregătire
+profesională prevăzute de Legea nr. 236/2018 și de reglementările privind pregătirea profesională a
+distribuitorilor;
+(2) Persoanele din conducerea executivă au absolvit liceul, îndeplinesc cerințele de bună reputație și
+de pregătire profesională prevăzute de lege și nu au fost declarate în faliment la data solicitării
+înregistrării.
+(3) Îndeplinirea condițiilor prevăzute la art. 9 alin. (2) lit. a)-c) din Legea nr. 236/2018, a condiției
+referitoare la faliment și reorganizare judiciară prevăzute la art. 8 alin. (1) lit. d), aplicabilă potrivit
+alin. (1) lit. c), precum și a condițiilor referitoare la faliment aplicabile persoanelor din conducerea
+executivă potrivit alin. (2), poate fi dovedită prin declarații pe propria răspundere ale persoanelor
+vizate, conform machetei nr. 4 din anexa nr. 1, pentru persoana juridică, și anexei nr. 3, pentru
+persoanele fizice din conducerea executivă.
+Articolul 10 Avizarea și înregistrarea multiagenților
+(1) În vederea dobândirii calității de multiagent, persoana fizică sau juridică interesată notifică intenția
+sa societății sau agentului general de management cu care urmează să stabilească primul raport
+contractual în această calitate. Fac excepție persoanele prevăzute la art. 64 alin. (1).
+(2) Societatea sau agentul general de management verifică îndeplinirea cerințelor prevăzute de Legea
+nr. 236/2018 și de prezenta normă și transmite A.S.F. documentația necesară avizării, însoțită de o
+declarație semnată de conducerea societății, respectiv conducerea executivă a agentului general de
+management, prin care certifică, în urma verificărilor efectuate, îndeplinirea cerințelor respective.
+(3) În sensul prezentului articol, prima entitate este societatea sau agentul general de management prin
+intermediul căreia/căruia persoana solicită A.S.F. avizul în vederea dobândirii calității de multiagent.
+(4) Prima entitate înregistrează multiagentul în registrul propriu numai după primirea avizului emis de
+A.S.F.
+(5) Ulterior obținerii avizului A.S.F. și înregistrării sau, după caz, reclasificării potrivit art. 64 alin. (1),
+multiagentul poate încheia raporturi contractuale cu alte societăți, dacă desfășoară activitatea sub
+deplina răspundere a societăților; în situația în care desfășoară activitatea sub deplina răspundere a
+unui agent general de management, acesta verifică și menține condițiile aplicabile și actualizează datele
+din registre în funcție de societățile ale căror produse le distribuie multiagentul.
+(6) Multiagentul este înregistrat în RIS cu mențiunea explicită multiagent.
+(7) În vederea obținerii avizului A.S.F. în calitate de multiagent, solicitantul achită taxa de avizare,
+conform reglementărilor în vigoare privind veniturile A.S.F.; dovada plății taxei însoțește
+documentația prevăzută la alin. (2).
+(8) Prevederile prezentului articol se aplică în mod corespunzător multiagenților auxiliari.
+Secțiunea 4 Registrele și codurile de înregistrare
+
+Articolul 11 Registrele administrate de A S F și regulile generale privind registrele distribuitorilor
+(1) A.S.F. instituie cel puțin următoarele registre, astfel:
+a) menține și administrează Registrul societăților, denumit în continuare RSO, în care sunt înscrise
+societățile cu sediul pe teritoriul României, autorizate conform prevederilor Legii nr. 237/2015;
+b) menține și administrează Registrul intermediarilor principali, denumit în continuare RIP, în care
+sunt înscriși intermediarii principali cu sediul pe teritoriul României, autorizați sau avizați conform
+prevederilor Legii nr. 236/2018 și ale prezentei norme;
+c) administrează Registrul intermediarilor secundari, denumit în continuare RIS, care conține datele
+de înregistrare ale acestora încărcate de către societăți și intermediarii principali, conform
+prevederilor prezentei norme;
+d) menține și administrează registrul sucursalelor intermediarilor de asigurări din state terțe aderente
+la Codurile OCDE, autorizate să desfășoare activitate de distribuție de asigurări pe teritoriul României.
+(2) În cadrul registrelor instituite, A.S.F. poate introduce și alte categorii de coduri pentru persoanele
+fizice și juridice care desfășoară activitate de distribuție.
+(3) Registrele A.S.F., inclusiv formatul acestora, se publică pe site-ul A.S.F. și se actualizează
+permanent.
+(4) Societățile și intermediarii principali deschid, mențin și încarcă electronic în RIS datele privind
+intermediarii secundari și, după caz, angajații proprii implicați în activitatea de distribuție, astfel:
+a) societățile și agenții generali de management deschid Registrul agenților, denumit în continuare
+RA, care conține datele privind agenții exclusivi, multiagenții, agenții auxiliari exclusivi și
+multiagenții auxiliari, persoane fizice, precum și datele din registrele acestora, persoane juridice,
+conform formularelor publicate pe site-ul A.S.F.;
+b) companiile de brokeraj, instituțiile de credit și firmele de investiții deschid următoarele registre:
+(i) Jurnalul asistenților, denumit în continuare JA, care conține datele privind asistenții și asistenții
+auxiliari, persoane fizice, precum și datele din registrele asistenților și asistenților auxiliari, persoane
+juridice, conform formularelor publicate pe site-ul A.S.F.;
+(ii) registre care conțin date privind angajații și conducerea executivă, care desfășoară activități de
+distribuție.
+(5) Intermediarii secundari, persoane juridice, deschid și mențin registre proprii cu angajații și
+persoanele din conducerea executivă, implicați în activitatea de distribuție; aceste registre pot fi
+deschise și menținute de către societatea/societățile sau intermediarul principal, după caz, pentru care
+desfășoară activitate de distribuție, dacă se stabilește astfel de comun acord.
+(6) Registrele prevăzute la alin. (4) sunt permanent accesibile publicului, pe pagina proprie de internet
+a distribuitorilor, cu luarea în considerare a dispozițiilor alin. (5). La solicitarea potențialilor clienți,
+distribuitorii transmit, pe un suport durabil, informațiile publice înscrise în registre cu privire la
+persoanele indicate de aceștia, cu respectarea prevederilor art. 15 din Legea nr. 236/2018. La solicitarea
+A.S.F., datele din registre sunt certificate pentru conformitate de către conducerea societății sau
+conducerea executivă a intermediarului principal.
+(7) Datele înscrise în registrele distribuitorilor se încarcă în sistemul informatic administrat de A.S.F.
+(8) Distribuitorii desemnează o persoană din cadrul entității sau grupului din care fac parte și transmit
+A.S.F. numele și funcția acesteia; persoana respectivă este responsabilă pentru coordonarea activității
+de înregistrare, actualizare a registrelor proprii și transmitere/încărcare a datelor în registrele
+societăților, respectiv intermediarilor principali sau în RIS, după caz.
+(9) Distribuitorii includ în registrele prevăzute la alin. (4) numele persoanei sau persoanelor fizice din
+conducerea executivă prevăzută la art. 2 alin. (1) pct. 9 sau, după caz, din conducerea societății.
+
+(10) Societățile și intermediarii principali publică pe site-ul propriu lista intermediarilor exceptați cu
+care colaborează.
+(11) Societățile și intermediarii principali retrag calitatea persoanelor fizice sau juridice și le radiază
+din registrele proprii și din RIS, în conformitate cu prevederile art. 35 alin. (8) din Legea nr. 236/2018,
+precum și în situația retragerii autorizației.
+(12) Ori de câte ori se menționează în cuprinsul prezentei norme RSO se înțelege registrul prevăzut la
+art. 8 alin. (13) din Legea nr. 237/2015.
+(13) Societățile și intermediarii sau intermediarii de asigurări auxiliare cu domiciliul sau, după caz, cu
+sediul social într-un alt stat membru care intenționează să exercite activitate de distribuție pe teritoriul
+României în baza libertății de a presta servicii sau în baza dreptului de stabilire, sunt înscriși într-un
+registru al A.S.F. care conține datele de identificare ale acestora.
+(14) Societățile și intermediarii principali se înregistrează la A.S.F. conform prevederilor alin. (1) lit.
+a) și b); datele înscrise în registre sunt permanent accesibile publicului pe site-ul A.S.F. și cuprind
+informațiile prevăzute în formularele publicate pe site-ul A.S.F.
+(15) Înregistrarea societăților și intermediarilor principali în RSO și RIP este efectuată astfel:
+a) pentru RSO, secțiunea I, cu subsecțiunile 1 și 2 și cu rubricile A-C, și secțiunea II, cu subsecțiunile
+1 și 2 și cu rubricile A-C;
+b) pentru RIP, secțiunea I, cu subsecțiunile 1-4, și secțiunea II, cu subsecțiunile 1-4.
+(16) Secțiunea I a RSO cuprinde societățile autorizate de A.S.F., iar secțiunea II cuprinde societățile a
+căror înregistrare a fost radiată ca urmare a retragerii autorizației de funcționare; asigurătorii
+supravegheați conform părții a II-a din Legea nr. 237/2015 sunt înscriși în subsecțiuni distincte ale
+celor două secțiuni.
+(17) Rubricile A - C prevăzute la alin. (15) lit. a) cuprind tipurile de societăți, și anume:
+a) asigurători;
+b) reasigurători;
+c) societăți de asigurare și reasigurare.
+(18) Secțiunea I a RIP cuprinde intermediarii principali înregistrați ca urmare a acordării deciziei de
+autorizare sau avizare de către A.S.F., iar secțiunea II cuprinde intermediarii principali a căror
+înregistrare a fost radiată ca urmare a retragerii autorizației sau avizului de funcționare.
+(19) Subsecțiunile 1-4 prevăzute la alin. (15) lit. b) cuprind tipurile de intermediari principali, și anume:
+a) companii de brokeraj;
+b) instituții de credit;
+c) firme de investiții;
+d) agenți generali de management.
+(20) Numărul de înregistrare al societăților și intermediarilor principali are următoarea structură
+alfanumerică:
+a) SA-000 pentru asigurători;
+b) SR-000 pentru reasigurători;
+c) SAR-000 pentru societăți de asigurare și reasigurare;
+d) SM-000 pentru societăți mutuale;
+e) RBK-000 pentru companii de brokeraj;
+f) RIC-000 pentru instituțiile de credit;
+g) RFI-000 pentru firmele de investiții;
+
+h) RGM-000 pentru agenții generali de management.
+(21) A.S.F. comunică fiecărei societăți și fiecărui intermediar principal numărul și data înregistrării în
+RSO sau RIP, după caz, și emite certificate de înregistrare în format electronic.
+(22) Societățile și intermediarii principali, înregistrați în conformitate cu prevederile legale, includ în
+toate documentele proprii, inclusiv în corespondența cu terții, codul unic alocat prin registrele A.S.F.,
+precum și următorul înscris: "Autorizat/Avizat de Autoritatea de Supraveghere Financiară", după caz.
+(23) Pentru agenții generali de management, registrul cuprinde și informații privind asigurătorii
+mandanți, clasele de asigurare și limitele mandatelor acordate.
+(24) Agentul general de management notifică A.S.F., în termen de maximum 5 zile de la data primirii
+mandatului, identitatea și, după caz, statul membru de origine al asigurătorului mandant, clasele de
+asigurare și limitele mandatului, precum și rețeaua proprie de distribuție; comunică, de asemenea,
+modificarea sau încetarea mandatului, în vederea actualizării informațiilor înscrise în registru.
+Articolul 12 Registrul intermediarilor secundari și codurile RAF și RAJ
+(1) A.S.F. alocă fiecărui intermediar secundar, înregistrat de către o societate sau un intermediar
+principal, un cod unic, reprezentând o combinație alfanumerică în care literele au semnificațiile
+prevăzute la alin. (2) și (3).
+(2) Codul RAF este alocat pentru următoarele categorii de persoane fizice:
+a) categoria 1, multiagenți, agenți exclusivi, agenți auxiliari exclusivi, multiagenți auxiliari, asistenți,
+asistenți auxiliari;
+b) categoria 2, angajații intermediarilor principali și secundari, persoane juridice, implicați în
+activitatea de distribuție de asigurări și/sau reasigurări;
+c) categoria 3, persoanele din conducerea executivă prevăzută la art. 2 alin. (1) pct. 9, care desfășoară
+activitate de distribuție.
+(3) Codul RAJ este alocat pentru următoarele persoane juridice:
+a) agenți exclusivi;
+b) multiagenți;
+c) agenți auxiliari exclusivi;
+d) multiagenți auxiliari;
+e) asistenți;
+f) asistenți auxiliari.
+
+(4) În conformitate cu art. 8 alin. (2) lit. b) și alin. (4) din Legea nr. 236/2018, societățile și
+intermediarii principali, sub supravegherea A.S.F.:
+
+a) verifică îndeplinirea de către intermediarii secundari a condițiilor de înregistrare prevăzute la art. 9
+alin. (3), art. 10 și art. 11 alin. (1)-(9) din Legea nr. 236/2018, precum și a cerințelor stabilite la art.
+7-10 din prezenta normă, după caz;
+
+b) înregistrează intermediarii secundari în registrele proprii;
+
+c) încarcă și actualizează în RIS datele aferente acestora.
+
+(5) În scopul îndeplinirii obligațiilor prevăzute la alin. (4), societățile și intermediarii principali deschid
+și mențin registre proprii în sistem informatic, cu păstrarea istoricului tuturor modificărilor și cu
+respectarea cerințelor privind păstrarea documentelor și arhivarea prevăzute la art. 63.
+
+(6) Documentarea îndeplinirii condițiilor prevăzute la alin. (4) și (5) este realizată conform politicilor
+și procedurilor proprii ale societăților și intermediarilor principali, acestea fiind puse la dispoziția
+A.S.F., la solicitarea acesteia.
+(7) Începerea activității de distribuție este permisă doar ulterior atribuirii codurilor unice de către
+A.S.F.
+(8) RIS este disponibil pe site-ul A.S.F., iar publicarea datelor cu caracter personal se efectuează în
+conformitate cu dispozițiile legale în vigoare.
+(9) Intermediarii înregistrați în conformitate cu prevederile prezentei norme includ în toate
+documentele proprii emise în legătură cu activitatea de distribuție, inclusiv în corespondența cu terții,
+codul unic alocat prin registrul A.S.F., precum mențiunea : "Înregistrat la Autoritatea de Supraveghere
+Financiară”.
+(10) Înregistrarea multiagenților în registrele proprii ale societăților și ale agenților generali de
+management, după caz, și în RIS se efectuează cu respectarea procedurii prevăzute la art. 10.
+Articolul 13 Registrele societăților și ale agenților generali de management
+(1) Registrele societăților și ale agenților generali de management conțin date și informații privind
+agenții exclusivi, multiagenții, agenții auxiliari exclusivi și multiagenții auxiliari care desfășoară
+activitatea de distribuție sub deplina răspundere a societății sau a agentului general de management,
+după caz.
+(2) Societățile și agenții generali de management încarcă în RIS datele din registrele proprii și preiau
+codurile unice alocate de A.S.F., conform art. 12.
+(3) Societățile și agenții generali de management mențin condițiile de înregistrare a intermediarilor
+secundari menționați la alin. (1), pe tot parcursul relației contractuale cu aceștia.
+(4) Modificările intervenite în informațiile, documentele sau situațiile pe baza cărora a fost verificată
+îndeplinirea condițiilor prevăzute la art. 12 alin. (4), precum și orice alte modificări privind datele și
+informațiile înscrise în registre sunt verificate de societăți și de agenții generali de management și sunt
+operate în registrele proprii și încărcate de îndată în RIS de persoana desemnată pentru coordonarea
+înregistrării și actualizării registrelor.
+(5) Anterior înregistrării în registrele proprii și încărcării datelor în RIS, societățile și agenții generali
+de management verifică îndeplinirea condițiilor de înregistrare și pentru intermediarii secundari,
+persoane fizice sau juridice, care dețin deja coduri RAF și RAJ, în situația în care colaborează cu
+aceștia pentru distribuția produselor de asigurare conform prevederilor art. 3 alin. (4) lit. b) și, după
+caz, alin. (8).
+(6) Evidențele cu angajații societăților și ale agenților generali de management implicați în activitatea
+de distribuție sunt menținute și actualizate, conform politicilor și/sau procedurilor scrise proprii, după
+caz, fiind puse la dispoziția A.S.F., la solicitare.
+Articolul 14 Registrele companiilor de brokeraj ale instituțiilor de credit și ale firmelor de investiții
+(1) Registrele companiilor de brokeraj, instituțiilor de credit și firmelor de investiții conțin date și
+informații privind persoanele din conducerea executivă și angajații implicați în distribuție, precum și
+asistenții și asistenții auxiliari din canalele proprii de distribuție.
+(2) Intermediarii principali menționați la alin. (1) încarcă în RIS datele din registrele proprii și preiau
+codurile unice alocate de A.S.F.
+(3) Intermediarii principali de la alin.(1) mențin condițiile de înregistrare a angajaților implicați în
+activitatea de distribuție și a canalului propriu de distribuție, menționați la alin. (1), pe tot parcursul
+relației contractuale cu aceștia.
+(4) Modificările intervenite în informațiile, documentele sau situațiile pe baza cărora a fost verificată
+îndeplinirea condițiilor prevăzute la art. 12 alin. (4), precum și orice alte modificări privind datele și
+
+informațiile înscrise în registre sunt verificate de persoanele din conducerea executivă a intermediarilor
+principali și sunt operate în registrele proprii și încărcate de îndată în RIS de persoana desemnată pentru
+coordonarea înregistrării și actualizării registrelor.
+(5) Persoanele din conducerea executivă a intermediarilor principali răspund pentru respectarea
+prevederilor alin. (1) și (3), precum și pentru verificarea modificărilor survenite în datele și informațiile
+inițiale în baza cărora au fost efectuate înregistrările din registrele deschise de intermediarii persoane
+juridice, dacă părțile au convenit ca registrele intermediarilor secundari să fie menținute de
+intermediarul principal.
+Articolul 15 Registrele intermediarilor secundari
+(1) Intermediarii secundari persoane juridice deschid și mențin registre proprii în care înregistrează
+conducerea executivă și angajații implicați în activitatea de distribuție, de la data la care societățile sau
+intermediarii principali, după caz, confirmă că sunt îndeplinite condițiile privind înregistrarea acestora.
+(2) Intermediarii secundari menționați la alin. (1) mențin condițiile de înregistrare a angajaților și
+persoanelor din conducerea executivă, implicați în activitatea de distribuție, pe tot parcursul relației
+contractuale cu aceștia.
+(3) În cazul multiagenților, inclusiv al multiagenților auxiliari, înregistrarea ulterioară în registrele altor
+societăți se efectuează numai după verificarea condițiilor de înregistrare aplicabile categoriei
+respective și pe baza avizului A.S.F., cu excepția multiagenților reclasificați potrivit art. 64 alin. (1),
+pentru care avizul nu este necesar; în cazul colaborării cu un agent general de management se aplică
+art. 10 alin. (5).
+(4) Persoana/Persoanele din conducerea executivă, prevăzută/prevăzute la art. 2 alin. (1) pct. 9 lit. c),
+răspunde/răspund pentru respectarea prevederilor alin. (1) și (2), precum și pentru verificarea
+modificărilor survenite în datele și informațiile inițiale în baza cărora au fost efectuate înregistrările
+intermediarilor persoane juridice, inclusiv ale angajaților implicați în activitatea de distribuție.
+(5) Modificările menționate la alin. (4) sunt operate în registrele proprii ale intermediarilor secundari,
+de persoanele desemnate pentru coordonarea înregistrării și actualizării registrelor, și apoi comunicate
+societății/societăților sau intermediarului principal, după caz, în al/ale cărei/căror/cărui
+registru/registre sunt înscriși.

@@ -1,0 +1,251 @@
+PROIECT ASF – NORMĂ PRIVIND DISTRIBUȚIA DE ASIGURĂRI (17.12.2026)
+Extras text: Anexele 13–17
+Sursa: ASF_2026-12_Proiect_Norma_distributia_de_asigurari_abroga_N22-2021.pdf, extragere automată de text; tabelele din anexe pot fi deformate. Proiectul nu este în vigoare.
+
+ANEXA 13
+Documentul de informare privind produsele de asigurare
+DOCUMENT DE INFORMARE privind produsele de asigurare care nu fac obiectul aplicării unor
+prevederi legale speciale
+1. tipul de asigurare , definirea a fiecărui eveniment asigurat, a indemnizației de asigurare în cazul
+producerii evenimentului asigurat, a fiecărui beneficiu și a clauzelor opționale/suplimentare;
+2. excluderi pentru care nu se pot solicita despăgubiri;
+3. durata contractului de asigurare respectiv, momentul începere și încetare a contractului de asigurare;
+4. modalități de executare, suspendare sau reziliere, încetare a contractului de asigurare;
+5. informații privind orice drepturi pe care le pot avea părțile de a rezilia contractul înainte de termen
+sau unilateral, inclusiv orice penalități impuse de contract în astfel de cazuri;
+6. modalitate prin care se plătesc primele și termenele de plată a primelor de asigurare;
+7. modalitățile și termenele de plată a indemnizațiilor de asigurare, a sumelor de răscumpărare și a
+sumelor asigurate;
+8. informații despre primele aferente fiecărui beneficiu, atât cele principale, cât și cele suplimentare,
+după caz;
+9. informații despre perioada de grație;
+10. modalități de calcul și de distribuție a bonusurilor;
+11. indicare a valorii de răscumpărare totale, a sumelor asigurate reduse, precum și a nivelului până la
+care acestea sunt garantate pentru fiecare an de asigurare din cadrul perioadei de asigurare acoperite
+prin contractul de asigurare;
+12. informații despre situațiile în care valoarea de răscumpărare a poliței este 0;
+13. proceduri de soluționare a eventualelor litigii rezultate din executarea contractului, respectiv
+informații despre modalitățile de rezolvare pe cale amiabilă a reclamațiilor formulate de contractanți
+sau de beneficiarii contractelor de asigurare, după caz, acestea neconstituind o restrângere a dreptului
+clientului de a recurge la procedurile judiciare legale;
+14. informații generale privind deducerile prevăzute de legislația fiscală aplicabilă contractelor de
+asigurare;
+15. lege aplicabilă contractului de asigurare;
+16. existența Fondului de garantare a asiguraților.
+
+ANEXA 14
+Comercializarea electronică
+COMERCIALIZAREA ELECTRONICĂ
+A. Elemente minime de prezentare, conținut și securitate ale aplicațiilor prin care sunt comercializate
+contractele de asigurare:
+1. nivelul de prezentare a informației către potențialul client conține la loc vizibil legături către:
+secțiunea "Despre noi", secțiunea "Produsele/Serviciile noastre", secțiunea "Contact", secțiunea
+"Termeni și condiții", secțiunea "Politica de prelucrare a datelor cu caracter personal" și secțiunea
+"Petiții";
+2. secțiunea "Despre noi" conține cel puțin elementele prevăzute la art. 12 alin. (6) din Legea nr.
+236/2018 privind distribuția de asigurări, cu completările ulterioare, precum și următoarele:
+prezentarea pe scurt a experienței în asigurări, forma de organizare, activitatea sa principală, numărul
+de înmatriculare sau alte mijloace similare de identificare, în cazul în care entitatea este înscrisă în
+registrul comerțului ori în alt registru public similar;
+3. secțiunea "Contact" cuprinde adresa sediului social și/sau punctele de lucru, modalitățile de
+contactare a acestuia: telefon/fax, e-mail;
+4. secțiunea "Produsele/Serviciile noastre" conține cel puțin documentele prevăzute la art. 27 alin. (3)
+din prezenta normă, precum și o prezentare a serviciilor oferite, după caz;
+5. secțiunea „Termeni și condiții” conține cel puțin informații referitoare la eventualele anulări sau
+modificări ale contractelor de asigurare, inclusiv informații privind exercitarea dreptului de retragere
+din contract, în condițiile și termenele prevăzute de legislația aplicabilă contractelor de asigurare
+încheiate la distanță;
+6. secțiunea "Politica de prelucrare a datelor cu caracter personal" conține o descriere a procedurii de
+protecție a datelor cu caracter personal și specificarea respectării prevederilor legale în vigoare privind
+protecția datelor cu caracter personal și libera circulație a acestor date;
+7. în secțiunile care conțin formulare pentru colectarea informațiilor în vederea înaintării unor oferte
+se utilizează protocolul de securitate Transport Layer Security (TLS utilizând chei de minimum 2.048
+biți) sau protocoale similare ori cu aceleași capacități tehnice și certificate emise de un furnizor
+acreditat;
+8. secțiunea "Petiții" respectă prevederile legale în vigoare, cu trimitere la posibilitatea înaintării de
+petiții către Autoritatea de Supraveghere Financiară (A.S.F.) prin furnizarea datelor de legătură către
+rubrica aferentă petițiilor, disponibilă pe site-ul A.S.F., precum și la posibilitatea soluționării pe cale
+amiabilă a disputelor.
+B. Comercializarea electronică se organizează pe două secțiuni distincte și clar delimitate cu acces
+securizat, astfel:
+1. prima secțiune este destinată distribuitorilor prevăzuți la art. 33 alin. (2) din prezenta normă și
+angajaților acestora care au drept de utilizare și acces în baza deținerii unui cod RAF; autentificarea
+persoanelor menționate anterior se realizează utilizând tehnici de autentificare securizată puse la
+dispoziție de către entitatea care utilizează mijloace de comercializare electronică și permite inclusiv
+emiterea unui contract de asigurare; pentru asigurările încheiate, care rulează pe terminale mobile, pot
+fi dezvoltate și folosite mecanisme de semnare electronică sau biometrică a contractelor de asigurare;
+stocarea datelor legate de semnătura electronică calificată sau avansată sau legate de caracteristicile
+semnăturii biometrice captate pe un ecran tactil (viteză, ritm, accelerație, presiune) se face în mod
+securizat prin mecanisme specifice care să asigure inclusiv nerepudierea acestei operațiuni;
+2. a doua secțiune este destinată clienților potențiali și/sau finali, care permite înaintarea de oferte,
+comparații, înregistrări de cereri de ofertă și/sau comenzi de emitere; această secțiune poate permite
+
+emiterea contractului după îndeplinirea cerințelor legale privind emiterea contractelor de asigurare la
+distanță, în condițiile în care platforma este prevăzută cu un sistem de înrolare, administrare și
+autentificare al clienților, utilizând tehnici de autentificare securizată puse la dispoziție de către
+distribuitorul care utilizează mijloace de comercializare electronică, iar clientul care lansează ordinul
+de emitere a contractului este autentificat; în vederea emiterii contractului de asigurare; pentru
+securitatea datelor și identificarea clientului, acesta se autentifică printr-un cont de acces.
+C. Informații minime privind informarea corectă și transparentă a clienților
+1. Informațiile obligatorii prevăzute de prevederile legale cu privire la informarea clienților și obținerea
+de informații de la aceștia se prezintă sub forma unor ferestre noi distincte sau prin legături distincte
+către pagini care conțin aceste informații, înainte ca potențialul client să finalizeze etapele comenzii.
+2. Înainte de finalizarea comenzii, clientul confirmă citirea termenilor de încheiere și clauzele
+contractului de asigurare, drepturile și obligațiile care îi revin, iar prin bifarea căsuței corespunzătoare
+atestă faptul că acesta a înțeles, a acceptat termenii și condițiile contractului de asigurare, respectiv
+este de acord cu emiterea poliței de asigurare.
+3. Pentru a avea garanția parcurgerii documentelor menționate la pct. 1 și 2, căsuța de acceptare a
+condițiilor sau de închidere a ferestrei este vizibilă numai după parcurgerea întregului text.
+4. Oferta generată și înaintată conține cel puțin următoarele:
+a) datele de identificare ale bunului de asigurat și ale clientului/potențialului client;
+b) întrebările asigurătorului/intermediarului necesare încadrării în clase de risc, după caz;
+c) răspunsurile potențialului client la întrebările de la lit. b) și în baza cărora a fost calculată oferta
+de către sistemul informatic;
+d) sumele asigurate;
+e) franșize, dacă este cazul, cu precizarea clară a cuantumului acestora, a cazurilor în care se aplică
+și asupra sumelor la care se aplică (dacă sunt exprimate procentual);
+f) perioada asigurată;
+g) riscurile asigurate;
+h) excluderile;
+i) acoperirea teritorială a riscurilor;
+j) prețul total pe care potențialul client îl are de plătit, cu evidențierea taxelor, costurilor suplimentare
+ori cheltuielilor aferente și a oricărui cost suplimentar rezultat din contractarea asigurării prin
+utilizarea mijloacelor de comercializare electronică;
+k) comisionul intermediarului/intermediarilor, în cazul polițelor RCA;
+l) clasa Bonus/Malus, în cazul polițelor RCA sau oricând se aplică;
+m) perioada valabilității ofertei;
+n) codul unic de confirmare a ofertei;
+o) necesitatea de efectuare sau nu a unei inspecții de risc;
+p) eventualele documente solicitate în vederea semnării contractului de asigurare;
+q) informațiile privind modalitățile de plată și de realizare a acesteia;
+r) informații privind termenele și condițiile de exercitare a dreptului de retragere din contract,
+inclusiv consecințele exercitării acestuia, în condițiile legislației aplicabile;
+s) informațiile privind existența sau inexistența dreptului asigurătorului/asiguratului de a rezilia
+contractul înainte de termen, drepturile, obligațiile și eventualele penalități impuse ori care decurg
+din aceasta;
+
+t) orice clauză contractuală prin care este indicată legislația aplicabilă și/sau instanța competentă cu
+soluționarea eventualelor litigii între părți;
+u) existența unor fonduri de garantare sau a unor mecanisme de compensare, cu precizarea în clar și
+la loc vizibil a fondului de garantare la care participă asigurătorii care au generat oferta;
+v) alte informații conform prevederilor legale;
+5. prețurile afișate prin mijloacele de comercializare electronică nu pot fi diferite de sumele
+încasate/plătite de clienți și înscrise în contractul de asigurare/chitanța fiscală/ordinul de
+plată/confirmarea de plată; în acest sens, aceste informații se afișează distinct și în mod explicit.
+D. Elemente minime de comparație pentru realizarea unei oferte comparative sunt următoarele:
+1. tipul contractului de asigurare, dacă este de tip "toate riscurile" sau de tip "riscuri nominalizate";
+2. sumele asigurate, diferențiate pe riscuri acoperite, dacă este cazul, și condițiile aplicabile acestora
+conform condițiilor de asigurare;
+3. acoperirile și durata acestora;
+4. excluderile;
+5. limita/limitele de despăgubire, dacă există;
+6. franșizele și detalierea acestora;
+7. acoperirea teritorială oferită de contractul de asigurare;
+8. informațiile privind prima de asigurare, modalitățile și frecvența de plată și de realizare a acesteia;
+9. taxele de emitere, de administrare și de reziliere;
+10. garanțiile produsului;
+11. denumirea asigurătorului emitent.
+
+ANEXA 15
+Autorizarea sucursalelor OCDE
+Solicitarea și documentația pentru obținerea autorizației de funcționare pentru sucursala OCDE
+SECȚIUNEA A
+Solicitarea
+1. Denumirea intermediarului în statul terț aderent la Codurile OCDE în care se află sediul social al
+acestuia
+2. Numărul de înregistrare al intermediarului în statul terț aderent la Codurile OCDE în care se află
+sediul social
+3. Codul unic de înregistrare/codul LEI al intermediarului în statul terț aderent la Codurile OCDE,
+precum și codul LEI al sucursalei OCDE
+4. Denumirea și datele de contact ale autorității naționale competente din statul terț aderent la Codurile
+OCDE
+5. Numărul de înregistrare la oficiul registrului comerțului din România a sucursalei intermediarului
+din statul terț aderent la Codurile OCDE
+6. Reprezentantul legal al/Mandatarul sucursalei din statul terț aderent la Codurile OCDE și datele de
+contact ale acestuia
+7. Datele referitoare la alte persoane de contact ale sucursalei OCDE
+8. Denumirea sucursalei înregistrate la oficiul registrului comerțului aferent adresei la care are sediul
+social
+9. Clasele de asigurări și riscurile pe care sucursala OCDE intenționează să le distribuie în România
+10. Data și semnătura reprezentantului legal al sucursalei OCDE
+SECȚIUNEA B
+Documentația anexată solicitării
+1. Anexat solicitării se depun următoarele:
+a) dovada înregistrării intermediarului care solicită autorizarea sucursalei OCDE pe teritoriul
+României în registrul din statul terț prin remiterea unui extras din registrul din acel stat sau a unui
+document similar care să ateste cel puțin înmatricularea intermediarului în statul terț aderent la
+Codurile OCDE și identitatea reprezentanților legali ai acestuia;
+b) declarația semnată de conducerea intermediarului din statul terț aderent la Codurile OCDE privind
+respectarea cerințelor prevăzute la art. 11 din Legea nr. 236/2018 privind distribuția de asigurări, cu
+modificările și completările ulterioare;
+c) lista acționarilor direcți ce dețin participații calificate la intermediarul din statul terț aderent la
+Codurile OCDE;
+2. documentația care atestă respectarea cerințelor privind depozitul constituit conform prevederilor art.
+53 alin. (8) lit. a) din prezenta normă, cu modificările și completările ulterioare;
+3. documentația pentru aprobarea mandatarului care atestă respectarea cerințelor prevăzute la art. 53
+alin. (8) lit. f) din prezenta normă;
+4. organigrama sucursalei și estimarea resurselor umane ale acesteia;
+5. copia documentului care atestă viramentul taxei de autorizare în contul A.S.F., conform
+reglementărilor privind veniturile A.S.F.
+
+ANEXA 16
+RAPORTĂRI
+multiagenți privind activitatea de distribuție
+- Raportare trimestrială –
+Tip multiagent*
+Număr reclamații,cumulat de la începutul
+anului
+* Se completează cu multiagenți - instituții de credit, multiagenți - firme de investiții, multiagenți persoane fizice, multiagenți persoane juridice,
+multiagenți auxiliari persoane fizice, multiagenți auxiliari persoane juridice.
+Denumirea Numărul
+Nr. de Valoarea primelor
+societății/agentului distribuite , cumulat de la Total venituri din reclamațiilor
+5
+contracte
+general de
+Tip Clasa de emise, începutul anului activitatea de primite
+management și,
+Asigurare2 asigurare3 cumulat de la în distribuție , cumulat de
+6
+după caz, a încasate
+începutul Total, din la începutul anului
+asigurătorului conturile
+anului 4 care:
+mandant¹ proprii
+1 2 3 4 5 6 7 8
+*) informațiile privind contractele raportate în cadrul anexei au ca dată de referință data emiterii contractului; pentru aniversări ale polițelor multianuale,
+data aniversării (subscrierii) se consideră data emiterii; contractele se raportează în clasa de asigurare aferentă riscului principal și se numără o singură
+dată pe clasa respectivă;
+1 Se raportează societățile sau agentul general de management sub răspunderea cărora/căruia multiagentul desfășoară activitate de distribuție; în cazul
+agentului general de management se identifică și fiecare asigurător ale cărui produse sunt distribuite, pe rânduri distincte pentru fiecare combinație agent
+general de management/asigurător și clasă de asigurare.
+2 Se completează cu Asigurari generale (AG) sau Asigurări de viață (AV);
+3 Se raportează clasele de asigurare așa cum sunt definite în anexa nr. 1, secțiunile A și C din Legea nr. 237/2015;
+4 Se raportează numărul total de contracte emise cumulat de la începutul anului din care se scade numărul contractelor anulate; în cazul în care au fost
+depuse rectificative pentru trimestrele anterioare, se va ține cont de numărul de contracte raportat conform rectificării; nu se scad contractele încetate din
+orice motiv, altul decât anularea (de ex. contractele a căror valabilitate încetează pe perioada de raportare/perioada cumulată - contracte sub-anuale);
+actele adiționale/suplimentele emise la contractele aflate în derulare la/emise de la începutul anului pentru care se face raportarea nu se numără ca fiind
+contracte noi și nu se raportează; nu se numără contractele raportate în anul anterior pentru care există rate aferente primelor distribuite raportate în anul
+curent;
+5 Se raportează primele distribuite aferente valorii veniturilor obținute din activitatea de distribuție raportate în col. 7;
+
+6 Se raportează veniturile obținute din activitatea de distribuție conform evidențelor contabile.
+Datele aferente acestui formular vor fi preluate din evidențele tehnico-operative ale multiagentului.
+
+ANEXA 17
+Elementele publicate privind accesul tehnic
+Machetă propusă pentru completarea proiectului
+Informațiile se publică pe site-ul societății și se actualizează la modificarea condițiilor tehnice.
+Element Informații publicate
+Solicitarea conectării Canalul de contact și documentele tehnice solicitate
+Etapele conectării Etapele de analiză testare și punere în funcțiune
+Funcționalități Serviciile disponibile și limitele accesului în funcție de mandat
+Caracteristici tehnice Interfețe formate de date cerințe de autentificare și compatibilitate
+Securitate Cerințele aplicabile accesului și schimbului de date
+Testare Documentația și condițiile accesului la mediul de testare dacă există
+Modificări suspendare și
+Canalele de notificare și criteriile aplicabile
+încetare
+Incidente și asistență Datele de contact și modalitatea de sesizare a problemelor tehnice
+Publicarea informațiilor nu impune divulgarea datelor a căror comunicare ar putea afecta securitatea
+sistemelor sau secretul comercial.

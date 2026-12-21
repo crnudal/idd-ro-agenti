@@ -8,10 +8,11 @@ LA CE FOLOSESC
 Toți trei lucrează pe pași și încheie fiecare răspuns cu blocul „CE FACI ACUM”: ce să verifici și ce prompt să trimiți mai departe.
 
 CONȚINUTUL PACHETULUI
-- D1_IDD_Redactare_instructiuni.txt, D2_IDD_Revizuire_instructiuni.txt, D3_IDD_Viata_UL_IL_documente_instructiuni.txt – instrucțiunile (fiecare sub 7.000 de caractere; limita e 8.000)
+- D1_IDD_Redactare_instructiuni.txt, D2_IDD_Revizuire_instructiuni.txt, D3_IDD_Viata_UL_IL_documente_instructiuni.txt – instrucțiunile (fiecare sub 7.800 de caractere; limita e 8.000)
 - Configurare_agenti.txt – nume, descrieri, site-uri, capabilități, prompturi de pornire
 - Pachet_cunostinte_IDD.txt – cerințele complete, de atașat în conversație pentru detalii
-- Teste_agenti.txt – 12 teste, cu un document de test
+- Teste_agenti.txt – 13 teste, cu un document de test
+- În repository, folderul documente/text – textul proiectului ASF, pe capitole, de atașat în conversație
 
 INSTALARE (pentru fiecare agent)
 1. Aplicația Microsoft 365 Copilot (desktop) sau m365.cloud.microsoft/chat, cu contul de serviciu. Dacă pe desktop nu apare „New agent”, creați agenții din browser; apar apoi și pe desktop.
@@ -21,10 +22,26 @@ INSTALARE (pentru fiecare agent)
 5. Knowledge > Enter URL: cele 4 site-uri; opriți Search all websites; porniți Only use specified sources.
 6. Capabilities: porniți Create documents, charts, and code; lăsați Create images oprit.
 7. Starter prompts: cele 4 din Configurare_agenti.txt.
-8. Testați în Try it (D1: T1–T4; D2: T5–T8; D3: T9–T12), apoi Create.
+8. Testați în Try it (D1: T1–T4; D2: T5–T8, T13; D3: T9–T12), apoi Create.
+
+CUM PRIMEȘTE AGENTUL DOCUMENTELE
+Copilot nu are acces la calculatorul vostru: nu poate deschide un folder sau o cale locală și nu caută singur fișiere. Agentul folosește doar ce atașați în conversație. Când are nevoie de textul normei, vă spune exact ce fișier să atașați.
+Două moduri de a atașa:
+1. De pe calculator: + > Upload images and files, apoi alegeți fișierele.
+2. Din OneDrive (mai comod): copiați o dată folderul documente/text în OneDrive; apoi, în conversație, tastați / și începutul numelui (de ex. ASF_proiect_04) și alegeți fișierul, sau folosiți + > Attach cloud files.
+Folosiți fișierele .txt din documente/text, nu PDF-ul de 91 de pagini: sunt mai mici și se citesc integral. Atașați cel mult 2 deodată.
+Ce să atașați, după document:
+- politica de distribuție și guvernanță: ASF_proiect_02_Cap_III_art_16-21.txt
+- procedura pentru intermediari: ASF_proiect_01_Cap_I-II_art_1-15.txt și ASF_proiect_02_Cap_III_art_16-21.txt
+- politica de acces IT: ASF_proiect_04_Cap_VI_art_33-39.txt și ASF_proiect_09_Anexe_13-17.txt (anexa 17)
+- vânzarea online: ASF_proiect_04_Cap_VI_art_33-39.txt și ASF_proiect_09_Anexe_13-17.txt (anexa 14)
+- contracte multiagent, MGA, bancassurance: ASF_proiect_03_Cap_IV-V_art_22-32.txt și ASF_proiect_06_Cap_IX-X_art_56-65.txt (art. 64)
+- documente pentru unit-linked și index-linked: ASF_proiect_03_Cap_IV-V_art_22-32.txt
+- notificări către agenți și termene: ASF_proiect_06_Cap_IX-X_art_56-65.txt
+- orice document: Pachet_cunostinte_IDD.txt, pentru rezumatul tuturor cerințelor
 
 CUM LUCRAȚI CU UN DOCUMENT NOU (agenții 1 și 3)
-1. Cereți documentul: „Redactează <documentul>.” Atașați, dacă aveți, șablonul intern și Pachet_cunostinte_IDD.txt.
+1. Cereți documentul: „Redactează <documentul>.” Atașați, dacă aveți, șablonul intern și fișierul din documente/text potrivit documentului.
 2. Agentul pune cel mult 5 întrebări, cu valori implicite. Răspundeți sau scrieți „folosește valorile implicite”.
 3. Agentul propune planul. Îl aprobați sau îl modificați.
 4. Agentul scrie câte 2 secțiuni. După fiecare răspuns citiți punctele de la „Verifică” și trimiteți promptul propus.

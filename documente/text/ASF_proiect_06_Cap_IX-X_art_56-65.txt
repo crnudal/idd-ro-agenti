@@ -1,0 +1,303 @@
+PROIECT ASF – NORMĂ PRIVIND DISTRIBUȚIA DE ASIGURĂRI (17.12.2026)
+Extras text: Capitolele IX–X: raportare, supraveghere, cooperare; dispoziții tranzitorii și finale (art. 56–65)
+Sursa: ASF_2026-12_Proiect_Norma_distributia_de_asigurari_abroga_N22-2021.pdf, extragere automată de text; tabelele din anexe pot fi deformate. Proiectul nu este în vigoare.
+
+CAPITOLUL IX
+Raportarea supravegherea și cooperarea
+Secțiunea 1 Raportări
+Articolul 56 Raportările intermediarilor principali
+(1) Intermediarii principali transmit A.S.F. raportările și informațiile solicitate în vederea desfășurării
+procesului de monitorizare și supraveghere, cu respectarea termenelor de transmitere a acestora către
+A.S.F.
+(2) Intermediarii principali se înregistrează ca utilizatori în aplicația ASF-EWS, în baza formularului
+de înregistrare publicat pe site-ul A.S.F.
+(3) Raportările transmise de către intermediarii principali, privind primele de asigurare distribuite,
+conțin informații care corespund evidenței tehnico-operative, iar raportarea privind veniturile realizate
+din activitatea de distribuție corespunde evidenței financiar-contabile.
+(4) Intermediarii principali transmit, la solicitarea A.S.F., în termenele indicate de aceasta, informații
+și documente necesare în vederea clarificării aspectelor rezultate din analiza raportărilor, inclusiv date
+și documente care stau la baza înregistrărilor în contabilitate și în evidența tehnico-operativă.
+(5) Raportările se transmit în format electronic în aplicația ASF-EWS, conducerea executivă își asumă
+realitatea și exactitatea informațiilor și datelor încărcate în aplicație și rămâne răspunzătoare pentru
+acestea.
+(6) Prevederile prezentului articol se aplică de către următoarele entități:
+a) companiile de brokeraj;
+b) instituțiile de credit și firmele de investiții, în calitate de intermediari principali;
+c) agenții generali de management;
+d) intermediarii de asigurări care desfășoară activitate de distribuție pe teritoriul României în baza
+dreptului de stabilire.
+
+(7) Intermediarii principali transmit A.S.F. următoarele raportări:
+a) raportări anuale:
+(i) situațiile financiare anuale/raportări contabile anuale, conform reglementărilor contabile în
+vigoare;
+(ii) raportări referitoare la auditarea sistemelor informatice, conform reglementărilor în vigoare
+privind gestionarea riscurilor operaționale generate de sistemele informatice;
+b) raportări semestriale: raportări contabile, conform reglementărilor contabile în vigoare;
+c) raportări trimestriale:
+(i) raportarea privind activitatea de distribuție, conform anexei nr. 6;
+(ii) raportarea privind activitatea de distribuție pe teritoriul altor state membre, conform machetei
+nr. 2 din anexa nr. 7, pentru intermediarii principali care au notificat extinderea activității de
+distribuție; raportarea include și activitatea desfășurată de către intermediarii secundari care au
+notificat la A.S.F. desfășurarea activității de distribuție pe teritoriul altor state membre, sub
+răspunderea intermediarilor principali;
+(iii) raportarea privind situația veniturilor obținute de intermediarii principali, conform anexei nr. 8;
+(iv) raportarea privind situația activelor și pasivelor bilanțiere deținute de intermediarii principali,
+conform anexei nr. 9;
+(v) raportarea privind situația datoriilor și a creanțelor din activitatea de distribuție a intermediarilor
+principali și a indicatorilor privind capitalurile proprii, conform anexei nr. 10;
+(vi) raportarea privind taxa de funcționare/distribuție datorată din desfășurarea activității de
+distribuție și situațiile rectificative aferente, conform reglementărilor în vigoare privind veniturile
+A.S.F.
+(8) Raportările menționate la alin. (7) sunt transmise la A.S.F. astfel:
+a) companiile de brokeraj și agenții generali de management transmit toate raportările menționate la
+alin. (7);
+b) instituțiile de credit și firmele de investiții, în calitate de intermediari principali transmit
+raportările menționate la alin. (7), cu excepția celor de la lit. a) pct. (i), lit b) și lit. c) pct. (iv);
+c) intermediarii principali de asigurări care desfășoară activitate de distribuție pe teritoriul României
+în baza dreptului de stabilire transmit raportările menționate la alin. (7) lit. a) pct. (i), lit. b) și lit. c)
+pct. (i).
+(9) Fără a aduce atingere termenelor prevăzute la art. 59 alin. (1), în situația în care, într-o perioadă de
+6 luni consecutiv, intermediarii principali nu au transmis nicio raportare către A.S.F., aceștia sunt
+sancționați conform art. 28 alin. (3) lit. b) din Legea nr. 236/2018.
+(10) Intermediarii principali care desfășoară activități de gestionare a daunelor transmit A.S.F., distinct
+pentru fiecare asigurător, informații privind numărul și valoarea daunelor avizate, plătite și respinse.
+(11) Intermediarii principali transmit A.S.F., distinct pentru fiecare asigurător, informații privind
+numărul și obiectul petițiilor primite.
+(12) La stabilirea obligațiilor de raportare aplicabile intermediarilor principali care desfășoară
+activitate de distribuție pentru asigurători din alte state membre, A.S.F. are în vedere informațiile
+disponibile prin mecanismele de cooperare și schimb de informații cu autoritățile competente din
+celelalte state membre, în vederea evitării raportării acelorași informații.
+(13) Conducerea executivă răspunde pentru integralitatea și coerența informațiilor raportate, inclusiv
+a celor agregate pentru rețeaua proprie de distribuție, și atunci când unele activități sunt desfășurate de
+terți.
+Articolul 57 Raportările societăților și ale sucursalelor din state membre
+
+Societățile de asigurare și sucursalele stabilite pe teritoriul României în baza dreptului de stabilire
+respectă, în mod similar, prevederile aplicabile intermediarilor principali menționate la art. 56 alin. (1),
+(2), (4) și (5) și transmit A.S.F. raportări privind activitatea de distribuție, astfel:
+a) prin personal propriu, reprezentat de angajați, și prin comercializare electronică prin platforme
+proprii, conform anexei nr. 11;
+b) prin intermediari principali, conform machetei nr. 1 din anexa nr. 12;
+c) prin intermediari secundari, conform machetei nr. 2 din anexa nr. 12;
+d) prin intermediari exceptați, conform machetei nr. 3 din anexa nr. 12;
+e) pe teritoriul altor state membre, conform machetei nr. 1 din anexa nr. 7, pentru societățile care au
+notificat extinderea activității de distribuție; raportarea include și activitatea desfășurată de către
+intermediarii secundari care au notificat la A.S.F. desfășurarea activității de distribuție pe teritoriul
+altor state membre, sub răspunderea societăților.
+Articolul 58 Raportările multiagenților și raportarea anuală a structurii activității
+(1) Multiagentul transmite trimestrial A.S.F. lista societăților de asigurare sau identitatea agentului
+general de management sub răspunderea cărora/căruia desfășoară activitate de distribuție, cu
+identificarea asigurătorilor ale căror produse sunt distribuite, numărul contractelor distribuite, valoarea
+primelor distribuite, valoarea veniturilor din activitatea de distribuție și numărul reclamațiilor primite,
+conform anexei nr. 16.
+(2) Prevederile alin. (1) se aplică și multiagenților auxiliari.
+(3) Intermediarii principali și multiagenții raportează anual A.S.F. structura activității de distribuție pe
+clase de risc, cu evidențierea distinctă a volumului de prime intermediate.
+Articolul 59 Termenele raportărilor și moneda de raportare
+(1) Raportările prevăzute la art. 56 alin. (7) lit. a), b) și c) pct. (vi) se transmit până la termenul stabilit
+prin reglementările în vigoare aplicabile.
+(2) Raportările trimestriale prevăzute la art. 56 alin. (7) lit. c) pct. (i) - (v), art. 57 și art. 58 alin. (1) și
+(2) se transmit până în ultima zi calendaristică a lunii următoare încheierii trimestrului pentru care se
+face raportarea.
+(3) Rectificările raportărilor trimestriale prevăzute la art. 56 alin. (7) lit. c) pct. (i) - (v), art. 57 și art.
+58 alin. (1) și (2) se întocmesc și transmite la A.S.F. ori de câte ori se constată erori/diferențe față de
+raportarea inițială, cu excepția rectificărilor raportărilor aferente trimestrului IV care se transmit la
+termenul prevăzut pentru transmiterea situațiilor financiare anuale/ raportărilor contabile anuale,
+conform reglementărilor în vigoare aplicabile.
+(4) Moneda de raportare este moneda națională (RON).
+(5) Valoarea de conversie în moneda de raportare a valorilor exprimate în valută este aceeași cu
+valoarea de conversie utilizată în scop contabil.
+(6) Raportarea trimestrială a multiagenților și raportările prevăzute la art. 56 alin. (10) și (11) se
+transmit până în ultima zi calendaristică a lunii următoare încheierii trimestrului.
+(7) Prin excepție de la art. 56 alin. (5), raportările prevăzute la art. 56 alin. (10) se transmit prin e-mail,
+la adresa indicată pe site-ul A.S.F.
+(8) Societățile și companiile de brokeraj transmit A.S.F., anual, împreună cu situațiile financiare
+anuale, lista actualizată a intermediarilor exceptați cu care colaborează, în termenul prevăzut la alin.
+(1).
+Secțiunea 2 Supravegherea și cooperarea
+Articolul 60 Activitățile și instrumentele de supraveghere ale A S F
+
+(1) A.S.F. exercită un proces de supraveghere, monitorizare și control permanent al activității
+distribuitorilor, precum și controale periodice și inopinate la sediile acestora.
+(2) Supravegherea, monitorizarea și controlul permanent se efectuează de la sediul A.S.F., de către
+structurile de specialitate, prin analizarea și verificarea:
+a) datelor din raportările și informările/rapoartele, periodice sau anuale, stabilite prin lege, prezenta
+normă și alte reglementări incidente;
+b) documentelor și informațiilor solicitate de A.S.F., a politicilor proprii și procedurilor interne ale
+distribuitorilor, inclusiv cele privind evaluarea riscurilor curente și potențiale de conduită în relația
+cu clienții sau potențialii clienți, ale căror elemente sunt descrise în cap. III;
+c) datelor și informațiilor transmise de societăți în vederea determinării de către A.S.F. a
+indicatorilor de risc;
+d) documentelor și informațiilor care necesită aprobarea modificărilor efectuate de către
+intermediarii principali;
+e) respectării termenelor de prezentare a raportărilor, rapoartelor, informărilor, documentelor și
+informațiilor prevăzute la lit. a)-c).
+(3) Monitorizarea permanentă și supravegherea realizate prin structurile A.S.F. menționate la alin. (2)
+se pot efectua și prin:
+a) solicitarea de date și informații suplimentare în cadrul acțiunilor de supraveghere tematică;
+b) analizarea rezultatelor obținute de către A.S.F. ca urmare a evaluării serviciilor și produselor
+oferite clienților sau potențialilor clienți prin metoda clientului misterios;
+c) analizarea sesizărilor care vizează potențiale încălcări ale prevederilor legale, ale regulilor de
+conduită, deontologiei profesionale sau ale principiilor bunei administrări, eficienței, eficacității,
+economicității și transparenței.
+(4) În aplicarea prevederilor art. 4 alin. (25) din Legea nr. 236/2018, raportările privind încălcările
+efective sau potențiale ale prevederilor legale privind distribuția de asigurări și/sau reasigurări și
+activitățile desfășurate de către distribuitori sunt primite de către A.S.F. prin intermediul unor canale
+de comunicare care sunt sigure și asigură confidențialitatea.
+(5) Raportarea încălcărilor prevăzută la alin. (4) se realizează conform procedurilor interne A.S.F.
+disponibile pe site-ul autorității.
+(6) În urma acțiunilor de prevenție în aplicarea prevederilor alin. (2) și (3), A.S.F. poate emite
+recomandări distribuitorilor, conform prevederilor art. 4 alin. (41) din Legea nr. 236/2018, pentru
+remedierea eventualelor deficiențe constatate.
+(7) În analizarea documentelor prevăzute la alin. (2) lit. b), A.S.F., prin structurile de specialitate, poate
+solicita conducerii distribuitorilor explicații însoțite de înscrisuri doveditoare, în vederea clarificării
+anumitor aspecte privind nerespectarea politicilor proprii privind conduita în relația cu clienții,
+neadoptarea sau privind adoptarea ineficientă de măsuri de diminuare a riscurilor asociate clienților,
+în legătură cu un anumit produs și/sau un anumit canal de distribuție sau o activitate anume, după caz.
+(8) În cadrul procesului de supraveghere, A.S.F. verifică politicile și/sau procedurile interne ale
+societăților în mod proporțional cu natura, amploarea și complexitatea activității desfășurate.
+(9) În cazul intermediarilor de asigurări și intermediarilor de asigurări auxiliare, A.S.F. verifică
+politicile și/sau procedurile interne în mod proporțional cu dimensiunea acestora, reflectată în volumul
+primelor distribuite și numărul de distribuitori persoane fizice.
+(10) A.S.F., prin intermediul structurilor de specialitate, desfășoară activități de control periodic și
+inopinat privind activitatea distribuitorilor, în conformitate cu reglementările în vigoare aplicabile,
+pentru verificarea aspectelor de conformitate și de risc prevăzute de legislația privind distribuția de
+asigurări, inclusiv în ceea ce privește conduita acestora în relația cu clienții.
+
+Articolul 61 Măsurile A S F
+Rezultatele obținute de A.S.F. în urma analizării informațiilor și datelor solicitate în procesul de
+supraveghere, monitorizare și control, menționat la art. 60, sunt comunicate distribuitorilor potrivit
+reglementărilor în vigoare privind activitatea de control desfășurată de către A.S.F.
+Articolul 62 Cooperarea cu autoritățile competente din statele membre
+(1) În aplicarea prevederilor Legii nr. 236/2018 privind activitatea transfrontalieră se respectă
+prevederile Deciziei EIOPA-BoS/18-340.
+(2) A.S.F. transmite supraveghetorului din statul membru de origine informații specifice, adecvate
+exercitării procesului de supraveghere, care se pot referi la:
+a) standardele de conduită profesională;
+b) practicile comerciale neadecvate;
+c) persoanele fizice care fac parte din conducerea intermediarului;
+d) reclamațiile primite din partea contractanților, beneficiarilor sau terțelor persoane interesate.
+CAPITOLUL X
+Dispoziții tranzitorii și finale
+Articolul 63 Dispoziții comune și finale
+(1) Activitățile de publicitate ale intermediarilor sunt efectuate cu respectarea prevederilor legale, în
+scopul protejării interesului public.
+(2) Ori de câte ori se menționează în cuprinsul prezentei norme sintagma sediu principal se înțelege
+atât sediul social, cât și o altă locație în care intermediarii își desfășoară activitatea principală în mod
+curent.
+(3) În cazul în care A.S.F. constată încălcarea prevederilor alin. (1) de către intermediari, solicită
+încetarea imediată a acestor practici, iar în caz contrar:
+a) aplică sancțiunile prevăzute de legislația în vigoare;
+b) informează autoritatea competentă din statul membru de origine, în cazul în care intermediarii își
+desfășoară activitatea conform prevederilor cap. VIII.
+(4) Societățile și intermediarii principali, autorizați sau avizați, afișează la loc vizibil copii ale
+certificatelor de înmatriculare sau înregistrare emise pe hârtie de Comisia de Supraveghere a
+Asigurărilor/A.S.F. sau prezintă/publică certificatul electronic emis de A.S.F., la toate sediile
+principale și secundare, inclusiv punctele de lucru.
+(5) Garanția echivalentă prevăzută la art. 11 alin. (1) - (3) din Legea nr. 236/2018 reprezintă garanția
+sub
+(6) Documentele și informațiile prevăzute în prezenta normă sunt transmise în limba română, iar pentru
+documentele emise într-o limbă străină se transmite o copie autentificată în țara de origine, împreună
+cu traducerea legalizată sau se aplică legislația europeană în vigoare în ceea ce privește cazierele
+judiciare și fiscale multilingve.
+(7) Fără a aduce atingere obligațiilor de radiere de către societăți și intermediarii principali a
+intermediarilor secundari, conform art. 11 alin. (11), A.S.F. radiază angajații și intermediarii secundari,
+dispozițiile art. 28 alin. (1) lit. r) din Legea nr. 236/2018 fiindu-le, în continuare, incidente.
+(8) Decizia de autorizare, aprobare sau avizare, de suspendare, de interzicere și de retragere a
+autorizației, aprobării sau a avizului, după caz, a societăților și intermediarilor principali se publică în
+Monitorul Oficial al României, Partea I.
+(9) Distribuitorii informează clienții asupra obligațiilor care le revin clienților, menționate în
+prevederile legale.
+
+(10) Distribuitorii utilizează datele cu caracter personal, inclusiv date sensibile privind sănătatea sau
+istoricul raportat la riscul asigurat, în scopul emiterii și/sau administrării contractelor de asigurare sau
+al instrumentării dosarelor de daune, după caz, cu respectarea legislației referitoare la prelucrarea
+datelor cu caracter personal și libera circulație a acestor date.
+(11) Documentele solicitate potrivit prezentei norme se pot transmite electronic A.S.F., cu respectarea
+condițiilor specifice privind autenticitatea și certificarea acestora.
+(12) Distribuitorii păstrează documentele aferente activității de distribuție prevăzute de Legea nr.
+236/2018 și de prezenta normă, precum și istoricul modificărilor acestora, și asigură integritatea,
+trasabilitatea și accesibilitatea acestora.
+(13) Distribuitorii persoane juridice respectă prevederile reglementărilor emise de A.S.F. privind
+organizarea activității de arhivă.
+(14) Pentru intermediarii secundari persoane fizice, păstrarea documentelor prevăzute la alin. (12)
+poate fi asigurată de societatea sau intermediarul principal pentru care desfășoară activitate de
+distribuție, potrivit contractului încheiat între părți, cu asigurarea accesului intermediarului secundar
+la documentele aferente activității sale, inclusiv după încetarea colaborării, pe durata termenelor de
+păstrare aplicabile.
+Articolul 64 Dispoziții tranzitorii
+(1) La data intrării în vigoare a prezentei norme, persoanele juridice înregistrate în categoria agenților
+afiliați se reclasifică în categoria multiagenților, fără parcurgerea procedurii de avizare prevăzute la
+art. 10 și fără plata taxei de avizare, cu respectarea condițiilor prevăzute la art. 24 până la data de 1
+februarie 2027.
+(2) Persoanele fizice și juridice înregistrate la data intrării în vigoare a prezentei norme în categoriile
+de agenți optează pentru desfășurarea activității în calitate de agent exclusiv sau multiagent, în termen
+de 6 luni de la data intrării în vigoare a prezentei norme; prevederea se aplică și pentru agenții auxiliari.
+(3) Opțiunea prevăzută la alin. (2) se notifică A.S.F.; în cazul opțiunii pentru calitatea de multiagent,
+desfășurarea activității în această calitate este permisă în condițiile alin. (6).
+(4) Agenții pot continua activitatea de distribuție în condițiile existente la data intrării în vigoare a
+prezentei norme până la înregistrarea în categoria pentru care au optat sau, dacă opțiunea nu este
+exercitată, până la împlinirea termenului prevăzut la alin. (2), cu respectarea alin. (12).
+(5) În cazul neexercitării opțiunii în termenul prevăzut la alin. (2), entitățile se consideră încadrate în
+categoria agent exclusiv; prevederea se aplică și în cazul agenților auxiliari exclusivi.
+(6) Desfășurarea activității de distribuție în calitate de multiagent de către entitățile prevăzute la alin.
+(2) este permisă numai după exercitarea expresă a opțiunii, obținerea avizului A.S.F. și înregistrarea
+potrivit art. 10; prevederea se aplică și pentru multiagenții auxiliari.
+(7) Multiagenții care au optat pentru această categorie asigură respectarea condițiilor de la art. 24.
+(8) De la data reclasificării potrivit alin. (1), respectiv de la data înregistrării în categoria pentru care
+au optat sau, dacă opțiunea nu este exercitată, de la data împlinirii termenului prevăzut la alin. (2),
+agenții și agenții afiliați utilizează în toate documentele noi emise în legătură cu activitatea de
+distribuție, inclusiv în corespondența cu terții, sintagmele prevăzute la art. 7 alin. (1) lit. g), art. 8 alin.
+(1) lit. a) și art. 9 alin. (1) lit. a), după caz.
+(9) Orice trimitere din actele normative, actele individuale și documentele emise sau aprobate de
+A.S.F., precum și din contractele, formularele, evidențele și documentele întocmite de societăți sau
+distribuitori anterior intrării în vigoare a prezentei norme la noțiunea de agent afiliat se consideră a fi
+făcută la noțiunea de multiagent, iar cea de agent, după caz, la agent exclusiv sau multiagent;
+prevederea se aplică și agenților auxiliari.
+
+(10) Intermediarii autorizați / înregistrați prevăzuți de prezenta normă își adaptează documentele
+privind desfășurarea activității la prevederile prezentei norme în termen de 6 luni de la data intrării în
+vigoare a prezentei norme.
+(11) În maximum 3 luni de la intrarea în vigoare, agenții care intenționează să desfășoare activitate în
+calitate de multiagent notifică această intenție primei societăți sau primului agent general de
+management prin intermediul căreia/căruia solicită avizul; entitatea respectivă efectuează verificările
+și transmite A.S.F. documentația potrivit art. 10.
+(12) Până la emiterea avizului și înregistrarea potrivit art. 10, persoanele prevăzute la alin. (11)
+continuă activitatea în condițiile aplicabile categoriei în care sunt înregistrate și nu pot începe
+activitatea în calitate de multiagent.
+(13) Persoanele care, la data intrării în vigoare, desfășoară activități care intră sub incidența
+dispozițiilor privind agenții generali de management notifică A.S.F. în termen de 3 luni de la această
+dată.
+(14) Persoanele prevăzute la alin. (13) pot continua activitatea în această formă cel mult 12 luni de la
+data intrării în vigoare a prezentei norme, termen în care solicită și obțin autorizarea și înregistrarea în
+calitate de agent general de management, potrivit prevederilor aplicabile; în cazul neobținerii
+autorizației în termenul prevăzut, acestea încetează desfășurarea activităților care intră sub incidența
+dispozițiilor privind agenții generali de management.
+(15) Soluțiile informatice utilizate la data intrării în vigoare se adaptează cerințelor cap. VI până la 30
+iunie 2027.
+(16) Societățile își adaptează politicile, procedurile și raporturile contractuale existente la cerințele art.
+38 în termen de 12 luni de la intrarea în vigoare.
+(17) Cererile de autorizare, avizare sau înregistrare aflate în curs de soluționare la data intrării în
+vigoare rămân supuse prevederilor în vigoare la data depunerii cererii, potrivit art. 6 alin. (2) din Legea
+nr. 287/2009 privind Codul civil, republicată, cu modificările ulterioare.
+(18) Distribuitorii se conformează noilor cerințe de raportare prevăzute în cap. IX și în anexele
+aferente în termen de 6 luni de la data intrării în vigoare a prezentei norme. Până la împlinirea acestui
+termen, raportările existente se transmit potrivit cerințelor aplicabile anterior intrării în vigoare a
+prezentei norme. Prima raportare potrivit noilor cerințe se întocmește pentru prima perioadă de
+raportare care începe după împlinirea termenului de 6 luni și se transmite în termenele prevăzute la
+art. 59.
+Articolul 65 Intrarea în vigoare abrogări și sancțiuni
+(1) Prezenta normă se publică în Monitorul Oficial al României, Partea I, și intră în vigoare la data
+publicării.
+(2) La data intrării în vigoare se abrogă Norma Autorității de Supraveghere Financiară nr. 22/2021
+privind distribuția de asigurări, publicată în Monitorul Oficial al României, Partea I, nr. 835 din 1
+septembrie 2021, cu modificările și completările ulterioare.
+(3) Nerespectarea prevederilor prezentei norme se sancționează conform cap. VIII din Legea nr.
+236/2018.
+(4) Nerespectarea prevederilor prezentei norme de către sucursalele OCDE se sancționează conform
+art. 28 și 29 din Legea nr. 236/2018.
+(5) Anexele nr. 1–17 fac parte integrantă din prezenta normă.
+Președintele Autorității de Supraveghere Financiară
+[numele și prenumele]
+București [data] Nr [numărul]

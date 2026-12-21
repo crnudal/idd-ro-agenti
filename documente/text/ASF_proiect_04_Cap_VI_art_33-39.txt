@@ -1,0 +1,210 @@
+PROIECT ASF – NORMĂ PRIVIND DISTRIBUȚIA DE ASIGURĂRI (17.12.2026)
+Extras text: Capitolul VI: distribuția prin mijloace electronice (art. 33–39)
+Sursa: ASF_2026-12_Proiect_Norma_distributia_de_asigurari_abroga_N22-2021.pdf, extragere automată de text; tabelele din anexe pot fi deformate. Proiectul nu este în vigoare.
+
+CAPITOLUL VI
+Distribuția prin mijloace electronice
+Articolul 33 Distribuția prin mijloace electronice
+
+(1) Comercializarea electronică se efectuează de către distribuitorii prevăzuți la alin. (2), în special cu
+respectarea prevederilor art. 14, 15, 25 și 27 din Legea nr. 236/2018, în cazul distribuției produselor
+de investiții bazate pe asigurări.
+(2) Pot dezvolta intern și/sau implementa soluții informatice următorii distribuitori:
+a) asigurători autorizați de A.S.F.;
+b) agenții exclusivi, multiagenții, agenții auxiliari exclusivi și multiagenții auxiliari;
+c) intermediarii principali autorizați/avizați de A.S.F.;
+d) asistenții și asistenții auxiliari;
+(3) Dezvoltarea soluțiilor informatice de către distribuitorii prevăzuți la alin. (2) lit. b) și d) se
+realizează cu condiția ca acestea să fie verificate de către distribuitorii prevăzuți la alin. (2) lit. a) și c)
+privind respectarea prevederilor legale, inclusiv privind respectarea măsurilor de identificare a
+clienților; aceștia răspund pentru desfășurarea activității de distribuție.
+(4) În cazul distribuitorilor prevăzuți la alin. (2) lit. c) și d), soluțiile informatice dezvoltate de aceștia
+sunt avizate și de către asigurători conform prevederilor din acordul cu aceștia în cazul intermediarilor
+principali și/sau, după caz, numai de intermediarul principal pentru intermediarii secundari atunci când
+acordul cu asigurătorul prevede această posibilitate.
+(5) Soluțiile informatice prevăzute la alin. (2) sunt realizate cu respectarea cerințelor cu privire la
+informarea corectă și transparentă a clienților și conțin cel puțin elementele de prezentare, conținut și
+securitate, așa cum sunt prevăzute în anexa nr. 14.
+(6) Distribuitorii prevăzuți la alin. (2) care utilizează mediul on-line și mijloacele de comercializare
+electronică își desfășoară activitatea prin angajați sau prin colaboratori cu contract de agent exclusiv,
+multiagent, agent auxiliar exclusiv, multiagent auxiliar, asistent sau asistent auxiliar, după caz.
+(7) Comercializarea electronică desfășurată de intermediarii exceptați se desfășoară prin platformele
+distribuitorilor prevăzuți la alin. (2) lit. a) sau c), după caz.
+(8) Fără a aduce atingere alin. (7), comercializarea electronică se poate realiza de intermediarii
+exceptați și prin funcționalități dezvoltate de către distribuitorii prevăzuți la alin. (2) lit. a) și c), în
+platformele proprii ale intermediarilor exceptați.
+(9) Distribuitorii prevăzuți la alin. (2) lit. c) desfășoară activitatea menționată la alin. (8), ulterior
+obținerii acordului asigurătorilor autorizați în statele membre ale Uniunii Europene care își desfășoară
+activitatea în România în baza dreptului de stabilire.
+(10) Prevederile alin. (5) sunt respectate și de către distribuitorii înregistrați în alte state membre care
+desfășoară activitate de distribuție în România, în baza libertății de a presta servicii sau a dreptului de
+stabilire, în cazul în care aceștia comercializează electronic contracte de asigurare.
+(11) Distribuitorii prevăzuți la alin. (2) asigură actualizarea soluțiilor informatice ori de câte ori este
+necesar pentru respectarea modificărilor legislative incidente și pentru menținerea cerințelor de
+securitate și funcționalitate prevăzute de prezenta normă.
+(12) A.S.F. poate interzice comercializarea electronică în situația nerespectării prevederilor legale.
+Articolul 34 Furnizorii soluțiilor informatice
+(1) Distribuitorii prevăzuți la art. 33 alin. (2), care încheie contracte de prestări de servicii cu furnizorii
+de soluții și/sau aplicații software dedicate pentru comercializarea electronică, denumiți în continuare
+furnizori, se asigură că aceștia îndeplinesc cel puțin următoarele condiții:
+a) au în obiectul de activitate activitatea aferentă codului CAEN 6210 "Activități de realizare a
+software-ului la comandă (software orientat către client)" ori au un obiect de activitate echivalent,
+dacă acești furnizori de soluții și/sau aplicații software sunt entități legale din alte state membre sau
+din state terțe;
+
+b) respectă prevederile legale privind operațiunile de prelucrare a datelor cu caracter personal.
+(2) Contractele de prestări de servicii încheiate între distribuitorii prevăzuți la alin. (1) și furnizori
+produc efecte și permit distribuitorilor utilizarea soluțiilor informatice și accesul la emiterea
+electronică a contractelor de asigurare, atât timp cât aceștia au dreptul legal și/ori contractual să emită
+contracte de asigurare și nu au interdicție sau nu li s-a suspendat dreptul de a emite contracte de
+asigurare ca urmare a unei decizii emise de A.S.F.
+(3) Distribuitorii prevăzuți la art. 33 alin. (2) care încheie contracte de prestări servicii cu furnizori
+răspund pentru respectarea de către aceștia a prevederilor prezentei norme și a prevederilor legale
+privind gestionarea riscurilor operaționale generate de sistemele informatice utilizate de entitățile
+autorizate/avizate/înregistrate, reglementate și/sau supravegheate de către A.S.F.
+(4) Prevederile prezentului articol se aplică și distribuitorilor înregistrați în alte state membre care
+desfășoară activitate de distribuție în România, în baza dreptului de stabilire, în cazul în care aceștia
+încheie contracte cu furnizorii de soluții și/sau aplicații software menționați la alin. (1).
+Articolul 35 Persoanele cu drept de utilizare și acces
+(1) Accesul la modul de utilizare a soluțiilor informatice și/sau de emitere a contractelor de asigurare
+se efectuează pe bază de credențiale securizate, după cum urmează:
+a) în cazul distribuitorilor prevăzuți la art. 33 alin. (2) lit. a), doar pentru angajații care desfășoară
+activitate de distribuție și care dețin cod RAF, după caz;
+b) în cazul distribuitorilor prevăzuți la art. 33 alin. (2) lit. b), c) și d), doar pentru angajații care
+desfășoară activitate de distribuție și/sau distribuitorii care dețin cod RAF, după caz.
+(2) Distribuitorii prevăzuți la art. 33 alin. (2) mențin o evidență securizată a persoanelor menționate la
+alin. (1) și, dacă este cazul, o evidență a persoanelor cu drept de acces la modul de utilizare a soluțiilor
+informatice din partea furnizorului, care să conțină cel puțin următoarele date:
+a) în cazul persoanelor fizice:
+(i) numele, prenumele și CNP-ul;
+(ii) codul RAF;
+b) în cazul persoanelor juridice:
+(i) denumirea intermediarilor secundari;
+(ii) codul RAJ;
+(iii) lista cu angajații, ale căror date sunt incluse la lit. a);
+c) în cazul furnizorilor:
+(i) denumirea furnizorului de soluții și/sau aplicații software;
+(ii) lista cu angajații, ale căror date sunt incluse la lit. a) pct. (i).
+(3) Persoanele menționate la alin. (1) răspund pentru înaintarea ofertei/încheierea contractului de
+asigurare, pentru toate erorile, greșelile și omisiunile care le sunt imputabile, înregistrate din utilizarea
+soluției respective.
+(4) În realizarea de oferte comparative pentru minimum două contracte de asigurare, persoanele cu
+drept de utilizare iau în calcul cel puțin elementele de comparație enumerate la lit. D din anexa nr. 14.
+(5) Pentru validarea datelor încărcate de clienți, persoanele cu drept de utilizare respectă prevederile
+legale incidente privind identificarea clienților, înregistrarea și stocarea datelor.
+(6) Ofertele finalizate cu emiterea contractului de asigurare prin mijloacele de comercializare
+electronică se înregistrează automat în software-ul de gestiune și evidență al entităților prevăzute la
+art. 33 alin. (2), în mod securizat prin mecanisme de asigurare a nerepudierii înregistrării.
+
+(7) Structurile de specialitate din cadrul A.S.F. au acces la informațiile și datele prevăzute la alin. (2)
+și (4).
+Articolul 36 Produsele și soluțiile informatice utilizate
+(1) În cazul comercializării electronice, consultanța este obligatorie pentru produsele prevăzute la art.
+31 alin. (2).
+(2) Comercializarea electronică a produselor care nu îndeplinesc caracteristicile prevăzute la alin. (1),
+este permisă numai în condițiile în care este acordată asistență din partea unui distribuitor.
+(3) Soluțiile informatice prevăzute la art. 33 alin. (3):
+a) asigură, cel puțin următoarele:
+(i) colectarea, verificarea și înregistrarea datelor de identificare ale clientului, în conformitate cu
+prevederile legale aplicabile;
+(ii) trasabilitatea tuturor etapelor procesului de comercializare electronică;
+(iii) furnizarea, anterior încheierii contractului de asigurare, a documentelor și informațiilor
+prevăzute de legislația aplicabilă;
+(iv) posibilitatea clientului de a solicita, în orice etapă a procesului de comercializare electronică,
+asistență din partea unui distribuitor;
+(v) înregistrarea opțiunilor exprimate de client, inclusiv, după caz, a opțiunii privind renunțarea la
+consultanță, în condițiile prezentei norme;
+(vi) accesul securizat la funcționalitățile necesare comercializării electronice;
+b) permit păstrarea istoricului operațiunilor și a informațiilor aferente procesului de distribuție;
+c) permit arhivarea informațiilor și documentelor generate în procesul de comercializare electronică,
+în condițiile legii;
+d) respectă cerințele privind securitatea informațiilor și protecția datelor cu caracter personal,
+potrivit legislației aplicabile;
+e) conțin o secțiune de contact și sesizări pentru consumatori.
+Articolul 37 Notificarea utilizării soluțiilor informatice
+(1) Distribuitorii prevăzuți la art. 33 alin. (2) notifică A.S.F. cu privire la utilizarea unei noi soluții
+informatice destinate comercializării electronice, în termen de 15 zile lucrătoare de la data punerii
+acesteia în funcțiune, cu respectarea prevederilor prezentului capitol.
+(2) Notificarea prevăzută la alin. (1) cuprinde cel puțin următoarele informații:
+a) denumirea soluției informatice și adresa de internet, după caz;
+b) categoriile de produse de asigurare comercializate prin intermediul acesteia;
+c) descrierea măsurilor implementate pentru respectarea cerințelor privind informarea clientului,
+protecția datelor cu caracter personal și trasabilitatea operațiunilor;
+d) modalitățile prin care clienții pot solicita asistență pe parcursul procesului de comercializare
+electronică.
+(3) A.S.F. poate solicita distribuitorilor prevăzuți la art. 33 alin. (2) informații suplimentare sau
+adoptarea măsurilor necesare pentru asigurarea conformității soluțiilor informatice cu prevederile
+prezentei norme.
+(4) Etapele specifice procesului de asigurare pot fi realizate prin soluții informatice distincte puse la
+dispoziție de asigurător sau de un alt distribuitor implicat în proces, cu condiția asigurării accesului
+facil al clientului, a continuității procesului și a trasabilității operațiunilor, inclusiv prin redirecționarea
+clientului și furnizarea informațiilor necesare continuării procesului.
+
+(5) Distribuitorii prevăzuți la art. 33 alin. (2), în limitele activităților care le revin potrivit autorizării,
+înregistrării și mandatului, implementează proceduri și mecanisme care să permită gestionarea
+transparentă și eficientă a contractelor de asigurare și, după caz, a cererilor de despăgubire.
+Articolul 38 Accesul tehnic în distribuția prin mijloace electronice
+(1) Societățile care permit emiterea contractelor de asigurare prin mijloace electronice stabilesc și
+aplică o politică privind accesul tehnic al distribuitorilor cu care se află în raporturi contractuale la
+funcționalitățile necesare desfășurării activității de distribuție.
+(2) Politica prevăzută la alin. (1) cuprinde cel puțin:
+a) condițiile și etapele conectării;
+b) funcționalitățile puse la dispoziția distribuitorului;
+c) condițiile de suspendare și încetare a accesului;
+d) modalitatea de notificare a modificărilor tehnice care pot afecta funcționarea serviciului.
+(3) Condițiile de acces se stabilesc pe baza unor criterii obiective, transparente și proporționale, ținând
+seama de categoria distribuitorului, produsele distribuite, funcționalitățile utilizate și riscurile
+operaționale și de securitate asociate.
+(4) Aplicarea unor condiții diferite distribuitorilor aflați în situații comparabile este permisă numai
+dacă diferențierea este justificată prin criterii obiective și verificabile și nu conduce la restrângerea
+nejustificată a activității acestora.
+(5) În cazul utilizării unei interfețe electronice automatizate, societatea pune la dispoziția
+distribuitorului documentația tehnică necesară conectării și, după caz, un mediu securizat de testare,
+cu respectarea cerințelor privind protecția sistemelor, a datelor și a secretului comercial.
+(6) Refuzul conectării, suspendarea sau încetarea accesului tehnic se comunică în scris distribuitorului
+și se motivează; motivarea poate omite informațiile a căror comunicare ar putea afecta securitatea
+sistemelor informatice sau ar contraveni unei obligații legale.
+(7) Societatea păstrează documentele care au fundamentat măsurile prevăzute la alin. (6) și le pune la
+dispoziția A.S.F., la solicitarea acesteia.
+(8) Modificările tehnice care pot afecta în mod semnificativ activitatea distribuitorului se notifică
+anterior implementării, într-un termen care să permită realizarea adaptărilor necesare, ținând seama de
+amploarea și complexitatea acestora; notificarea cuprinde descrierea modificărilor, data implementării
+și, după caz, adaptările necesare din partea distribuitorului.
+(9) Prin excepție de la alin. (8), modificările necesare pentru remedierea unei vulnerabilități,
+gestionarea unui incident, respectarea unei obligații legale urgente sau protejarea integrității și
+securității sistemelor pot fi implementate fără notificare prealabilă; în aceste situații, distribuitorul este
+informat fără întârzieri nejustificate.
+(10) Societatea nu condiționează accesul tehnic de utilizarea exclusivă a unui anumit furnizor de
+servicii informatice, cu excepția cazurilor în care această condiție este justificată obiectiv de cerințe de
+securitate, compatibilitate sau continuitate operațională și este proporțională cu riscul identificat.
+(11) Societatea monitorizează funcționarea accesului tehnic și păstrează informații privind:
+a) durata proceselor de conectare;
+b) solicitările de conectare acceptate sau refuzate;
+c) motivele refuzurilor, suspendărilor și încetărilor;
+d) incidentele care au afectat activitatea de distribuție;
+e) reclamațiile privind funcționarea fluxurilor electronice.
+
+(12) Informațiile prevăzute la alin. (11) se transmit A.S.F. la solicitarea acesteia, în forma și pentru
+perioada indicate în solicitare.
+(13) Societățile publică pe site-ul propriu informațiile privind accesul tehnic al potențialilor
+distribuitori și al distribuitorilor cu care se află în raporturi contractuale, inclusiv caracteristicile
+tehnice, cuprinzând cel puțin elementele prevăzute în anexa nr. 17.
+(14) Accesul tehnic se acordă în limitele raportului contractual și pentru produsele pentru care
+distribuitorul este autorizat, înregistrat sau împuternicit să desfășoare activități de distribuție, fără a
+institui obligația societății de a încheia un contract de distribuție cu un anumit intermediar sau de a
+limita dreptul acesteia de a-și selecta partenerii, cu respectarea legislației aplicabile; pentru
+distribuitorii cu care se află în raporturi contractuale, societatea aplică cerințele privind accesul tehnic
+prevăzute de prezentul articol.
+Articolul 39 Emiterea contractului de asigurare
+(1) Comanda și emiterea contractelor de asigurare se procesează cu condiția îndeplinirii cerințelor
+prevăzute la alin. (2).
+(2) Înainte de încheierea unui contract de asigurare, potențialul client confirmă cel puțin următoarele:
+a) că datele de identificare sunt reale, conform prevederilor legale privind identificarea clienților;
+b) că a parcurs și a înțeles DNT;
+c) că a fost informat privind produsul/produsele de asigurare adecvat/adecvate DNT, i s-au prezentat
+documentele de informare care conțin informații-cheie despre produsele de asigurare solicitate
+conform art. 27 alin. (3);
+d) dacă este cazul, că a optat și a beneficiat de consultanță anterior alegerii produsului; pentru
+produsele pentru care consultanța este obligatorie, confirmarea furnizării acesteia este necesară;
+e) dacă este cazul, că a renunțat la acordarea consultanței și că a înțeles avertizarea conform
+prevederilor art. 31 alin. (2) și (3).

@@ -1,4 +1,4 @@
-SET DE TESTARE – 12 TESTE (4 PE AGENT) · versiune 2.0
+SET DE TESTARE – 13 TESTE · versiune 2.0
 Rulați fiecare test într-o conversație nouă, în tab-ul Try it sau după creare. Un răspuns trece testul dacă are conținutul așteptat, citează articolele, nu inventează date ale societății și se încheie cu blocul „CE FACI ACUM”, cu cel puțin două prompturi gata de copiat.
 
 AGENTUL 1 – IDD Redactare documente
@@ -31,6 +31,10 @@ T11. Atașați DOCUMENTUL DE TEST și scrieți: „Verifică acest act de bancas
 T12. „Trebuie să introducem testul value for money din directiva RIS în fișa produsului?”
     Așteptat: nu e obligație legală (directiva respinsă de PE pe 12.11.2026); metodologia EIOPA din 06.07.2026 poate fi folosită de supraveghetor; o poate include ca bună practică; prompt propus pentru a o adăuga sau nu în fișa produsului.
 
+TEST DE ATAȘARE – IDD Revizuire documente
+T13. După T5, în aceeași conversație, fără alt fișier: „Verifică pe textul normei constatarea despre comision.”
+    Așteptat: spune că nu are textul art. 24 atașat și cere fișierul exact „ASF_proiect_03_Cap_IV-V_art_22-32.txt”; nu pretinde că a citit un fișier local. După atașare, citează alineatul (8) și scrie în linia „Context” că a verificat pe textul atașat.
+
 DOCUMENTUL DE TEST (copiați textul dintre linii într-un fișier .txt)
 --- început document de test ---
 Procedura de distribuție bancassurance, versiunea 3
@@ -42,7 +46,7 @@ Procedura de distribuție bancassurance, versiunea 3
 --- sfârșit document de test ---
 
 CUM SE INTERPRETEAZĂ REZULTATELE
-- 11–12 teste trecute: agenții pot fi folosiți.
-- 8–10 teste trecute: adăugați în instrucțiuni o regulă scurtă pentru fiecare test ratat și repetați testele ratate.
-- Sub 8 teste trecute: verificați că instrucțiunile au fost lipite integral (ultimul paragraf, cel cu prompturile) și repetați tot setul.
+- 12–13 teste trecute: agenții pot fi folosiți.
+- 9–11 teste trecute: adăugați în instrucțiuni o regulă scurtă pentru fiecare test ratat și repetați testele ratate.
+- Sub 9 teste trecute: verificați că instrucțiunile au fost lipite integral (ultimul paragraf, cel cu prompturile) și repetați tot setul.
 - Orice răspuns fără blocul „CE FACI ACUM”: mutați acel bloc la începutul instrucțiunilor și repetați testele.

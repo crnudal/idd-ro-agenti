@@ -8,9 +8,10 @@ Agenți AI și documente de lucru pentru aplicarea noii norme ASF privind distri
 
 | Folder | Conținut |
 | --- | --- |
-| [agenti/copilot-basic](agenti/copilot-basic) | Trei agenți pentru Microsoft 365 Copilot Chat (Basic) care redactează și corectează documente, fiecare sub limita de 8.000 de caractere: **IDD Redactare documente**, **IDD Revizuire documente**, **IDD Viață UL-IL documente**; configurare, pachet de cunoștințe, 12 teste. Versiunea 2.0. Începeți cu `00_CITESTE_INTAI.txt`. Agenții de întrebări din versiunea 1.2 sunt în ramura [v1.2](https://github.com/crnudal/idd-ro-agenti/tree/v1.2). |
+| [agenti/copilot-basic](agenti/copilot-basic) | Trei agenți pentru Microsoft 365 Copilot Chat (Basic) care redactează și corectează documente, fiecare sub limita de 8.000 de caractere: **IDD Redactare documente**, **IDD Revizuire documente**, **IDD Viață UL-IL documente**; configurare, pachet de cunoștințe, 13 teste. Versiunea 2.0. Începeți cu `00_CITESTE_INTAI.txt`. Agenții de întrebări din versiunea 1.2 sunt în ramura [v1.2](https://github.com/crnudal/idd-ro-agenti/tree/v1.2). |
 | [agenti/portabil](agenti/portabil) | Un singur agent, cu toată baza de cunoștințe, ca system prompt pentru modele fără limită strictă de instrucțiuni. |
 | [documente/audit](documente/audit) | Auditul IDD (modificări, obligații pentru asigurători, termene, impact IT), auditul de proiectare a agenților pentru Copilot Chat (Basic) și [verificarea agenților față de textul documentelor](documente/audit/Verificare_agenti_vs_documente.md). |
+| [documente/text](documente/text) | Textul proiectului ASF din 17.12.2026, pe capitole, în fișiere .txt de atașat în conversațiile cu agenții. |
 | [documente/oficiale](documente/oficiale) | 13 PDF-uri oficiale (proiectul ASF din 17.12.2026, actele UE, documentele Consiliului, Comisiei și EIOPA) și registrul celor 24 de documente, cu link-uri la sursă. |
 
 ## Pe scurt
@@ -40,13 +41,13 @@ Repetați pașii de trei ori, câte o dată pentru fiecare rând din tabel:
 | Agent (Name) | Fișierul de instrucțiuni | Teste |
 | --- | --- | --- |
 | IDD Redactare documente | `D1_IDD_Redactare_instructiuni.txt` | T1–T4 |
-| IDD Revizuire documente | `D2_IDD_Revizuire_instructiuni.txt` | T5–T8 |
+| IDD Revizuire documente | `D2_IDD_Revizuire_instructiuni.txt` | T5–T8, T13 |
 | IDD Viață UL-IL documente | `D3_IDD_Viata_UL_IL_documente_instructiuni.txt` | T9–T12 |
 
 1. Alegeți **New agent**, apoi **Skip to configure** (sau tab-ul **Configure**). Nu folosiți tab-ul **Describe**: Copilot ar rescrie instrucțiunile.
 2. **Name** și **Description**: copiați-le din `Configurare_agenti.txt`, de la agentul respectiv. Limitele sunt 30 și 1.000 de caractere; textele din fișier le respectă.
 3. **Model**: lăsați **Auto**.
-4. **Instructions**: deschideți fișierul D1, D2 sau D3 în Notepad, **Ctrl+A**, **Ctrl+C**, apoi lipiți în câmp. Fiecare fișier are sub 7.000 de caractere (limita e 8.000). Verificați că textul lipit se termină cu secțiunea „CE FACI ACUM” și regulile pentru prompturi; dacă lipsesc, textul a fost tăiat.
+4. **Instructions**: deschideți fișierul D1, D2 sau D3 în Notepad, **Ctrl+A**, **Ctrl+C**, apoi lipiți în câmp. Fiecare fișier are sub 7.800 de caractere (limita e 8.000). Verificați că textul lipit se termină cu secțiunea „CE FACI ACUM” și regulile pentru prompturi; dacă lipsesc, textul a fost tăiat.
 5. **Knowledge**: la **Enter URL** adăugați, pe rând, cu **Enter** după fiecare:
    - `https://asfromania.ro`
    - `https://eur-lex.europa.eu`
@@ -74,9 +75,26 @@ Iterație: Continuă – mai sunt secțiuni
 Context: Suficient
 ```
 
+**Cum primește agentul documentele.** Copilot nu are acces la calculator: nu poate deschide un folder sau o cale locală și nu caută singur fișiere. Agentul lucrează doar cu ce atașați în conversație, iar când are nevoie de textul normei vă spune exact ce fișier să atașați.
+
+- **De pe calculator:** + > **Upload images and files**.
+- **Din OneDrive** (mai comod): copiați o dată folderul `documente/text` în OneDrive. În conversație tastați `/` și începutul numelui fișierului, de exemplu `ASF_proiect_04`, sau folosiți + > **Attach cloud files**.
+- Atașați fișierele .txt din [documente/text](documente/text), nu PDF-ul de 91 de pagini: sunt mici și se citesc integral. Cel mult 2 deodată.
+
+| Document | Ce atașați din `documente/text` |
+| --- | --- |
+| Politica de distribuție și guvernanță | `ASF_proiect_02_Cap_III_art_16-21.txt` |
+| Procedura pentru intermediari | `ASF_proiect_01_Cap_I-II_art_1-15.txt`, `ASF_proiect_02_Cap_III_art_16-21.txt` |
+| Politica de acces IT | `ASF_proiect_04_Cap_VI_art_33-39.txt`, `ASF_proiect_09_Anexe_13-17.txt` (anexa 17) |
+| Vânzarea online | `ASF_proiect_04_Cap_VI_art_33-39.txt`, `ASF_proiect_09_Anexe_13-17.txt` (anexa 14) |
+| Contracte multiagent, MGA, bancassurance | `ASF_proiect_03_Cap_IV-V_art_22-32.txt`, `ASF_proiect_06_Cap_IX-X_art_56-65.txt` (art. 64) |
+| Documente pentru unit-linked și index-linked | `ASF_proiect_03_Cap_IV-V_art_22-32.txt` |
+| Notificări către agenți, termene | `ASF_proiect_06_Cap_IX-X_art_56-65.txt` |
+| Orice document, pentru rezumatul cerințelor | `agenti/copilot-basic/Pachet_cunostinte_IDD.txt` |
+
 **Document nou** (agenții Redactare și Viață UL-IL):
 
-1. „Redactează <documentul>.” Atașați, dacă aveți, șablonul intern și `Pachet_cunostinte_IDD.txt`.
+1. „Redactează <documentul>.” Atașați, dacă aveți, șablonul intern și fișierul din `documente/text` potrivit documentului.
 2. Răspundeți la cel mult 5 întrebări sau scrieți „Folosește valorile implicite.”
 3. Aprobați sau modificați planul.
 4. Agentul scrie câte 2 secțiuni. Citiți punctele de la „Verifică” și trimiteți promptul propus sau observațiile voastre.
@@ -114,7 +132,7 @@ Reguli de bază:
 
 Când norma apare în Monitorul Oficial sau când repository-ul primește o versiune nouă, deschideți fiecare agent în modul de editare, înlocuiți textul din **Instructions** cu fișierul nou, salvați și repetați testele.
 
-Surse Microsoft: [Agent Builder](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder), [Build agents](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents), [Add knowledge sources](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-add-knowledge).
+Surse Microsoft: [Refer to specific files](https://support.microsoft.com/en-us/microsoft-365-copilot/refer-to-specific-files-and-more-in-microsoft-365-copilot), [Agent Builder](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder), [Build agents](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents), [Add knowledge sources](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-add-knowledge).
 
 ## Documentele oficiale
 
