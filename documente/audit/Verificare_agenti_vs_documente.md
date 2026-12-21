@@ -8,6 +8,7 @@ Situația la 21.12.2026. Verificarea s-a făcut înainte de publicarea acestui r
 - Au fost găsite și corectate 10 erori sau formulări imprecise. Cele mai importante: termenul de 01.02.2027, lipsa perioadei de tranziție pentru asigurători, definiția MGA și poziția băncilor.
 - 11 documente din registru nu erau în arhiva primită (lista mai jos). Afirmațiile care depind doar de ele sunt marcate „neverificat în PDF”.
 - Agenții au fost actualizați la versiunea 1.2. Instrucțiunile rămân sub limita de 8.000 de caractere: A1 are 7.270, A2 are 6.903, A3 are 6.418.
+- Versiunea 2.0 (agenții D1–D3, pentru documente) preia toate corecturile de mai jos. În tabel, A1–A3 sunt agenții din versiunea 1.2.
 
 ## Documentele citite
 

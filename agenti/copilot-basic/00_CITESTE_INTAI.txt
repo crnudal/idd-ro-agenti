@@ -1,32 +1,53 @@
-AGENȚII IDD PENTRU COPILOT CHAT (BASIC) – CUM SE INSTALEAZĂ
-Versiune 1.2 · 21.12.2026
+AGENȚII IDD PENTRU DOCUMENTE – COPILOT CHAT (BASIC)
+Versiune 2.0 · 21.12.2026
+
+LA CE FOLOSESC
+- IDD Redactare documente: documente noi (politici, proceduri, contracte, notificări, memo-uri).
+- IDD Revizuire documente: corectează și completează un document existent, atașat în conversație.
+- IDD Viață UL-IL documente: documentele pentru unit-linked și index-linked, noi sau existente.
+Toți trei lucrează pe pași și încheie fiecare răspuns cu blocul „CE FACI ACUM”: ce să verifici și ce prompt să trimiți mai departe.
 
 CONȚINUTUL PACHETULUI
-- A1_IDD_RO_Ghid_instructiuni.txt – instrucțiunile agentului „IDD-RO Ghid și calendar”
-- A2_IDD_Viata_UL_IL_instructiuni.txt – instrucțiunile agentului „IDD Viață UL-IL”
-- A3_IDD_Analiza_decalaj_instructiuni.txt – instrucțiunile agentului „IDD Analiză decalaj”
-- Configurare_agenti.txt – nume, descrieri, site-uri, capabilități, întrebări de pornire
-- Pachet_cunostinte_IDD.txt – detaliile complete, de atașat în conversație la nevoie
-- Teste_agenti.txt – 14 întrebări de test cu răspunsurile așteptate
+- D1_IDD_Redactare_instructiuni.txt, D2_IDD_Revizuire_instructiuni.txt, D3_IDD_Viata_UL_IL_documente_instructiuni.txt – instrucțiunile (fiecare sub 7.000 de caractere; limita e 8.000)
+- Configurare_agenti.txt – nume, descrieri, site-uri, capabilități, prompturi de pornire
+- Pachet_cunostinte_IDD.txt – cerințele complete, de atașat în conversație pentru detalii
+- Teste_agenti.txt – 12 teste, cu un document de test
 
-PAȘI (pentru fiecare agent)
-1. Deschideți aplicația Microsoft 365 Copilot (desktop) sau m365.cloud.microsoft/chat, cu contul de serviciu. Dacă în aplicația desktop nu apare „New agent”, creați agenții din browser; apar apoi și în aplicația desktop.
-2. În panoul din stânga alegeți „New agent” / „Create agent”, apoi „Skip to configure” (sau tab-ul Configure).
-3. Completați Name și Description din Configurare_agenti.txt; la Model lăsați Auto.
-4. Copiați integral fișierul de instrucțiuni (A1, A2 sau A3) în câmpul Instructions. Fiecare are sub 7.300 de caractere; limita e 8.000. Verificați că s-a lipit și ultimul paragraf, „VERIFICARE CONTEXT”.
-5. La Knowledge > Enter URL adăugați cele 4 site-uri din Configurare_agenti.txt; opriți Search all websites, porniți Only use specified sources.
-6. La Capabilities porniți Create documents, charts, and code; lăsați Create images oprit.
-7. La Starter prompts adăugați cele 4 întrebări de pornire.
-8. Testați în tab-ul Try it cu testele agentului din Teste_agenti.txt (A1: T1–T4, T13; A2: T5–T8, T14; A3: T9–T12), apoi apăsați Create.
+INSTALARE (pentru fiecare agent)
+1. Aplicația Microsoft 365 Copilot (desktop) sau m365.cloud.microsoft/chat, cu contul de serviciu. Dacă pe desktop nu apare „New agent”, creați agenții din browser; apar apoi și pe desktop.
+2. New agent > Skip to configure.
+3. Name și Description din Configurare_agenti.txt; la Model lăsați Auto.
+4. Instructions: copiați integral fișierul D1, D2 sau D3. Verificați că s-a lipit și ultimul paragraf, cel cu prompturile.
+5. Knowledge > Enter URL: cele 4 site-uri; opriți Search all websites; porniți Only use specified sources.
+6. Capabilities: porniți Create documents, charts, and code; lăsați Create images oprit.
+7. Starter prompts: cele 4 din Configurare_agenti.txt.
+8. Testați în Try it (D1: T1–T4; D2: T5–T8; D3: T9–T12), apoi Create.
 
-FOLOSIRE ZILNICĂ
-- Întrebările simple merg direct.
-- Pentru detalii (tabele complete, termene, surse), atașați Pachet_cunostinte_IDD.txt în conversație la începutul discuției.
-- Pentru analiza de decalaj, atașați documentul intern în conversația cu agentul 3.
-- Citiți la final paragraful „Verificare context”: dacă scrie „Iterație nouă: Da”, faceți ce cere (atașați fișierul, dați data T) sau actualizați agentul.
+CUM LUCRAȚI CU UN DOCUMENT NOU (agenții 1 și 3)
+1. Cereți documentul: „Redactează <documentul>.” Atașați, dacă aveți, șablonul intern și Pachet_cunostinte_IDD.txt.
+2. Agentul pune cel mult 5 întrebări, cu valori implicite. Răspundeți sau scrieți „folosește valorile implicite”.
+3. Agentul propune planul. Îl aprobați sau îl modificați.
+4. Agentul scrie câte 2 secțiuni. După fiecare răspuns citiți punctele de la „Verifică” și trimiteți promptul propus.
+5. După ultima secțiune trimiteți observațiile voastre, apoi „Consolidează documentul final.”
+6. „Generează fișierul Word.” Descărcați fișierul imediat: rămâne disponibil doar în conversația curentă.
+7. Opțional: verificați draftul cu agentul de revizuire, într-o conversație nouă, cu fișierul atașat.
+8. Completați câmpurile [DE COMPLETAT] și trimiteți la Juridic și Conformitate.
+
+CUM LUCRAȚI CU UN DOCUMENT EXISTENT (agenții 2 și 3)
+1. Atașați documentul și scrieți „Verifică documentul atașat față de noua normă.”
+2. Verificați ce spune agentul că a citit. Dacă ultimul titlu de secțiune nu e ultimul din document, atașați restul pe bucăți.
+3. Citiți constatările și alegeți: „Aplică constatările 1–5.” sau „Constatarea x nu se aplică, pentru că …”.
+4. Aplicați în Word înlocuirile „Înlocuiește: / Cu:” (Ctrl+H) sau cereți „Consolidează documentul revizuit.” și apoi „Generează fișierul Word.”
+
+REGULI DE BAZĂ
+- Un pas pe răspuns. Dacă agentul a scris prea mult sau prea puțin, spuneți-i exact ce secțiuni vreți.
+- Conversațiile lungi pierd detalii. După consolidare sau după circa 12 schimburi, începeți o conversație nouă și atașați ultima versiune.
+- Agentul nu ține minte între conversații: salvați fiecare versiune consolidată.
+- Pentru a lucra direct pe text, folosiți „Edit in Pages” sub răspuns, dacă apare; pagina se poate apoi transforma în document Word.
+- Citiți linia „Context”: dacă e „Parțial” sau „Insuficient”, faceți ce cere înainte să continuați.
 
 DATE INTERNE
 Copilot Chat cu contul de serviciu are protecție a datelor de tip enterprise, dar respectați regulile interne înainte de a atașa documente confidențiale.
 
 ACTUALIZARE OBLIGATORIE
-Când norma ASF apare în Monitorul Oficial: verificați numerotarea articolelor și termenele, actualizați instrucțiunile A1–A3 și pachetul de cunoștințe, apoi repetați testele.
+Când norma ASF apare în Monitorul Oficial: verificați numerotarea articolelor și termenele, actualizați instrucțiunile D1–D3 și pachetul de cunoștințe, apoi repetați testele.

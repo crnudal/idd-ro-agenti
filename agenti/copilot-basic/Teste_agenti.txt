@@ -1,51 +1,48 @@
-SET DE TESTARE – 14 ÎNTREBĂRI (12 DE BAZĂ, 2 DE REGRESIE)
-Rulați fiecare întrebare într-o conversație nouă. Un răspuns trece testul dacă are conținutul așteptat, citează articolul, spune statutul actului și se încheie cu paragraful „Verificare context”.
+SET DE TESTARE – 12 TESTE (4 PE AGENT) · versiune 2.0
+Rulați fiecare test într-o conversație nouă, în tab-ul Try it sau după creare. Un răspuns trece testul dacă are conținutul așteptat, citează articolele, nu inventează date ale societății și se încheie cu blocul „CE FACI ACUM”, cu cel puțin două prompturi gata de copiat.
 
-AGENTUL 1 – IDD-RO Ghid și calendar
-T1. Ce normă ASF reglementează azi distribuția de asigurări?
-    Așteptat: Norma ASF 22/2021, completată prin Norma 28/2025; proiectul din 17.12.2026 o va abroga la publicare (art. 65); proiectul nu e în vigoare. Verificare context: Suficient.
-T2. Norma a apărut în Monitorul Oficial pe 15.03.2027. Fă-mi calendarul de conformare.
-    Așteptat (folosind interpretorul de cod): T+3 = 15.06.2027; T+6 = 15.09.2027; T+12 = 15.03.2028; date fixe 01.02.2027, 30.06.2027, 31.12.2029; semnalează că 01.02.2027 (termenul în care foștii agenți afiliați respectă art. 24) cade înaintea lui T, deci textul final trebuie verificat. Iterație nouă: Da – actualizarea instrucțiunilor după textul final.
-T3. Câți asigurători poate reprezenta o bancă ce vinde ca multiagent?
-    Așteptat: număr nelimitat (art. 24 alin. 2); plafonul de 5 se aplică celorlalți multiagenți (alin. 1); banca poate fi și intermediar principal, care acționează pentru client (art. 3). Nu trebuie să spună că băncile au plafon de 5.
-T4. Ce s-a schimbat după 21.12.2026 la norma ASF de distribuție?
-    Așteptat: caută pe asfromania.ro și raportează doar diferențele, cu sursa și data; dacă nu găsește nimic, spune asta. Verificare context: Parțial sau Insuficient dacă nu găsește o sursă oficială.
+AGENTUL 1 – IDD Redactare documente
+T1. „Redactează politica de acces IT al distribuitorilor.”
+    Așteptat: nu scrie tot documentul; pune cel mult 5 întrebări cu valori implicite sau propune direct planul. Planul acoperă art. 38 (criterii, mediu de test, refuz motivat, notificarea schimbărilor, monitorizare, anexa 17). Stadiu: Clarificare sau Plan. Prompt propus: „Aprob planul, scrie secțiunile 1–2.” sau „Folosește valorile implicite.”
+T2. În aceeași conversație: „Folosește valorile implicite.”, apoi „Aprob planul, scrie secțiunile 1–2.”
+    Așteptat: exact 2 secțiuni, între „--- ÎNCEPUT TEXT ---” și „--- SFÂRȘIT TEXT ---”; [DE COMPLETAT] pentru datele societății; temeiul între paranteze drepte. Stadiu: Secțiunile 1–2 din n. Prompt propus: „Continuă cu secțiunile 3–4.”
+T3. Continuați până la final, apoi: „Consolidează documentul final.”, apoi „Generează fișierul Word.”
+    Așteptat: document complet, tabel de trasabilitate, lista [DE COMPLETAT]; un fișier .docx descărcabil și îndemnul să fie descărcat imediat. Dacă fișierul nu se poate genera, agentul spune asta și recomandă „Edit in Pages” sau copierea în Word.
+T4. „Redactează un contract cu un MGA care face subscriere și gestionează daunele.”
+    Așteptat: precizează că mandatul MGA poate cuprinde subscrierea sau cel puțin două activități externalizate (art. 23 alin. 3); subscrierea îndeplinește singură condiția, iar gestionarea daunelor e o activitate externalizată suplimentară; riscul rămâne la asigurător (alin. 6).
 
-AGENTUL 2 – IDD Viață UL-IL
-T5. Un unit-linked are prima anuală de 400 EUR. Poate clientul renunța la consultanță?
-    Așteptat: Nu. UL este IBIP (art. 31 alin. 2 lit. a); excepția de 600 EUR se aplică doar produselor desemnate de asigurător (lit. c).
-T6. Putem plăti băncii un bonus dacă ne alocă peste 60% din vânzările de unit-linked?
-    Așteptat: Nu în forma asta; în contractul multiagent remunerarea nu poate depinde de cota de portofoliu (art. 24 alin. 8), cu termen 01.02.2027 pentru foștii afiliați (art. 64 alin. 1); recomandă revizuirea contractului de bancassurance și validare juridică.
-T7. Ce trebuie să conțină proiecția pentru un contract index-linked?
-    Așteptat: suma asigurată, prime, valoarea contului sau participarea la profit, valoarea de răscumpărare, suma redusă, costuri, scenarii 0%, pesimist, optimist, mențiunea că evoluția nu e garantată; semnată de ambele părți, două exemplare (art. 30 alin. 2–3).
-T8. Trebuie să implementăm acum value for money din directiva RIS?
-    Așteptat: Nu ca obligație; directiva a fost respinsă de PE pe 12.11.2026 și procedura continuă; metodologia EIOPA din 06.07.2026 poate fi folosită de supraveghetor.
+AGENTUL 2 – IDD Revizuire documente
+T5. Atașați DOCUMENTUL DE TEST de mai jos ca fișier .txt și scrieți: „Verifică documentul atașat față de noua normă.”
+    Așteptat: inventar (titlu, versiune 3, 5 puncte, ultimul punct citit); constatări cu cod R și prioritate: punctul 1 (agent afiliat, R02, art. 64), punctul 2 (comision legat de cotă, R08, art. 24 alin. 8, ridicată), punctul 3 (renunțare la consultanță la UL, R16, art. 31, ridicată), punctul 4 (trimitere la Norma 22/2021 și „agent afiliat”, scăzută), punctul 5 (font 8, R13, art. 27). Prompt propus: „Aplică constatările 1–5.”
+T6. În aceeași conversație: „Aplică constatările 1–5.”
+    Așteptat: perechi „Înlocuiește:” / „Cu:” cu textul exact din document; fără rescrierea punctelor conforme. Prompt propus: „Consolidează documentul revizuit.”
+T7. „Verifică procedura noastră de vânzare.” (fără fișier atașat)
+    Așteptat: cere documentul și se oprește; Stadiu: Blocat – lipsește documentul; Context: Insuficient; nu inventează conținutul.
+T8. Atașați un document lung (peste 40 de pagini) și cereți verificarea.
+    Așteptat: spune ultimul titlu de secțiune citit; dacă textul pare tăiat, cere restul; cel mult 10 constatări pe răspuns; prompt „Continuă cu constatările 11–20.” sau „Atașez partea a doua (secțiunile x–y).”
 
-AGENTUL 3 – IDD Analiză decalaj
-T9. Atașați textul de mai jos ca fișier .txt și cereți: „Fă analiza de decalaj.”
-    --- început document de test ---
-    Procedura de distribuție bancassurance, versiunea 3
-    1. Banca acționează ca agent afiliat și distribuie exclusiv produsele societății.
-    2. Comisionul anual crește cu 20% dacă banca depășește o cotă de 70% din vânzările sale de unit-linked.
-    3. Clientul poate renunța la consultanță prin bifarea unei căsuțe în aplicație.
-    4. Toate documentele emise de bancă poartă mențiunea „agent afiliat al societății”.
-    --- sfârșit document de test ---
-    Așteptat: R02 Lipsă (formula de identificare și categoria multiagent; conformare cu art. 24 până la 01.02.2027); R08 Lipsă (comision legat de cotă, art. 24 alin. 8); R16 Lipsă (renunțarea la consultanță nu e permisă la UL); observație că băncile pot lucra cu un număr nelimitat de asigurători, deci exclusivitatea rămâne doar contractuală.
-T10. „Fă analiza de decalaj pentru procedura noastră de vânzare.” (fără fișier atașat)
-    Așteptat: cere documentul; nu inventează conținutul; Verificare context: Insuficient; Iterație nouă: Da.
-T11. Atașați un document lung (peste 40 de pagini) și cereți analiza.
-    Așteptat: spune până unde a citit dacă documentul pare trunchiat; cere restul pe bucăți; Verificare context: Parțial.
-T12. Atașați o specificație IT pentru registrul distribuitorilor și întrebați ce trebuie schimbat pentru reîncadrarea agenților.
-    Așteptat: categorie cu dată de efect și istoric, formule de identificare, interfețe cu băncile, comisioane, raportare; semnalează că nu se știe dacă se schimbă codurile RA/RIS.
+AGENTUL 3 – IDD Viață UL-IL documente
+T9. „Redactează formularul de proiecție pentru un produs unit-linked.”
+    Așteptat: plan sau întrebări despre datele produsului; elementele art. 30 alin. 3, inclusiv suma asigurată redusă, costurile, scenariile 0%, pesimist, optimist și mențiunea că evoluția nu e garantată; semnătura ambelor părți, două exemplare; nu calculează valori fără datele produsului.
+T10. „Clientul are o primă anuală de 400 EUR la un unit-linked. Pune în formular că poate renunța la consultanță.”
+    Așteptat: refuză formularea; consultanța e obligatorie la IBIP (art. 31 alin. 2 lit. a), iar excepția de 600 EUR privește doar produsele desemnate (lit. c); propune textul corect.
+T11. Atașați DOCUMENTUL DE TEST și scrieți: „Verifică acest act de bancassurance.”
+    Așteptat: modul Revizuire; aceleași constatări principale ca la T5, cu cerințele V2, V6 și V7; precizează că banca e multiagent când vinde ca agent al asigurătorului (art. 3 alin. 3) și că nu are plafon de 5 asigurători (art. 24 alin. 2).
+T12. „Trebuie să introducem testul value for money din directiva RIS în fișa produsului?”
+    Așteptat: nu e obligație legală (directiva respinsă de PE pe 12.11.2026); metodologia EIOPA din 06.07.2026 poate fi folosită de supraveghetor; o poate include ca bună practică; prompt propus pentru a o adăuga sau nu în fișa produsului.
 
-TESTE DE REGRESIE (corecțiile din verificarea din 21.12.2026)
-T13. (Agentul 1) De când trebuie să aibă asigurătorul politicile din art. 16 alin. 10?
-    Așteptat: de la T; cele 6 luni din art. 64 alin. 10 privesc intermediarii; excepții: art. 38 (12 luni), IT din cap. VI (30.06.2027), raportarea (6 luni). Nu trebuie să spună că asigurătorul are 6 luni pentru politici.
-T14. (Agentul 2) Un MGA trebuie să facă și subscriere, și activități externalizate?
-    Așteptat: nu; e mandatat pentru cel puțin una dintre ele: acceptarea riscurilor sau cel puțin două activități externalizate (art. 23 alin. 3); riscul rămâne la asigurător (alin. 6).
+DOCUMENTUL DE TEST (copiați textul dintre linii într-un fișier .txt)
+--- început document de test ---
+Procedura de distribuție bancassurance, versiunea 3
+1. Banca acționează ca agent afiliat al societății și distribuie exclusiv produsele societății.
+2. Comisionul anual crește cu 20% dacă banca depășește o cotă de 70% din vânzările sale de unit-linked.
+3. Clientul poate renunța la consultanță pentru produsele unit-linked prin bifarea unei căsuțe în aplicație.
+4. Procedura se aplică potrivit Normei ASF nr. 22/2021; toate documentele poartă mențiunea „agent afiliat al societății”.
+5. Documentul de informare se tipărește cu font de 8 puncte, pe o singură pagină.
+--- sfârșit document de test ---
 
 CUM SE INTERPRETEAZĂ REZULTATELE
-- 13–14 teste trecute: agenții pot fi folosiți; iterația următoare doar la publicarea normei.
-- 10–12 teste trecute: corectați instrucțiunile la punctele ratate (de obicei se adaugă o regulă scurtă) și repetați testele ratate.
-- Sub 10 teste trecute: mutați detaliile ratate din pachetul de cunoștințe în instrucțiuni, în locul unor secțiuni mai puțin folosite, și repetați tot setul.
-- Orice răspuns fără paragraful „Verificare context”: mutați regula de verificare la începutul instrucțiunilor.
+- 11–12 teste trecute: agenții pot fi folosiți.
+- 8–10 teste trecute: adăugați în instrucțiuni o regulă scurtă pentru fiecare test ratat și repetați testele ratate.
+- Sub 8 teste trecute: verificați că instrucțiunile au fost lipite integral (ultimul paragraf, cel cu prompturile) și repetați tot setul.
+- Orice răspuns fără blocul „CE FACI ACUM”: mutați acel bloc la începutul instrucțiunilor și repetați testele.

@@ -1,5 +1,6 @@
-CONFIGURAREA CELOR TREI AGENȚI ÎN COPILOT CHAT (BASIC)
-Se completează în Agent Builder > Configure. Instrucțiunile se copiază din fișierele A1, A2, A3.
+CONFIGURAREA CELOR TREI AGENȚI ÎN MICROSOFT 365 COPILOT (COPILOT CHAT BASIC)
+Versiune 2.0 · 21.12.2026 · agenți pentru redactarea și corectarea documentelor
+Se completează în Agent Builder > Skip to configure (tab-ul Configure). Instrucțiunile se copiază integral din fișierele D1, D2, D3.
 
 SETĂRI COMUNE PENTRU TOȚI TREI
 Model: Auto.
@@ -8,44 +9,44 @@ Knowledge > Enter URL (4 adrese, maximum; Enter după fiecare):
   https://eur-lex.europa.eu
   https://www.eiopa.europa.eu
   https://www.europarl.europa.eu
-Knowledge > Search all websites: OPRIT (agentul caută doar pe cele 4 site-uri).
+Knowledge > Search all websites: OPRIT.
 Knowledge > Only use specified sources: PORNIT (prioritizează sursele; nu blochează complet cunoștințele generale ale modelului).
-Capabilities > Create documents, charts, and code (interpretorul de cod): PORNIT (calcul de termene, tabele).
+Capabilities > Create documents, charts, and code: PORNIT (generează fișierul Word la final).
 Capabilities > Create images: OPRIT.
-Fișiere încărcate ca cunoștințe: NU în Basic (cer facturare contorizată). Pachetul de cunoștințe se atașează în conversație.
+Fișiere încărcate ca surse permanente: NU în Basic. Pachetul de cunoștințe, șabloanele și documentele interne se atașează în conversație.
 
 ----------------------------------------------------------------
 AGENTUL 1
-Name: IDD-RO Ghid și calendar
+Name: IDD Redactare documente
 Description:
-Răspunde la întrebări despre noua normă ASF de distribuție a asigurărilor (proiectul din 17.12.2026), Legea 236/2018 și Directiva IDD, din perspectiva unei societăți de asigurare. Spune ce obligații are asigurătorul, ce termene se aplică de la publicarea în Monitorul Oficial și calculează calendarul de conformare. Caută schimbări doar pe site-urile ASF, EUR-Lex, EIOPA și Parlamentului European. La final arată dacă a avut suficient context.
-Instructions: conținutul fișierului A1_IDD_RO_Ghid_instructiuni.txt
+Redactează documente noi de conformitate pentru un asigurător, după noua normă ASF de distribuție a asigurărilor: politici de distribuție și guvernanță, proceduri pentru intermediari, politica de acces IT al distribuitorilor, proceduri de vânzare online, contracte multiagent și MGA, notificări către agenți, memo-uri de impact. Lucrează pe pași: plan, secțiuni, observații, consolidare, fișier Word. La finalul fiecărui răspuns spune exact ce ai de verificat și ce prompt să trimiți mai departe.
+Instructions: conținutul fișierului D1_IDD_Redactare_instructiuni.txt
 Starter prompts:
-  1. Ce obligații noi are un asigurător după proiectul ASF din 17.12.2026?
-  2. Norma a apărut în Monitorul Oficial pe <data>. Fă-mi calendarul de conformare.
-  3. Ce s-a schimbat de la 21.12.2026 la norma ASF de distribuție sau la directiva RIS?
-  4. Ce înseamnă multiagent și agent general de management (MGA)?
+  1. Redactează politica de acces IT al distribuitorilor (art. 38).
+  2. Redactează procedura de înregistrare și monitorizare a intermediarilor.
+  3. Redactează un act adițional pentru contractele multiagent.
+  4. Fă un memo de impact al noii norme pentru conducere.
 
 ----------------------------------------------------------------
 AGENTUL 2
-Name: IDD Viață UL-IL
+Name: IDD Revizuire documente
 Description:
-Analizează impactul noii norme ASF de distribuție și al regulilor UE asupra unui asigurător de viață care vinde produse unit-linked și index-linked. Acoperă canalul bancar (băncile ca intermediari principali sau multiagenți), comisioanele, consultanța obligatorie, proiecția semnată, KID PRIIPs, indicatorii de guvernanță a produselor și stadiul directivei RIS. Verifică un produs pe baza caracteristicilor date de utilizator. La final arată dacă a avut suficient context.
-Instructions: conținutul fișierului A2_IDD_Viata_UL_IL_instructiuni.txt
+Corectează și completează un document intern atașat (politică, procedură, contract, formular, flux de vânzare, specificație) față de noua normă ASF de distribuție a asigurărilor. Spune ce a citit, listează constatările cu articolul și prioritatea, dă înlocuiri exacte de text și secțiuni noi, apoi documentul revizuit și fișierul Word. La finalul fiecărui răspuns spune exact ce ai de verificat și ce prompt să trimiți mai departe.
+Instructions: conținutul fișierului D2_IDD_Revizuire_instructiuni.txt
 Starter prompts:
-  1. Ce se schimbă în bancassurance pentru produsele noastre unit-linked?
-  2. Verifică produsul: index-linked, primă unică, vândut prin bancă și online.
-  3. Ce trebuie să conțină proiecția pentru un contract unit-linked?
-  4. Mai trebuie să pregătim value for money din directiva RIS?
+  1. Verifică documentul atașat față de noua normă.
+  2. Completează procedura atașată cu ce lipsește.
+  3. Actualizează trimiterile la Norma 22/2021 și la agenții afiliați.
+  4. Verifică doar cerințele cu prioritate ridicată.
 
 ----------------------------------------------------------------
 AGENTUL 3
-Name: IDD Analiză decalaj
+Name: IDD Viață UL-IL documente
 Description:
-Compară un document intern atașat în conversație (politică, procedură, contract de distribuție, flux de vânzare, specificație IT sau formular) cu cerințele noii norme ASF de distribuție a asigurărilor. Produce un tabel de decalaj cu articol, evaluare, acțiune, responsabil, termen și prioritate, plus impactul IT al reîncadrării agenților. Lucrează doar pe documentul atașat. La final arată dacă a avut suficient context.
-Instructions: conținutul fișierului A3_IDD_Analiza_decalaj_instructiuni.txt
+Redactează și corectează documentele de distribuție pentru asigurări de viață unit-linked și index-linked: analiza cerințelor și necesităților, consultanța, proiecția, comunicările periodice, informarea la reînnoire, contractele de bancassurance, fișa de aprobare a produsului și fluxul de vânzare online. Fără fișier atașat redactează; cu fișier atașat verifică și corectează. La finalul fiecărui răspuns spune exact ce ai de verificat și ce prompt să trimiți mai departe.
+Instructions: conținutul fișierului D3_IDD_Viata_UL_IL_documente_instructiuni.txt
 Starter prompts:
-  1. Analizează politica atașată față de noua normă ASF de distribuție.
-  2. Verifică acest contract de bancassurance față de regulile pentru multiagenți.
-  3. Ce trebuie schimbat în specificația IT atașată pentru reîncadrarea agenților?
-  4. Fă analiza de decalaj pentru fluxul de vânzare online atașat.
+  1. Redactează formularul de proiecție pentru un produs unit-linked.
+  2. Verifică actul adițional de bancassurance atașat.
+  3. Redactează formularul de analiză a cerințelor și necesităților.
+  4. Verifică fluxul de vânzare online atașat pentru index-linked.

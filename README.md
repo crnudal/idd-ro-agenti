@@ -8,7 +8,7 @@ Agenți AI și documente de lucru pentru aplicarea noii norme ASF privind distri
 
 | Folder | Conținut |
 | --- | --- |
-| [agenti/copilot-basic](agenti/copilot-basic) | Trei agenți pentru Microsoft 365 Copilot Chat (Basic), fiecare sub limita de 8.000 de caractere: **IDD-RO Ghid și calendar**, **IDD Viață UL-IL**, **IDD Analiză decalaj**; configurare, pachet de cunoștințe, 14 teste. Versiunea 1.2. Începeți cu `00_CITESTE_INTAI.txt`. |
+| [agenti/copilot-basic](agenti/copilot-basic) | Trei agenți pentru Microsoft 365 Copilot Chat (Basic) care redactează și corectează documente, fiecare sub limita de 8.000 de caractere: **IDD Redactare documente**, **IDD Revizuire documente**, **IDD Viață UL-IL documente**; configurare, pachet de cunoștințe, 12 teste. Versiunea 2.0. Începeți cu `00_CITESTE_INTAI.txt`. Agenții de întrebări din versiunea 1.2 sunt în tag-ul [v1.2](https://github.com/crnudal/idd-ro-agenti/tree/v1.2). |
 | [agenti/portabil](agenti/portabil) | Un singur agent, cu toată baza de cunoștințe, ca system prompt pentru modele fără limită strictă de instrucțiuni. |
 | [documente/audit](documente/audit) | Auditul IDD (modificări, obligații pentru asigurători, termene, impact IT), auditul de proiectare a agenților pentru Copilot Chat (Basic) și [verificarea agenților față de textul documentelor](documente/audit/Verificare_agenti_vs_documente.md). |
 | [documente/oficiale](documente/oficiale) | 13 PDF-uri oficiale (proiectul ASF din 17.12.2026, actele UE, documentele Consiliului, Comisiei și EIOPA) și registrul celor 24 de documente, cu link-uri la sursă. |
@@ -39,14 +39,14 @@ Repetați pașii de trei ori, câte o dată pentru fiecare rând din tabel:
 
 | Agent (Name) | Fișierul de instrucțiuni | Teste |
 | --- | --- | --- |
-| IDD-RO Ghid și calendar | `A1_IDD_RO_Ghid_instructiuni.txt` | T1–T4, T13 |
-| IDD Viață UL-IL | `A2_IDD_Viata_UL_IL_instructiuni.txt` | T5–T8, T14 |
-| IDD Analiză decalaj | `A3_IDD_Analiza_decalaj_instructiuni.txt` | T9–T12 |
+| IDD Redactare documente | `D1_IDD_Redactare_instructiuni.txt` | T1–T4 |
+| IDD Revizuire documente | `D2_IDD_Revizuire_instructiuni.txt` | T5–T8 |
+| IDD Viață UL-IL documente | `D3_IDD_Viata_UL_IL_documente_instructiuni.txt` | T9–T12 |
 
 1. Alegeți **New agent**, apoi **Skip to configure** (sau tab-ul **Configure**). Nu folosiți tab-ul **Describe**: Copilot ar rescrie instrucțiunile.
 2. **Name** și **Description**: copiați-le din `Configurare_agenti.txt`, de la agentul respectiv. Limitele sunt 30 și 1.000 de caractere; textele din fișier le respectă.
 3. **Model**: lăsați **Auto**.
-4. **Instructions**: deschideți fișierul A1, A2 sau A3 în Notepad, **Ctrl+A**, **Ctrl+C**, apoi lipiți în câmp. Fiecare fișier are sub 7.300 de caractere (limita e 8.000). Verificați că ultimul paragraf lipit este cel care începe cu „VERIFICARE CONTEXT”; dacă lipsește, textul a fost tăiat.
+4. **Instructions**: deschideți fișierul D1, D2 sau D3 în Notepad, **Ctrl+A**, **Ctrl+C**, apoi lipiți în câmp. Fiecare fișier are sub 7.000 de caractere (limita e 8.000). Verificați că textul lipit se termină cu secțiunea „CE FACI ACUM” și regulile pentru prompturi; dacă lipsesc, textul a fost tăiat.
 5. **Knowledge**: la **Enter URL** adăugați, pe rând, cu **Enter** după fiecare:
    - `https://asfromania.ro`
    - `https://eur-lex.europa.eu`
@@ -54,17 +54,49 @@ Repetați pașii de trei ori, câte o dată pentru fiecare rând din tabel:
    - `https://www.europarl.europa.eu`
 
    Apoi opriți **Search all websites** și porniți **Only use specified sources**. Nu încărcați fișiere aici: în Copilot Chat (Basic) fișierele ca surse permanente cer facturare contorizată.
-6. **Capabilities**: porniți **Create documents, charts, and code** (interpretorul de cod, folosit pentru calculul termenelor). Lăsați **Create images** oprit.
-7. **Starter prompts**: adăugați cele 4 întrebări de pornire din `Configurare_agenti.txt`.
-8. Testați în tab-ul **Try it** cu întrebările agentului din `Teste_agenti.txt`. Fiecare răspuns trebuie să citeze articolul și să se încheie cu paragraful „Verificare context”.
+6. **Capabilities**: porniți **Create documents, charts, and code** (interpretorul de cod, care generează fișierul Word la final). Lăsați **Create images** oprit.
+7. **Starter prompts**: adăugați cele 4 prompturi de pornire din `Configurare_agenti.txt`.
+8. Testați în tab-ul **Try it** cu testele agentului din `Teste_agenti.txt`. Fiecare răspuns trebuie să citeze articolele și să se încheie cu blocul „CE FACI ACUM”.
 9. Apăsați **Create**. Agentul apare în panoul din stânga, la **Agents**.
 
-### Folosirea zilnică
+### Cum lucrați cu agenții
 
-- Alegeți agentul din panoul **Agents** și puneți întrebarea.
-- Pentru tabele complete, termene și surse, atașați `Pachet_cunostinte_IDD.txt` la începutul conversației. Atașamentul nu se păstrează între conversații, deci se atașează din nou de fiecare dată.
-- Pentru analiza de decalaj, atașați documentul intern în conversația cu **IDD Analiză decalaj**. Respectați regulile interne înainte de a atașa documente confidențiale.
-- Citiți paragraful final „Verificare context”. Dacă scrie „Iterație nouă: Da”, faceți ce cere: atașați fișierul, dați data publicării T sau actualizați agentul.
+Agenții lucrează pe pași, pentru că un răspuns din Copilot nu poate cuprinde un document lung. Fiecare răspuns se încheie cu blocul **CE FACI ACUM**, care spune ce să verificați și ce prompt să trimiteți mai departe, de exemplu:
+
+```
+CE FACI ACUM
+Stadiu: Secțiunile 1–2 din 6
+Verifică: criteriile de acces din secțiunea 2; [DE COMPLETAT: termenul intern de răspuns la cereri]
+Următorul prompt (copiază unul):
+1. „Continuă cu secțiunile 3–4.”
+2. „Rescrie secțiunea 2: termenul intern de răspuns este 15 zile.”
+Iterație: Continuă – mai sunt secțiuni
+Context: Suficient
+```
+
+**Document nou** (agenții Redactare și Viață UL-IL):
+
+1. „Redactează <documentul>.” Atașați, dacă aveți, șablonul intern și `Pachet_cunostinte_IDD.txt`.
+2. Răspundeți la cel mult 5 întrebări sau scrieți „Folosește valorile implicite.”
+3. Aprobați sau modificați planul.
+4. Agentul scrie câte 2 secțiuni. Citiți punctele de la „Verifică” și trimiteți promptul propus sau observațiile voastre.
+5. „Consolidează documentul final.”, apoi „Generează fișierul Word.” Descărcați fișierul imediat: rămâne disponibil doar în conversația curentă.
+6. Opțional, verificați draftul cu **IDD Revizuire documente**, într-o conversație nouă, cu fișierul atașat.
+
+**Document existent** (agenții Revizuire și Viață UL-IL):
+
+1. Atașați documentul și scrieți „Verifică documentul atașat față de noua normă.”
+2. Verificați ce spune agentul că a citit. Dacă ultimul titlu de secțiune nu e ultimul din document, atașați restul pe bucăți.
+3. Alegeți constatările: „Aplică constatările 1–5.” sau „Constatarea 3 nu se aplică, pentru că …”.
+4. Aplicați în Word perechile „Înlocuiește: / Cu:” (Ctrl+H) sau cereți „Consolidează documentul revizuit.” și „Generează fișierul Word.”
+
+Reguli de bază:
+
+- Conversațiile lungi pierd detalii. După consolidare sau după circa 12 schimburi, începeți o conversație nouă și atașați ultima versiune.
+- Agenții nu țin minte între conversații: salvați fiecare versiune consolidată.
+- Dacă sub răspuns apare **Edit in Pages**, puteți lucra direct pe text, iar pagina se poate transforma apoi în document Word.
+- Câmpurile **[DE COMPLETAT]** le completați voi; temeiurile dintre paranteze drepte, de tipul [art. 38], le puteți șterge din versiunea finală.
+- Respectați regulile interne înainte de a atașa documente confidențiale.
 
 ### Probleme frecvente
 
@@ -72,8 +104,11 @@ Repetați pașii de trei ori, câte o dată pentru fiecare rând din tabel:
 | --- | --- |
 | Nu apare **New agent** | Creați agenții din browser sau din Teams; dacă nu apare nici acolo, cereți administratorului să activeze agenții |
 | Un URL nu e acceptat | Adresele trebuie să aibă cel mult două niveluri și fără parametri după `?`, maximum 4; cele de mai sus respectă regulile |
-| Răspunsul nu citează articolul sau inventează detalii | Atașați `Pachet_cunostinte_IDD.txt` și repetați întrebarea |
-| Răspunsurile diferă de la o zi la alta | În Basic accesul la model e standard, nu prioritar; repetați întrebarea sau testați în afara orelor aglomerate |
+| Răspunsul nu citează articolul sau inventează detalii | Atașați `Pachet_cunostinte_IDD.txt` și repetați cererea |
+| Agentul scrie tot documentul deodată și se oprește la jumătate | Scrieți „Continuă de la <ultimul titlu>.”; data viitoare cereți întâi planul |
+| Răspunsul nu se încheie cu „CE FACI ACUM” | Scrieți „Încheie cu blocul CE FACI ACUM.”; dacă se repetă, verificați că instrucțiunile au fost lipite integral |
+| Fișierul Word nu se mai poate descărca | Fișierele generate rămân disponibile doar în conversația curentă; cereți din nou „Generează fișierul Word.” |
+| Răspunsurile diferă de la o zi la alta | În Basic accesul la model e standard, nu prioritar; repetați cererea sau testați în afara orelor aglomerate |
 
 ### Actualizarea agenților
 
