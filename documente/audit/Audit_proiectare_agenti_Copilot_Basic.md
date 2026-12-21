@@ -2,7 +2,7 @@
 
 Situația la 21.12.2026
 
-> **Notă:** acest audit descrie versiunea 1.2, cu agenți de întrebări ([tag-ul v1.2](https://github.com/crnudal/idd-ro-agenti/tree/v1.2)). Versiunea 2.0, cu agenți care redactează și corectează documente, păstrează aceleași limite ale platformei și aceleași setări; diferențele sunt descrise în [README](../../README.md) și în `agenti/copilot-basic/00_CITESTE_INTAI.txt`.
+> **Notă:** acest audit descrie versiunea 1.2, cu agenți de întrebări ([ramura v1.2](https://github.com/crnudal/idd-ro-agenti/tree/v1.2)). Versiunea 2.0, cu agenți care redactează și corectează documente, păstrează aceleași limite ale platformei și aceleași setări; diferențele sunt descrise în [README](../../README.md) și în `agenti/copilot-basic/00_CITESTE_INTAI.txt`.
 
 ## Verdict
 
