@@ -1,5 +1,5 @@
 AGENȚII IDD PENTRU DOCUMENTE – COPILOT CHAT (BASIC)
-Versiune 2.0 · 21.12.2026
+Versiune 2.1 · 21.12.2026
 
 LA CE FOLOSESC
 - IDD Redactare documente: documente noi (politici, proceduri, contracte, notificări, memo-uri).

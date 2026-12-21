@@ -1,5 +1,5 @@
 CONFIGURAREA CELOR TREI AGENȚI ÎN MICROSOFT 365 COPILOT (COPILOT CHAT BASIC)
-Versiune 2.0 · 21.12.2026 · agenți pentru redactarea și corectarea documentelor
+Versiune 2.1 · 21.12.2026 · agenți pentru redactarea și corectarea documentelor
 Se completează în Agent Builder > Skip to configure (tab-ul Configure). Instrucțiunile se copiază integral din fișierele D1, D2, D3.
 
 SETĂRI COMUNE PENTRU TOȚI TREI

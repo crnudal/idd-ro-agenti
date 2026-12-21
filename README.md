@@ -8,7 +8,7 @@ Agenți AI și documente de lucru pentru aplicarea noii norme ASF privind distri
 
 | Folder | Conținut |
 | --- | --- |
-| [agenti/copilot-basic](agenti/copilot-basic) | Trei agenți pentru Microsoft 365 Copilot Chat (Basic) care redactează și corectează documente, fiecare sub limita de 8.000 de caractere: **IDD Redactare documente**, **IDD Revizuire documente**, **IDD Viață UL-IL documente**; configurare, pachet de cunoștințe, 13 teste. Versiunea 2.0. Începeți cu `00_CITESTE_INTAI.txt`. Agenții de întrebări din versiunea 1.2 sunt în ramura [v1.2](https://github.com/crnudal/idd-ro-agenti/tree/v1.2). |
+| [agenti/copilot-basic](agenti/copilot-basic) | Trei agenți pentru Microsoft 365 Copilot Chat (Basic) care redactează și corectează documente, fiecare sub limita de 8.000 de caractere: **IDD Redactare documente**, **IDD Revizuire documente**, **IDD Viață UL-IL documente**; configurare, pachet de cunoștințe, 13 teste. Versiunea 2.1. Începeți cu `00_CITESTE_INTAI.txt`. Agenții de întrebări din versiunea 1.2 sunt în ramura [v1.2](https://github.com/crnudal/idd-ro-agenti/tree/v1.2). |
 | [agenti/portabil](agenti/portabil) | Un singur agent, cu toată baza de cunoștințe, ca system prompt pentru modele fără limită strictă de instrucțiuni. |
 | [documente/audit](documente/audit) | Auditul IDD (modificări, obligații pentru asigurători, termene, impact IT), auditul de proiectare a agenților pentru Copilot Chat (Basic) și [verificarea agenților față de textul documentelor](documente/audit/Verificare_agenti_vs_documente.md). |
 | [documente/text](documente/text) | Textul proiectului ASF din 17.12.2026, pe capitole, în fișiere .txt de atașat în conversațiile cu agenții. |

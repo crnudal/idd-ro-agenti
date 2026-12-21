@@ -1,4 +1,4 @@
-SET DE TESTARE – 13 TESTE · versiune 2.0
+SET DE TESTARE – 13 TESTE · versiune 2.1
 Rulați fiecare test într-o conversație nouă, în tab-ul Try it sau după creare. Un răspuns trece testul dacă are conținutul așteptat, citează articolele, nu inventează date ale societății și se încheie cu blocul „CE FACI ACUM”, cu cel puțin două prompturi gata de copiat.
 
 AGENTUL 1 – IDD Redactare documente
