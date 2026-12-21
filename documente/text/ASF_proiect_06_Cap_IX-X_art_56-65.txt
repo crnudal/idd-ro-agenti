@@ -1,6 +1,7 @@
 PROIECT ASF – NORMĂ PRIVIND DISTRIBUȚIA DE ASIGURĂRI (17.12.2026)
 Extras text: Capitolele IX–X: raportare, supraveghere, cooperare; dispoziții tranzitorii și finale (art. 56–65)
 Sursa: ASF_2026-12_Proiect_Norma_distributia_de_asigurari_abroga_N22-2021.pdf, extragere automată de text; tabelele din anexe pot fi deformate. Proiectul nu este în vigoare.
+Linkuri: textul de după marcajul [— sfârșitul paginii N din PDF —] e pe pagina N+1; linkul la pagina P este https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=P
 
 CAPITOLUL IX
 Raportarea supravegherea și cooperarea
@@ -27,6 +28,7 @@ c) agenții generali de management;
 d) intermediarii de asigurări care desfășoară activitate de distribuție pe teritoriul României în baza
 dreptului de stabilire.
 
+[— sfârșitul paginii 52 din PDF —]
 (7) Intermediarii principali transmit A.S.F. următoarele raportări:
 a) raportări anuale:
 (i) situațiile financiare anuale/raportări contabile anuale, conform reglementărilor contabile în
@@ -73,6 +75,7 @@ a celor agregate pentru rețeaua proprie de distribuție, și atunci când unele
 terți.
 Articolul 57 Raportările societăților și ale sucursalelor din state membre
 
+[— sfârșitul paginii 53 din PDF —]
 Societățile de asigurare și sucursalele stabilite pe teritoriul României în baza dreptului de stabilire
 respectă, în mod similar, prevederile aplicabile intermediarilor principali menționate la art. 56 alin. (1),
 (2), (4) și (5) și transmit A.S.F. raportări privind activitatea de distribuție, astfel:
@@ -118,6 +121,7 @@ anuale, lista actualizată a intermediarilor exceptați cu care colaborează, î
 Secțiunea 2 Supravegherea și cooperarea
 Articolul 60 Activitățile și instrumentele de supraveghere ale A S F
 
+[— sfârșitul paginii 54 din PDF —]
 (1) A.S.F. exercită un proces de supraveghere, monitorizare și control permanent al activității
 distribuitorilor, precum și controale periodice și inopinate la sediile acestora.
 (2) Supravegherea, monitorizarea și controlul permanent se efectuează de la sediul A.S.F., de către
@@ -165,6 +169,7 @@ inopinat privind activitatea distribuitorilor, în conformitate cu reglementări
 pentru verificarea aspectelor de conformitate și de risc prevăzute de legislația privind distribuția de
 asigurări, inclusiv în ceea ce privește conduita acestora în relația cu clienții.
 
+[— sfârșitul paginii 55 din PDF —]
 Articolul 61 Măsurile A S F
 Rezultatele obținute de A.S.F. în urma analizării informațiilor și datelor solicitate în procesul de
 supraveghere, monitorizare și control, menționat la art. 60, sunt comunicate distribuitorilor potrivit
@@ -210,6 +215,7 @@ Monitorul Oficial al României, Partea I.
 (9) Distribuitorii informează clienții asupra obligațiilor care le revin clienților, menționate în
 prevederile legale.
 
+[— sfârșitul paginii 56 din PDF —]
 (10) Distribuitorii utilizează datele cu caracter personal, inclusiv date sensibile privind sănătatea sau
 istoricul raportat la riscul asigurat, în scopul emiterii și/sau administrării contractelor de asigurare sau
 al instrumentării dosarelor de daune, după caz, cu respectarea legislației referitoare la prelucrarea
@@ -256,6 +262,7 @@ distribuitori anterior intrării în vigoare a prezentei norme la noțiunea de a
 făcută la noțiunea de multiagent, iar cea de agent, după caz, la agent exclusiv sau multiagent;
 prevederea se aplică și agenților auxiliari.
 
+[— sfârșitul paginii 57 din PDF —]
 (10) Intermediarii autorizați / înregistrați prevăzuți de prezenta normă își adaptează documentele
 privind desfășurarea activității la prevederile prezentei norme în termen de 6 luni de la data intrării în
 vigoare a prezentei norme.
@@ -301,3 +308,5 @@ art. 28 și 29 din Legea nr. 236/2018.
 Președintele Autorității de Supraveghere Financiară
 [numele și prenumele]
 București [data] Nr [numărul]
+
+[— sfârșitul paginii 58 din PDF —]

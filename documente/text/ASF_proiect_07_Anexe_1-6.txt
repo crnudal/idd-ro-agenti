@@ -1,6 +1,7 @@
 PROIECT ASF – NORMĂ PRIVIND DISTRIBUȚIA DE ASIGURĂRI (17.12.2026)
 Extras text: Anexele 1–6
 Sursa: ASF_2026-12_Proiect_Norma_distributia_de_asigurari_abroga_N22-2021.pdf, extragere automată de text; tabelele din anexe pot fi deformate. Proiectul nu este în vigoare.
+Linkuri: textul de după marcajul [— sfârșitul paginii N din PDF —] e pe pagina N+1; linkul la pagina P este https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=P
 
 ANEXA 1
 Documentația pentru autorizarea companiilor de brokeraj și a agenților generali de management
@@ -47,6 +48,7 @@ prin semnătură olografă pentru conformitate cu originalul;
 a) certificate de cazier judiciar și fiscal, în termenul legal de valabilitate, în original;
 b) curriculum vitae, în format Europass, cu semnătură olografă;
 
+[— sfârșitul paginii 59 din PDF —]
 c) copie act de identitate, certificată de posesor prin semnătură olografă pentru conformitate cu
 originalul;
 3. pentru acționarii semnificativi direcți, persoane juridice:
@@ -91,6 +93,7 @@ prevederile Codului penal privind falsul în declarații, declar pe propria răs
 și documentele sunt complete și conforme cu realitatea și că nu există alte fapte relevante care trebuie
 aduse la cunoștința Autorității de Supraveghere Financiară.
 
+[— sfârșitul paginii 60 din PDF —]
 Macheta nr. 3 - Declarație conducere executivă
 Subsemnatul, . . . . . . . . . . (numele și prenumele), propus pentru funcția de/având funcția de1. . . . . . .
 . . . în cadrul conducerii executive la . . . . . . . . . . (denumirea companiei de brokeraj sau agentului
@@ -137,10 +140,12 @@ distribuție și a serviciilor externalizate, modelul mandatului sau mandatul ex
 delimitarea rețelei proprii de distribuție și mecanismele de evidență distinctă pe asigurător și pe rețea,
 conform art. 23. Pentru asigurătorii din alte state membre se precizează regimul în care aceștia
 
+[— sfârșitul paginii 61 din PDF —]
 desfășoară activitate în România, în baza dreptului de stabilire sau a libertății de a presta servicii.
 Documentele se includ în documentația privind organizarea și guvernanța, fără dublarea informațiilor
 deja prezentate.
 
+[— sfârșitul paginii 62 din PDF —]
 ANEXA 2
 Documentația pentru avizarea instituțiilor de credit și a firmelor de investiții
 Macheta nr. 1 - Dosarul de avizare
@@ -185,6 +190,7 @@ Data . . . . . . . . . .
 2. Numărul de înmatriculare la Oficiul Național al Registrului Comerțului . . . . . . . . . .
 3. Codul unic de înregistrare . . . . . . . . . .
 
+[— sfârșitul paginii 63 din PDF —]
 4. Adresa sediului social . . . . . . . . . .
 5. Numărul de telefon fix și/sau mobil . . . . . . . . . .
 6. Numărul de fax . . . . . . . . . .
@@ -218,6 +224,7 @@ relevante care trebuie aduse la cunoștința Autorității de Supraveghere Finan
 Data ____________________
 Semnătura ____________________
 
+[— sfârșitul paginii 64 din PDF —]
 ANEXA 3
 Declarația persoanei fizice
 Subsemnatul, . . . . . . . . . . (numele și prenumele), propus pentru/având calitatea de1. . . . . . . . . . la . .
@@ -238,6 +245,7 @@ relevante care trebuie aduse la cunoștința Autorității de Supraveghere Finan
 Data ____________________
 Semnătura ____________________
 
+[— sfârșitul paginii 65 din PDF —]
 ANEXA 4
 Documentația pentru avizarea creatorilor de produse de asigurare
 Macheta nr. 1 - Documente privind structura cocreatorului de produse de asigurare:
@@ -275,6 +283,7 @@ cerințele de supraveghere și de guvernanță a produselor, aplicabile societă
 distribuitorilor de asigurări;
 3. dovada plății taxei de avizare.
 
+[— sfârșitul paginii 66 din PDF —]
 ANEXA 5
 Documentele privind activitatea în alte state membre
 Macheta nr. 1 - Libertatea de a presta servicii:
@@ -320,6 +329,7 @@ gazdă, se asigură că acestea respectă cerințele privind pregătirea profesi
 celor menționate la art. 10 alin. (2) din Legea nr. 236/2018, cu completările ulterioare.
 \
 
+[— sfârșitul paginii 67 din PDF —]
 ANEXA 6
 SITUAȚIA
 privind activitatea de distribuție a intermediarilor principali* la data de . . . . . . . . . .
@@ -360,6 +370,7 @@ anului5
 1 Se raportează societățile autorizate și notificate în Registrele Autorității de Supraveghere Financiară;
 2 Se completează cu Asigurari generale (AG) sau Asigurări de viață (AV);
 
+[— sfârșitul paginii 68 din PDF —]
 3 Se raportează clasele de asigurare așa cum sunt definite în anexa nr. 1, secțiunile A și C din Legea nr. 237/2015;
 4 Se completează cu angajat propriu și/sau intermediar secundar (pentru raportor companie de brokeraj, firmă de investiții sau instituție de credit), respectiv
 cu angajat propriu și/sau intermediar principal ori secundar (pentru raportor agentul general de management);

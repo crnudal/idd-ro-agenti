@@ -8,7 +8,7 @@ Agenți AI și documente de lucru pentru aplicarea noii norme ASF privind distri
 
 | Folder | Conținut |
 | --- | --- |
-| [agenti/copilot-basic](agenti/copilot-basic) | Trei agenți pentru Microsoft 365 Copilot Chat (Basic) care redactează și corectează documente, fiecare sub limita de 8.000 de caractere: **IDD Redactare documente**, **IDD Revizuire documente**, **IDD Viață UL-IL documente**; configurare, pachet de cunoștințe, 13 teste. Versiunea 2.1. Începeți cu `00_CITESTE_INTAI.txt`. Agenții de întrebări din versiunea 1.2 sunt în ramura [v1.2](https://github.com/crnudal/idd-ro-agenti/tree/v1.2). |
+| [agenti/copilot-basic](agenti/copilot-basic) | Trei agenți pentru Microsoft 365 Copilot Chat (Basic) care redactează și corectează documente, fiecare sub limita de 8.000 de caractere: **IDD Redactare documente**, **IDD Revizuire documente**, **IDD Viață UL-IL documente**; configurare, pachet de cunoștințe, linkuri la articole, 14 teste. Versiunea 2.2. Începeți cu `00_CITESTE_INTAI.txt`. Agenții de întrebări din versiunea 1.2 sunt în ramura [v1.2](https://github.com/crnudal/idd-ro-agenti/tree/v1.2). |
 | [agenti/portabil](agenti/portabil) | Un singur agent, cu toată baza de cunoștințe, ca system prompt pentru modele fără limită strictă de instrucțiuni. |
 | [documente/audit](documente/audit) | Auditul IDD (modificări, obligații pentru asigurători, termene, impact IT), auditul de proiectare a agenților pentru Copilot Chat (Basic) și [verificarea agenților față de textul documentelor](documente/audit/Verificare_agenti_vs_documente.md). |
 | [documente/text](documente/text) | Textul proiectului ASF din 17.12.2026, pe capitole, în fișiere .txt de atașat în conversațiile cu agenții. |
@@ -40,14 +40,14 @@ Repetați pașii de trei ori, câte o dată pentru fiecare rând din tabel:
 
 | Agent (Name) | Fișierul de instrucțiuni | Teste |
 | --- | --- | --- |
-| IDD Redactare documente | `D1_IDD_Redactare_instructiuni.txt` | T1–T4 |
+| IDD Redactare documente | `D1_IDD_Redactare_instructiuni.txt` | T1–T4, T14 |
 | IDD Revizuire documente | `D2_IDD_Revizuire_instructiuni.txt` | T5–T8, T13 |
 | IDD Viață UL-IL documente | `D3_IDD_Viata_UL_IL_documente_instructiuni.txt` | T9–T12 |
 
 1. Alegeți **New agent**, apoi **Skip to configure** (sau tab-ul **Configure**). Nu folosiți tab-ul **Describe**: Copilot ar rescrie instrucțiunile.
 2. **Name** și **Description**: copiați-le din `Configurare_agenti.txt`, de la agentul respectiv. Limitele sunt 30 și 1.000 de caractere; textele din fișier le respectă.
 3. **Model**: lăsați **Auto**.
-4. **Instructions**: deschideți fișierul D1, D2 sau D3 în Notepad, **Ctrl+A**, **Ctrl+C**, apoi lipiți în câmp. Fiecare fișier are sub 7.800 de caractere (limita e 8.000). Verificați că textul lipit se termină cu secțiunea „CE FACI ACUM” și regulile pentru prompturi; dacă lipsesc, textul a fost tăiat.
+4. **Instructions**: deschideți fișierul D1, D2 sau D3 în Notepad, **Ctrl+A**, **Ctrl+C**, apoi lipiți în câmp. Fiecare fișier are sub 7.900 de caractere (limita e 8.000). Verificați că textul lipit se termină cu secțiunea „CE FACI ACUM” și regulile pentru prompturi; dacă lipsesc, textul a fost tăiat.
 5. **Knowledge**: la **Enter URL** adăugați, pe rând, cu **Enter** după fiecare:
    - `https://asfromania.ro`
    - `https://eur-lex.europa.eu`
@@ -91,6 +91,14 @@ Context: Suficient
 | Documente pentru unit-linked și index-linked | `ASF_proiect_03_Cap_IV-V_art_22-32.txt` |
 | Notificări către agenți, termene | `ASF_proiect_06_Cap_IX-X_art_56-65.txt` |
 | Orice document, pentru rezumatul cerințelor | `agenti/copilot-basic/Pachet_cunostinte_IDD.txt` |
+
+**Linkuri la articole.** Agenții pun link la fiecare articol citat, în text, în tabele și în constatări, în forma `[art. 38 alin. (2)](link)`:
+
+- **Proiectul ASF:** linkul deschide PDF-ul de pe asfromania.ro direct la pagina articolului, de exemplu [art. 38](https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=39). Paginile tuturor articolelor sunt în instrucțiuni.
+- **Actele UE:** linkul deschide articolul sau alineatul pe EUR-Lex, de exemplu [art. 29 alin. (1) din IDD](https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32016L0097#029.001).
+- **[Linkuri_articole_IDD.txt](agenti/copilot-basic/Linkuri_articole_IDD.txt):** linkurile la fiecare articol și alineat, plus Norma 22/2021, Legea 236/2018, Solvabilitate II și documentele EIOPA. Atașați-l când vreți linkuri exacte la alineatele de pe pagina următoare sau la alte acte.
+- Fișierele din `documente/text` au marcaje de pagină, ca agentul să pună linkul corect și pe textul atașat.
+- Agentul nu poate deschide linkurile ca să le testeze: verificați câteva înainte de a trimite documentul.
 
 **Document nou** (agenții Redactare și Viață UL-IL):
 

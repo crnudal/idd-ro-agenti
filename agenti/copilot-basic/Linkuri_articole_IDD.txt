@@ -1,0 +1,275 @@
+LINKURI LA ARTICOLE – NORMA IDD (ROMÂNIA ȘI UE)
+Versiune 2.2 · 21.12.2026 · de atașat în conversație când agentul trebuie să pună linkuri la articole
+
+CUM SE FOLOSESC
+- Orice trimitere la un articol se scrie ca link: [art. 38 alin. (2)](URL).
+- Proiectul ASF e un PDF: linkul deschide pagina pe care începe articolul sau alineatul (#page=N funcționează în Edge, Chrome și Firefox).
+- Actele UE sunt pe EUR-Lex: #art_N duce la articol, #NNN.AAA la alineat (art. 29 alin. (1) = #029.001).
+- Linkurile UE duc la textul publicat în Jurnalul Oficial; pentru versiunea consolidată, folosiți „Versiunea curentă consolidată” de pe pagina EUR-Lex.
+- Proiectul ASF nu este în vigoare. După publicarea în Monitorul Oficial, linkurile și paginile se refac.
+
+1. PROIECTUL ASF – NORMĂ PRIVIND DISTRIBUȚIA DE ASIGURĂRI (17.12.2026)
+Document: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf
+Pagina consultării: https://asfromania.ro/ro/a/3599/proiect-de-norma-privind-distributia-de-asigurari
+Format: art. N – titlu – fișierul text – link; dacă alineatele sunt pe mai multe pagini, urmează câte un link pentru fiecare grup de alineate.
+
+art. 1 – Obiectul normei – ASF_proiect_01_Cap_I-II_art_1-15.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=4
+art. 2 – Definiții – ASF_proiect_01_Cap_I-II_art_1-15.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=5
+  alin. (1): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=5
+  alin. (2): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=7
+  alin. (3)–(8): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=8
+  alin. (9): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=9
+art. 3 – Categorii de intermediari și raporturi juridice – ASF_proiect_01_Cap_I-II_art_1-15.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=9
+  alin. (1)–(4): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=9
+  alin. (5)–(13): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=10
+art. 4 – Solicitările și documentele necesare înregistrării – ASF_proiect_01_Cap_I-II_art_1-15.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=10
+art. 5 – Autorizarea și avizarea intermediarilor principali – ASF_proiect_01_Cap_I-II_art_1-15.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=11
+  alin. (1)–(5): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=11
+  alin. (6)–(10): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=12
+art. 6 – Condițiile de autorizare sau avizare a intermediarilor principali – ASF_proiect_01_Cap_I-II_art_1-15.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=12
+  alin. (1): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=12
+  alin. (2)–(4): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=13
+  alin. (5)–(6): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=14
+art. 7 – Înregistrarea intermediarilor secundari persoane fizice – ASF_proiect_01_Cap_I-II_art_1-15.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=14
+art. 8 – Înregistrarea agenților exclusivi a multiagenților și a asistenților persoane juridice – ASF_proiect_01_Cap_I-II_art_1-15.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=15
+art. 9 – Înregistrarea intermediarilor de asigurări auxiliare persoane juridice – ASF_proiect_01_Cap_I-II_art_1-15.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=15
+  alin. (1): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=15
+  alin. (2)–(3): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=16
+art. 10 – Avizarea și înregistrarea multiagenților – ASF_proiect_01_Cap_I-II_art_1-15.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=16
+art. 11 – Registrele administrate de A S F și regulile generale privind registrele distribuitorilor – ASF_proiect_01_Cap_I-II_art_1-15.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=17
+  alin. (1)–(9): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=17
+  alin. (10)–(20): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=18
+  alin. (21)–(24): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=19
+art. 12 – Registrul intermediarilor secundari și codurile RAF și RAJ – ASF_proiect_01_Cap_I-II_art_1-15.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=19
+  alin. (1)–(5): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=19
+  alin. (6)–(10): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=20
+art. 13 – Registrele societăților și ale agenților generali de management – ASF_proiect_01_Cap_I-II_art_1-15.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=20
+art. 14 – Registrele companiilor de brokeraj ale instituțiilor de credit și ale firmelor de – ASF_proiect_01_Cap_I-II_art_1-15.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=20
+  alin. (1)–(4): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=20
+  alin. (5): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=21
+art. 15 – Registrele intermediarilor secundari – ASF_proiect_01_Cap_I-II_art_1-15.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=21
+art. 16 – Organizarea activității de distribuție și remunerarea – ASF_proiect_02_Cap_III_art_16-21.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=21
+  alin. (1)–(3): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=21
+  alin. (4)–(10): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=22
+  alin. (11)–(18): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=23
+art. 17 – Organizarea intermediarilor secundari – ASF_proiect_02_Cap_III_art_16-21.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=23
+  alin. (1): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=23
+  alin. (2)–(8): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=24
+art. 18 – Cadrul de guvernanță și conduită – ASF_proiect_02_Cap_III_art_16-21.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=24
+  alin. (1)–(3): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=24
+  alin. (4)–(9): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=25
+  alin. (10)–(14): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=26
+art. 19 – Guvernanța produselor și protecția clienților – ASF_proiect_02_Cap_III_art_16-21.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=26
+  alin. (1)–(2): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=26
+  alin. (3)–(5): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=27
+art. 20 – Monitorizarea riscului de conduită – ASF_proiect_02_Cap_III_art_16-21.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=27
+art. 21 – Cultura organizațională și responsabilitățile distribuitorilor – ASF_proiect_02_Cap_III_art_16-21.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=27
+  alin. (1)–(3): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=27
+  alin. (4)–(5): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=28
+art. 22 – Activitățile suplimentare ale companiilor de brokeraj – ASF_proiect_03_Cap_IV-V_art_22-32.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=28
+art. 23 – Activitatea agentului general de management – ASF_proiect_03_Cap_IV-V_art_22-32.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=28
+  alin. (1)–(3): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=28
+  alin. (4)–(13): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=29
+  alin. (14)–(16): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=30
+art. 24 – Activitatea multiagentului – ASF_proiect_03_Cap_IV-V_art_22-32.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=30
+art. 25 – Crearea de produse de asigurare în asociere cu asigurătorii – ASF_proiect_03_Cap_IV-V_art_22-32.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=30
+art. 26 – Avizarea creatorilor de produse de asigurare – ASF_proiect_03_Cap_IV-V_art_22-32.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=31
+  alin. (1)–(5): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=31
+  alin. (6): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=32
+art. 27 – Informarea precontractuală și documentele privind produsele de asigurare – ASF_proiect_03_Cap_IV-V_art_22-32.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=32
+  alin. (1)–(8): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=32
+  alin. (9)–(11): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=33
+art. 28 – Informațiile furnizate clienților și informarea specifică agentului general de – ASF_proiect_03_Cap_IV-V_art_22-32.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=33
+art. 29 – Analizarea cerințelor și necesităților clienților – ASF_proiect_03_Cap_IV-V_art_22-32.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=33
+  alin. (1)–(3): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=33
+  alin. (4)–(7): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=34
+art. 30 – Evaluarea și informarea pentru produsele de investiții bazate pe asigurări – ASF_proiect_03_Cap_IV-V_art_22-32.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=34
+art. 31 – Acordarea consultanței – ASF_proiect_03_Cap_IV-V_art_22-32.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=34
+  alin. (1): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=34
+  alin. (2)–(5): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=35
+art. 32 – Informarea privind prelungirea automată a contractelor de asigurare – ASF_proiect_03_Cap_IV-V_art_22-32.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=35
+art. 33 – Distribuția prin mijloace electronice – ASF_proiect_04_Cap_VI_art_33-39.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=35
+art. 34 – Furnizorii soluțiilor informatice – ASF_proiect_04_Cap_VI_art_33-39.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=36
+  alin. (1): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=36
+  alin. (2)–(4): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=37
+art. 35 – Persoanele cu drept de utilizare și acces – ASF_proiect_04_Cap_VI_art_33-39.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=37
+  alin. (1)–(6): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=37
+  alin. (7): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=38
+art. 36 – Produsele și soluțiile informatice utilizate – ASF_proiect_04_Cap_VI_art_33-39.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=38
+art. 37 – Notificarea utilizării soluțiilor informatice – ASF_proiect_04_Cap_VI_art_33-39.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=38
+  alin. (1)–(4): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=38
+  alin. (5): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=39
+art. 38 – Accesul tehnic în distribuția prin mijloace electronice – ASF_proiect_04_Cap_VI_art_33-39.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=39
+  alin. (1)–(11): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=39
+  alin. (12)–(14): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=40
+art. 39 – Emiterea contractului de asigurare – ASF_proiect_04_Cap_VI_art_33-39.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=40
+art. 40 – Menținerea și modificarea condițiilor de autorizare sau avizare – ASF_proiect_05_Cap_VII-VIII_art_40-55.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=40
+  alin. (1)–(6): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=40
+  alin. (7)–(17): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=41
+  alin. (18)–(26): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=42
+art. 41 – Transferul de portofoliu fuziunea și divizarea intermediarilor principali autorizați – ASF_proiect_05_Cap_VII-VIII_art_40-55.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=42
+  alin. (1)–(2): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=42
+  alin. (3)–(9): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=43
+art. 42 – Suspendarea și încetarea activității intermediarilor principali – ASF_proiect_05_Cap_VII-VIII_art_40-55.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=43
+  alin. (1): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=43
+  alin. (2)–(5): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=44
+art. 43 – Suspendarea și încetarea activității intermediarilor secundari – ASF_proiect_05_Cap_VII-VIII_art_40-55.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=44
+art. 44 – Libertatea de a presta servicii în alte state membre – ASF_proiect_05_Cap_VII-VIII_art_40-55.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=45
+art. 45 – Dreptul de stabilire în alte state membre – ASF_proiect_05_Cap_VII-VIII_art_40-55.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=45
+art. 46 – Dispoziții comune activității în alte state membre – ASF_proiect_05_Cap_VII-VIII_art_40-55.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=45
+art. 47 – Dreptul de stabilire pe teritoriul României – ASF_proiect_05_Cap_VII-VIII_art_40-55.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=45
+  alin. (1)–(2): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=45
+  alin. (3)–(8): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=46
+art. 48 – Mandatarul intermediarului care exercită dreptul de stabilire – ASF_proiect_05_Cap_VII-VIII_art_40-55.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=46
+art. 49 – Libertatea de a presta servicii pe teritoriul României – ASF_proiect_05_Cap_VII-VIII_art_40-55.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=47
+art. 50 – Dispoziții comune activității pe teritoriul României – ASF_proiect_05_Cap_VII-VIII_art_40-55.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=47
+  alin. (1)–(5): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=47
+  alin. (6)–(7): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=48
+art. 51 – Regimul sucursalelor din state terțe aderente la Codurile OCDE – ASF_proiect_05_Cap_VII-VIII_art_40-55.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=48
+art. 52 – Autorizarea și înregistrarea sucursalelor OCDE – ASF_proiect_05_Cap_VII-VIII_art_40-55.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=48
+art. 53 – Condițiile de autorizare a sucursalelor OCDE – ASF_proiect_05_Cap_VII-VIII_art_40-55.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=48
+  alin. (1)–(7): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=49
+  alin. (8)–(10): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=50
+art. 54 – Activitatea sucursalelor OCDE – ASF_proiect_05_Cap_VII-VIII_art_40-55.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=50
+art. 55 – Menținerea autorizării sucursalelor OCDE – ASF_proiect_05_Cap_VII-VIII_art_40-55.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=51
+  alin. (1)–(5): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=51
+  alin. (6)–(13): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=52
+art. 56 – Raportările intermediarilor principali – ASF_proiect_06_Cap_IX-X_art_56-65.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=52
+  alin. (1)–(6): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=52
+  alin. (7)–(13): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=53
+art. 57 – Raportările societăților și ale sucursalelor din state membre – ASF_proiect_06_Cap_IX-X_art_56-65.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=53
+art. 58 – Raportările multiagenților și raportarea anuală a structurii activității – ASF_proiect_06_Cap_IX-X_art_56-65.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=54
+art. 59 – Termenele raportărilor și moneda de raportare – ASF_proiect_06_Cap_IX-X_art_56-65.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=54
+art. 60 – Activitățile și instrumentele de supraveghere ale A S F – ASF_proiect_06_Cap_IX-X_art_56-65.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=54
+art. 61 – Măsurile A S F – ASF_proiect_06_Cap_IX-X_art_56-65.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=56
+art. 62 – Cooperarea cu autoritățile competente din statele membre – ASF_proiect_06_Cap_IX-X_art_56-65.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=56
+art. 63 – Dispoziții comune și finale – ASF_proiect_06_Cap_IX-X_art_56-65.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=56
+  alin. (1)–(9): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=56
+  alin. (10)–(14): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=57
+art. 64 – Dispoziții tranzitorii – ASF_proiect_06_Cap_IX-X_art_56-65.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=57
+  alin. (1)–(9): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=57
+  alin. (10)–(18): https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=58
+art. 65 – Intrarea în vigoare abrogări și sancțiuni – ASF_proiect_06_Cap_IX-X_art_56-65.txt
+  https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=58
+
+Anexe (fișierele ASF_proiect_07_Anexe_1-6.txt, ASF_proiect_08_Anexe_7-12.txt, ASF_proiect_09_Anexe_13-17.txt)
+anexa 1 – Documentația pentru autorizarea companiilor de brokeraj și a agenților generali: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=59
+anexa 2 – Documentația pentru avizarea instituțiilor de credit și a firmelor de investiții: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=63
+anexa 3 – Declarația persoanei fizice: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=65
+anexa 4 – Documentația pentru avizarea creatorilor de produse de asigurare: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=66
+anexa 5 – Documentele privind activitatea în alte state membre: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=67
+anexa 6 – Activitatea de distribuție a intermediarilor principali: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=68
+anexa 7 – Activitatea de distribuție a societăților și a intermediarilor principali și secundari: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=69
+anexa 8 – Veniturile intermediarilor principali: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=72
+anexa 9 – Activele și pasivele bilanțiere ale intermediarilor principali: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=73
+anexa 10 – Datoriile și creanțele din distribuție și indicatorii privind capitalurile proprii: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=79
+anexa 11 – Distribuția prin angajați proprii și prin comercializare electronică: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=80
+anexa 12 – Activitatea de distribuție pe categorii de intermediari: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=81
+anexa 13 – Documentul de informare privind produsele de asigurare: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=84
+anexa 14 – Comercializarea electronică: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=85
+anexa 15 – Autorizarea sucursalelor OCDE: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=88
+anexa 16 – Raportările multiagenților: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=89
+anexa 17 – Elementele publicate privind accesul tehnic: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=91
+
+2. ALTE ACTE DIN ROMÂNIA (link la document; fără ancore pe articole)
+Norma ASF nr. 22/2021, formă consolidată: https://asfromania.ro/uploads/articole/attachments/6584557ec8b7b914323299.pdf
+Legea nr. 236/2018, formă consolidată: https://asfromania.ro/uploads/articole/attachments/65841a445fa25075434013.pdf
+Norma ASF nr. 23/2021 (pregătire profesională): https://asfromania.ro/uploads/articole/attachments/65845562cc3e8425488167.pdf
+Norma ASF nr. 28/2025, proiectul (sucursale OCDE): https://asfromania.ro/uploads/articole/attachments/6942c8d0a0dd7562363596.pdf
+
+3. ACTE ALE UNIUNII EUROPENE (EUR-Lex, română)
+Directiva (UE) 2016/97 (IDD)
+  document: https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32016L0097
+  articol: https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32016L0097#art_N   alineat: https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32016L0097#NNN.AAA
+Regulamentul delegat (UE) 2017/2358 (guvernanța produselor)
+  document: https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32017R2358
+  articol: https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32017R2358#art_N   alineat: https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32017R2358#NNN.AAA
+Regulamentul delegat (UE) 2017/2359 (IBIP: stimulente, adecvare)
+  document: https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32017R2359
+  articol: https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32017R2359#art_N   alineat: https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32017R2359#NNN.AAA
+Regulamentul delegat (UE) 2021/1257 (sustenabilitate în IDD)
+  document: https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32021R1257
+  articol: https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32021R1257#art_N   (fără ancore pe alineate)
+Regulamentul (UE) nr. 1286/2014 (PRIIPs, KID)
+  document: https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32014R1286
+  articol: https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32014R1286#art_N   alineat: https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32014R1286#NNN.AAA
+Directiva 2009/138/CE (Solvabilitate II)
+  document: https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32009L0138
+  articol: https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32009L0138#art_N   alineat: https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32009L0138#NNN.AAA
+Regulamentul delegat (UE) 2015/35 (Solvabilitate II), document: https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32015R0035 (pagina are mai multe părți; fără ancore pe articole)
+Propunerea COM(2023) 278 (modificare PRIIPs): https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:52023PC0278
+
+Exemple verificate:
+  art. 29 IDD: https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32016L0097#art_29
+  art. 29 alin. (1) IDD: https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:32016L0097#029.001
+  art. 38 din proiectul ASF: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=39
+
+4. DOCUMENTE EIOPA ȘI ALE COMISIEI (link la pagină)
+Al treilea raport privind aplicarea IDD (30.03.2026): https://www.eiopa.europa.eu/publications/third-idd-application-report_en
+Metodologia value for money revizuită (06.07.2026): https://www.eiopa.europa.eu/publications/revised-methodology-value-money-benchmarks_en
+Call for Advice al Comisiei (30.07.2026): https://www.eiopa.europa.eu/publications/eu-commission-request-eiopas-technical-advice-content-delegated-acts-under-idd-context-retail_en
+Consultarea EIOPA privind vânzarea IBIP (08.10.2026): https://www.eiopa.europa.eu/consultations/consultation-draft-supervisory-statement-ibip-sales-processes_en

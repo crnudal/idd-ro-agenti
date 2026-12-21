@@ -1,6 +1,7 @@
 PROIECT ASF – NORMĂ PRIVIND DISTRIBUȚIA DE ASIGURĂRI (17.12.2026)
 Extras text: Anexele 7–12 (machete de raportare)
 Sursa: ASF_2026-12_Proiect_Norma_distributia_de_asigurari_abroga_N22-2021.pdf, extragere automată de text; tabelele din anexe pot fi deformate. Proiectul nu este în vigoare.
+Linkuri: textul de după marcajul [— sfârșitul paginii N din PDF —] e pe pagina N+1; linkul la pagina P este https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=P
 
 ANEXA 7
 SITUAȚIA
@@ -32,6 +33,7 @@ servicii servicii servicii
 1 2 3 4 5 6=7+8 7 8 10 11 13 14
 11 + 14
 
+[— sfârșitul paginii 69 din PDF —]
 *) raportarea include și activitatea desfășurată de către intermediarii secundari care au notificat la A.S.F. desfășurarea activității de distribuție pe teritoriul
 altor state membre, sub răspunderea societăților
 1 Se completează cu angajați proprii, intermediar principal sau cu intermediar secundar;
@@ -56,6 +58,7 @@ la începutul trimestrului pentru care se face raportarea nu se numără ca fiin
 contracte emise din col. (6) – (8).
 Macheta nr. 2 - Intermediari principali - prin intermediari secundari* și angajați proprii
 
+[— sfârșitul paginii 70 din PDF —]
 Venituri obținute din
 Nr. de contracte emise, Valoarea primelor
 activitatea de distribuție,
@@ -99,6 +102,7 @@ noi și nu se raportează; data emiterii contractului se corelează cu data recu
 anexa nr. 8 aferente primei rate/primei unice a contractului; nu se numără contractele raportate în anul anterior pentru care există rate aferente primelor
 distribuite raportate în anul curent; contractele se raportează în clasa de asigurare aferentă riscului principal și se numără o singură dată pe clasa respectivă;
 
+[— sfârșitul paginii 71 din PDF —]
 6 Se raportează valoarea primelor distribuite din activitatea de distribuție desfășurată pe teritoriul altor state membre aferente veniturilor obținute din
 activitatea de distribuție raportate în col. (12)–(14);
 7 Se raportează valoarea din veniturile obținute din activitatea de distribuție desfășurată pe teritoriul altor state membre din veniturile raportate în anexa
@@ -137,6 +141,7 @@ contractelor
 1 Se raportează asigurătorii și reasigurătorii înregistrați și notificați în Registrele Autorității de Supraveghere Financiară;
 2 Se completează cu Asigurări generale (AG) sau Asigurări de viață (AV);
 
+[— sfârșitul paginii 72 din PDF —]
 3 Se raportează clasele de asigurare așa cum sunt definite în anexa nr. 1, secțiunile A și C din Legea nr. 237/2015;
 4 Se raportează și venitul cuvenit ca urmare a colaborării cu un alt intermediar principal conform art. 3 alin. (11) din prezenta normă;
 5 Se completează de către companiile de brokeraj și agenții generali de management;
@@ -188,6 +193,7 @@ financiare
 22)
 1 Numerar F21 X X X X X X X X X X
 
+[— sfârșitul paginii 73 din PDF —]
 2 Depozite X X X X X X X X X X
 3 până la 1 F22 X X X X X X X X X X
 an,
@@ -222,6 +228,7 @@ financiare
 1 Credite X
 1 acordate
 
+[— sfârșitul paginii 74 din PDF —]
 1 până la 1 F41 X
 2 an,
 inclusiv
@@ -256,6 +263,7 @@ elor de
 plasament
 colectiv
 
+[— sfârșitul paginii 75 din PDF —]
 2 din care: F52M X X X X X X X X X
 0 unități ale
 fondurilor
@@ -293,6 +301,7 @@ s121 i s123 s124 eur
 re s122 i de ilor
 o s2
 
+[— sfârșitul paginii 76 din PDF —]
 Administra pensii populației
 Administr țiile s125 s15
 Administr
@@ -331,6 +340,7 @@ nte
 financiar
 e derivate
 
+[— sfârșitul paginii 77 din PDF —]
 6 Împrumu X X X X
 turi
 primite
@@ -366,6 +376,7 @@ avansuri
 6 sume de
 plătit
 
+[— sfârșitul paginii 78 din PDF —]
 B Total alte X X X X X X X X X X X X X
 pasive
 C Total X X X X X X X X X X X X X
@@ -404,6 +415,7 @@ Nr. indicator Denumirea elementului Valoare la sfârșitul perioadei de raportar
 2
 (1) Capitaluri proprii
 
+[— sfârșitul paginii 79 din PDF —]
 Nr. indicator Denumirea elementului Valoare la sfârșitul perioadei de raportare1
 (2) Capital social subscris
 (3) Capital social vărsat
@@ -442,6 +454,7 @@ dată pe clasa respectivă;
 2 Se completează cu Asigurari generale (AG) sau Asigurări de viață (AV);
 3 Se raportează clasele de asigurare așa cum sunt definite în anexa nr. 1, secțiunile A și C din Legea nr. 237/2015;
 
+[— sfârșitul paginii 80 din PDF —]
 4 Se raportează numărul total de contracte emise cumulat de la începutul anului din care se scade numărul contractelor anulate; se corelează cu numărul
 contractelor raportate în col (5) din perioadele de raportare (trimestrele) anterioare; în cazul în care au fost depuse rectificative pentru trimestrele anterioare,
 se va ține cont de numărul de contracte raportat conform rectificării; astfel, diferențele dintre col. (4) raportată în trimestrul curent și col. (4) raportată în
@@ -485,6 +498,7 @@ anului 12 13
 
 1 2 3 4 5 6 7 8 9 10 11 12 13
 
+[— sfârșitul paginii 81 din PDF —]
 *) informațiile privind contractele raportate în cadrul anexei au ca dată de referință data emiterii contractului; pentru aniversări ale polițelor multianuale,
 data aniversării (subscrierii) se consideră data emiterii; contractele se raportează în clasa de asigurare aferentă riscului principal și se numără o singură
 dată pe clasa respectivă;
@@ -518,6 +532,7 @@ propriu, cu excepția comisioanelor aferente contractelor emise din col. (6);
 13 Se raportează orice cheltuieli ale societății înregistrate cu scopul de a bonifica și/sau stimula și/sau recompensa activitatea de distribuție prin personal
 propriu, cu excepția comisioanelor aferente contractelor emise din col. (7).
 
+[— sfârșitul paginii 82 din PDF —]
 Macheta nr. 2- Activitatea de distribuție prin intermediari secundari
 Prime
 Număr Cheltuieli
@@ -558,3 +573,5 @@ anului raportare
 anului
 1 2 3 4 5 6 7 8 9 10
 ** Se aplică instrucțiunile de completare de la Macheta nr. 1.
+
+[— sfârșitul paginii 83 din PDF —]

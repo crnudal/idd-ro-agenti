@@ -1,11 +1,13 @@
 PROIECT ASF – NORMĂ PRIVIND DISTRIBUȚIA DE ASIGURĂRI (17.12.2026)
 Extras text: Capitolul VI: distribuția prin mijloace electronice (art. 33–39)
 Sursa: ASF_2026-12_Proiect_Norma_distributia_de_asigurari_abroga_N22-2021.pdf, extragere automată de text; tabelele din anexe pot fi deformate. Proiectul nu este în vigoare.
+Linkuri: textul de după marcajul [— sfârșitul paginii N din PDF —] e pe pagina N+1; linkul la pagina P este https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=P
 
 CAPITOLUL VI
 Distribuția prin mijloace electronice
 Articolul 33 Distribuția prin mijloace electronice
 
+[— sfârșitul paginii 35 din PDF —]
 (1) Comercializarea electronică se efectuează de către distribuitorii prevăzuți la alin. (2), în special cu
 respectarea prevederilor art. 14, 15, 25 și 27 din Legea nr. 236/2018, în cazul distribuției produselor
 de investiții bazate pe asigurări.
@@ -52,6 +54,7 @@ software-ului la comandă (software orientat către client)" ori au un obiect de
 dacă acești furnizori de soluții și/sau aplicații software sunt entități legale din alte state membre sau
 din state terțe;
 
+[— sfârșitul paginii 36 din PDF —]
 b) respectă prevederile legale privind operațiunile de prelucrare a datelor cu caracter personal.
 (2) Contractele de prestări de servicii încheiate între distribuitorii prevăzuți la alin. (1) și furnizori
 produc efecte și permit distribuitorilor utilizarea soluțiilor informatice și accesul la emiterea
@@ -96,6 +99,7 @@ legale incidente privind identificarea clienților, înregistrarea și stocarea 
 electronică se înregistrează automat în software-ul de gestiune și evidență al entităților prevăzute la
 art. 33 alin. (2), în mod securizat prin mecanisme de asigurare a nerepudierii înregistrării.
 
+[— sfârșitul paginii 37 din PDF —]
 (7) Structurile de specialitate din cadrul A.S.F. au acces la informațiile și datele prevăzute la alin. (2)
 și (4).
 Articolul 36 Produsele și soluțiile informatice utilizate
@@ -140,6 +144,7 @@ dispoziție de asigurător sau de un alt distribuitor implicat în proces, cu co
 facil al clientului, a continuității procesului și a trasabilității operațiunilor, inclusiv prin redirecționarea
 clientului și furnizarea informațiilor necesare continuării procesului.
 
+[— sfârșitul paginii 38 din PDF —]
 (5) Distribuitorii prevăzuți la art. 33 alin. (2), în limitele activităților care le revin potrivit autorizării,
 înregistrării și mandatului, implementează proceduri și mecanisme care să permită gestionarea
 transparentă și eficientă a contractelor de asigurare și, după caz, a cererilor de despăgubire.
@@ -184,6 +189,7 @@ c) motivele refuzurilor, suspendărilor și încetărilor;
 d) incidentele care au afectat activitatea de distribuție;
 e) reclamațiile privind funcționarea fluxurilor electronice.
 
+[— sfârșitul paginii 39 din PDF —]
 (12) Informațiile prevăzute la alin. (11) se transmit A.S.F. la solicitarea acesteia, în forma și pentru
 perioada indicate în solicitare.
 (13) Societățile publică pe site-ul propriu informațiile privind accesul tehnic al potențialilor

@@ -1,6 +1,7 @@
 PROIECT ASF – NORMĂ PRIVIND DISTRIBUȚIA DE ASIGURĂRI (17.12.2026)
 Extras text: Anexele 13–17
 Sursa: ASF_2026-12_Proiect_Norma_distributia_de_asigurari_abroga_N22-2021.pdf, extragere automată de text; tabelele din anexe pot fi deformate. Proiectul nu este în vigoare.
+Linkuri: textul de după marcajul [— sfârșitul paginii N din PDF —] e pe pagina N+1; linkul la pagina P este https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf#page=P
 
 ANEXA 13
 Documentul de informare privind produsele de asigurare
@@ -33,6 +34,7 @@ asigurare;
 15. lege aplicabilă contractului de asigurare;
 16. existența Fondului de garantare a asiguraților.
 
+[— sfârșitul paginii 84 din PDF —]
 ANEXA 14
 Comercializarea electronică
 COMERCIALIZAREA ELECTRONICĂ
@@ -80,6 +82,7 @@ securizat prin mecanisme specifice care să asigure inclusiv nerepudierea aceste
 2. a doua secțiune este destinată clienților potențiali și/sau finali, care permite înaintarea de oferte,
 comparații, înregistrări de cereri de ofertă și/sau comenzi de emitere; această secțiune poate permite
 
+[— sfârșitul paginii 85 din PDF —]
 emiterea contractului după îndeplinirea cerințelor legale privind emiterea contractelor de asigurare la
 distanță, în condițiile în care platforma este prevăzută cu un sistem de înrolare, administrare și
 autentificare al clienților, utilizând tehnici de autentificare securizată puse la dispoziție de către
@@ -124,6 +127,7 @@ s) informațiile privind existența sau inexistența dreptului asigurătorului/a
 contractul înainte de termen, drepturile, obligațiile și eventualele penalități impuse ori care decurg
 din aceasta;
 
+[— sfârșitul paginii 86 din PDF —]
 t) orice clauză contractuală prin care este indicată legislația aplicabilă și/sau instanța competentă cu
 soluționarea eventualelor litigii între părți;
 u) existența unor fonduri de garantare sau a unor mecanisme de compensare, cu precizarea în clar și
@@ -146,6 +150,7 @@ conform condițiilor de asigurare;
 10. garanțiile produsului;
 11. denumirea asigurătorului emitent.
 
+[— sfârșitul paginii 87 din PDF —]
 ANEXA 15
 Autorizarea sucursalelor OCDE
 Solicitarea și documentația pentru obținerea autorizației de funcționare pentru sucursala OCDE
@@ -188,6 +193,7 @@ alin. (8) lit. f) din prezenta normă;
 5. copia documentului care atestă viramentul taxei de autorizare în contul A.S.F., conform
 reglementărilor privind veniturile A.S.F.
 
+[— sfârșitul paginii 88 din PDF —]
 ANEXA 16
 RAPORTĂRI
 multiagenți privind activitatea de distribuție
@@ -229,9 +235,11 @@ contracte noi și nu se raportează; nu se numără contractele raportate în an
 curent;
 5 Se raportează primele distribuite aferente valorii veniturilor obținute din activitatea de distribuție raportate în col. 7;
 
+[— sfârșitul paginii 89 din PDF —]
 6 Se raportează veniturile obținute din activitatea de distribuție conform evidențelor contabile.
 Datele aferente acestui formular vor fi preluate din evidențele tehnico-operative ale multiagentului.
 
+[— sfârșitul paginii 90 din PDF —]
 ANEXA 17
 Elementele publicate privind accesul tehnic
 Machetă propusă pentru completarea proiectului
@@ -249,3 +257,5 @@ Canalele de notificare și criteriile aplicabile
 Incidente și asistență Datele de contact și modalitatea de sesizare a problemelor tehnice
 Publicarea informațiilor nu impune divulgarea datelor a căror comunicare ar putea afecta securitatea
 sistemelor sau secretul comercial.
+
+[— sfârșitul paginii 91 din PDF —]

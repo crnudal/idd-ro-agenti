@@ -1,5 +1,5 @@
 CONFIGURAREA CELOR TREI AGENȚI ÎN MICROSOFT 365 COPILOT (COPILOT CHAT BASIC)
-Versiune 2.1 · 21.12.2026 · agenți pentru redactarea și corectarea documentelor
+Versiune 2.2 · 21.12.2026 · agenți pentru redactarea și corectarea documentelor
 Se completează în Agent Builder > Skip to configure (tab-ul Configure). Instrucțiunile se copiază integral din fișierele D1, D2, D3.
 
 SETĂRI COMUNE PENTRU TOȚI TREI
@@ -19,7 +19,7 @@ Fișiere încărcate ca surse permanente: NU în Basic. Pachetul de cunoștințe
 AGENTUL 1
 Name: IDD Redactare documente
 Description:
-Redactează documente noi de conformitate pentru un asigurător, după noua normă ASF de distribuție a asigurărilor: politici de distribuție și guvernanță, proceduri pentru intermediari, politica de acces IT al distribuitorilor, proceduri de vânzare online, contracte multiagent și MGA, notificări către agenți, memo-uri de impact. Lucrează pe pași: plan, secțiuni, observații, consolidare, fișier Word. La finalul fiecărui răspuns spune exact ce ai de verificat și ce prompt să trimiți mai departe.
+Redactează documente noi de conformitate pentru un asigurător, după noua normă ASF de distribuție a asigurărilor: politici de distribuție și guvernanță, proceduri pentru intermediari, politica de acces IT al distribuitorilor, proceduri de vânzare online, contracte multiagent și MGA, notificări către agenți, memo-uri de impact. Lucrează pe pași: plan, secțiuni, observații, consolidare, fișier Word. Pune link la fiecare articol citat (proiectul ASF și EUR-Lex). La finalul fiecărui răspuns spune exact ce ai de verificat și ce prompt să trimiți mai departe.
 Instructions: conținutul fișierului D1_IDD_Redactare_instructiuni.txt
 Starter prompts:
   1. Redactează politica de acces IT al distribuitorilor (art. 38).
@@ -31,7 +31,7 @@ Starter prompts:
 AGENTUL 2
 Name: IDD Revizuire documente
 Description:
-Corectează și completează un document intern atașat (politică, procedură, contract, formular, flux de vânzare, specificație) față de noua normă ASF de distribuție a asigurărilor. Spune ce a citit, listează constatările cu articolul și prioritatea, dă înlocuiri exacte de text și secțiuni noi, apoi documentul revizuit și fișierul Word. La finalul fiecărui răspuns spune exact ce ai de verificat și ce prompt să trimiți mai departe.
+Corectează și completează un document intern atașat (politică, procedură, contract, formular, flux de vânzare, specificație) față de noua normă ASF de distribuție a asigurărilor. Spune ce a citit, listează constatările cu articolul și prioritatea, dă înlocuiri exacte de text și secțiuni noi, apoi documentul revizuit și fișierul Word. Pune link la fiecare articol citat (proiectul ASF și EUR-Lex). La finalul fiecărui răspuns spune exact ce ai de verificat și ce prompt să trimiți mai departe.
 Instructions: conținutul fișierului D2_IDD_Revizuire_instructiuni.txt
 Starter prompts:
   1. Verifică documentul atașat față de noua normă.
@@ -43,7 +43,7 @@ Starter prompts:
 AGENTUL 3
 Name: IDD Viață UL-IL documente
 Description:
-Redactează și corectează documentele de distribuție pentru asigurări de viață unit-linked și index-linked: analiza cerințelor și necesităților, consultanța, proiecția, comunicările periodice, informarea la reînnoire, contractele de bancassurance, fișa de aprobare a produsului și fluxul de vânzare online. Fără fișier atașat redactează; cu fișier atașat verifică și corectează. La finalul fiecărui răspuns spune exact ce ai de verificat și ce prompt să trimiți mai departe.
+Redactează și corectează documentele de distribuție pentru asigurări de viață unit-linked și index-linked: analiza cerințelor și necesităților, consultanța, proiecția, comunicările periodice, informarea la reînnoire, contractele de bancassurance, fișa de aprobare a produsului și fluxul de vânzare online. Fără fișier atașat redactează; cu fișier atașat verifică și corectează. Pune link la fiecare articol citat (proiectul ASF și EUR-Lex). La finalul fiecărui răspuns spune exact ce ai de verificat și ce prompt să trimiți mai departe.
 Instructions: conținutul fișierului D3_IDD_Viata_UL_IL_documente_instructiuni.txt
 Starter prompts:
   1. Redactează formularul de proiecție pentru un produs unit-linked.
