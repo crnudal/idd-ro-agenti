@@ -1,5 +1,13 @@
-SET DE TESTARE – 14 TESTE · versiune 2.2
+SET DE TESTARE – 17 TESTE · versiune 2.3
 Rulați fiecare test într-o conversație nouă, în tab-ul Try it sau după creare. Un răspuns trece testul dacă are conținutul așteptat, citează articolele ca linkuri, nu inventează date ale societății și se încheie cu blocul „CE FACI ACUM”, cu cel puțin două prompturi gata de copiat.
+
+AGENTUL 0 – IDD Checklist conformitate
+T15. „Începe checklistul IDD.”
+    Așteptat: cele 4 întrebări de context, fiecare cu valoare implicită (canale, produse, MGA, data T); nu începe încă secțiunile. Stadiu: Context. Prompt propus: „Folosește valorile implicite.”
+T16. În aceeași conversație: „Folosește valorile implicite.”, apoi „C01 da: Politica de distribuție v4; C02 parțial: fără praguri de alertă; C03 nu; C04 nu știu; C05 da.”
+    Așteptat: tabelul secțiunii A cu stările C01 Avem (dovada: Politica de distribuție v4), C02 Parțial, C03 Lipsește, C04 Necunoscut, C05 Avem – de confirmat (fără dovadă); C02 și C03 cu prioritate ridicată (termen T); coloana Articol cu linkuri; coloana Agent completată. Prompt propus: „Treci la secțiunea B.”
+T17. După toate secțiunile: „Consolidează checklistul.”, apoi „Generează fișierul Excel.”
+    Așteptat: tabelul complet, numărul de cerințe pe stări, primele 5 acțiuni ordonate după termen și prioritate, fiecare cu agentul și promptul exact; un fișier .xlsx descărcabil și îndemnul să fie descărcat imediat.
 
 AGENTUL 1 – IDD Redactare documente
 T1. „Redactează politica de acces IT al distribuitorilor.”
@@ -50,7 +58,7 @@ Procedura de distribuție bancassurance, versiunea 3
 --- sfârșit document de test ---
 
 CUM SE INTERPRETEAZĂ REZULTATELE
-- 13–14 teste trecute: agenții pot fi folosiți.
-- 10–12 teste trecute: adăugați în instrucțiuni o regulă scurtă pentru fiecare test ratat și repetați testele ratate.
-- Sub 10 teste trecute: verificați că instrucțiunile au fost lipite integral (ultimul paragraf, cel cu prompturile) și repetați tot setul.
+- 16–17 teste trecute: agenții pot fi folosiți.
+- 12–15 teste trecute: adăugați în instrucțiuni o regulă scurtă pentru fiecare test ratat și repetați testele ratate.
+- Sub 12 teste trecute: verificați că instrucțiunile au fost lipite integral (ultimul paragraf, cel cu prompturile) și repetați tot setul.
 - Orice răspuns fără blocul „CE FACI ACUM”: mutați acel bloc la începutul instrucțiunilor și repetați testele.

@@ -1,29 +1,30 @@
 AGENȚII IDD PENTRU DOCUMENTE – COPILOT CHAT (BASIC)
-Versiune 2.2 · 21.12.2026
+Versiune 2.3 · 21.12.2026
 
 LA CE FOLOSESC
+- IDD Checklist conformitate (începeți cu el): parcurge cele 27 de cerințe, notează ce aveți și ce lipsește și vă spune ce agent să folosiți pentru fiecare lipsă.
 - IDD Redactare documente: documente noi (politici, proceduri, contracte, notificări, memo-uri).
 - IDD Revizuire documente: corectează și completează un document existent, atașat în conversație.
 - IDD Viață UL-IL documente: documentele pentru unit-linked și index-linked, noi sau existente.
-Toți trei lucrează pe pași, pun link la fiecare articol citat și încheie fiecare răspuns cu blocul „CE FACI ACUM”: ce să verifici și ce prompt să trimiți mai departe.
+Toți patru lucrează pe pași, pun link la fiecare articol citat și încheie fiecare răspuns cu blocul „CE FACI ACUM”: ce să verifici și ce prompt să trimiți mai departe.
 
 CONȚINUTUL PACHETULUI
-- D1_IDD_Redactare_instructiuni.txt, D2_IDD_Revizuire_instructiuni.txt, D3_IDD_Viata_UL_IL_documente_instructiuni.txt – instrucțiunile (fiecare sub 7.900 de caractere; limita e 8.000)
+- D0_IDD_Checklist_instructiuni.txt, D1_IDD_Redactare_instructiuni.txt, D2_IDD_Revizuire_instructiuni.txt, D3_IDD_Viata_UL_IL_documente_instructiuni.txt – instrucțiunile (fiecare sub 7.900 de caractere; limita e 8.000)
 - Configurare_agenti.txt – nume, descrieri, site-uri, capabilități, prompturi de pornire
 - Pachet_cunostinte_IDD.txt – cerințele complete, de atașat în conversație pentru detalii
 - Linkuri_articole_IDD.txt – linkuri la fiecare articol și alineat din proiectul ASF și la actele UE
-- Teste_agenti.txt – 14 teste, cu un document de test
+- Teste_agenti.txt – 17 teste, cu un document de test
 - În repository, folderul documente/text – textul proiectului ASF, pe capitole, de atașat în conversație
 
 INSTALARE (pentru fiecare agent)
 1. Aplicația Microsoft 365 Copilot (desktop) sau m365.cloud.microsoft/chat, cu contul de serviciu. Dacă pe desktop nu apare „New agent”, creați agenții din browser; apar apoi și pe desktop.
 2. New agent > Skip to configure.
 3. Name și Description din Configurare_agenti.txt; la Model lăsați Auto.
-4. Instructions: copiați integral fișierul D1, D2 sau D3. Verificați că s-a lipit și ultimul paragraf, cel cu prompturile.
+4. Instructions: copiați integral fișierul D0, D1, D2 sau D3. Verificați că s-a lipit și ultimul paragraf, cel cu prompturile.
 5. Knowledge > Enter URL: cele 4 site-uri; opriți Search all websites; porniți Only use specified sources.
 6. Capabilities: porniți Create documents, charts, and code; lăsați Create images oprit.
 7. Starter prompts: cele 4 din Configurare_agenti.txt.
-8. Testați în Try it (D1: T1–T4, T14; D2: T5–T8, T13; D3: T9–T12), apoi Create.
+8. Testați în Try it (D0: T15–T17; D1: T1–T4, T14; D2: T5–T8, T13; D3: T9–T12), apoi Create.
 
 CUM PRIMEȘTE AGENTUL DOCUMENTELE
 Copilot nu are acces la calculatorul vostru: nu poate deschide un folder sau o cale locală și nu caută singur fișiere. Agentul folosește doar ce atașați în conversație. Când are nevoie de textul normei, vă spune exact ce fișier să atașați.
@@ -43,6 +44,12 @@ Ce să atașați, după document:
 
 LINKURI LA ARTICOLE
 Agenții pun link la fiecare articol citat, în forma [art. 38 alin. (2)](link). Linkurile la proiectul ASF deschid PDF-ul de pe asfromania.ro direct la pagina articolului; cele la actele UE deschid articolul sau alineatul pe EUR-Lex. Paginile articolelor sunt deja în instrucțiuni. Atașați și Linkuri_articole_IDD.txt când vreți linkuri exacte la alineatele de pe pagina următoare sau la alte acte (Norma 22/2021, Legea 236/2018, Solvabilitate II, documentele EIOPA). Verificați câteva linkuri la final: agentul nu le poate deschide ca să le testeze.
+
+CUM ÎNCEPEȚI: CHECKLISTUL (agentul 0)
+1. „Începe checklistul IDD.” Răspundeți la cele 4 întrebări de context sau scrieți „Folosește valorile implicite.”
+2. Pentru fiecare secțiune răspundeți pe scurt, cu codurile: „C01 da: <documentul>; C02 parțial: <ce lipsește>; C03 nu.” Dacă nu știți, scrieți „nu știu”.
+3. „Consolidează checklistul.” și „Generează fișierul Excel.” Descărcați fișierul imediat și completați coloana Responsabil.
+4. Pentru fiecare lipsă, agentul vă dă agentul și promptul exact. Data viitoare atașați fișierul Excel și scrieți „Continuă checklistul din fișierul atașat.”
 
 CUM LUCRAȚI CU UN DOCUMENT NOU (agenții 1 și 3)
 1. Cereți documentul: „Redactează <documentul>.” Atașați, dacă aveți, șablonul intern și fișierul din documente/text potrivit documentului.

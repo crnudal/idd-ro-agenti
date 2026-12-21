@@ -8,7 +8,7 @@ Agenți AI și documente de lucru pentru aplicarea noii norme ASF privind distri
 
 | Folder | Conținut |
 | --- | --- |
-| [agenti/copilot-basic](agenti/copilot-basic) | Trei agenți pentru Microsoft 365 Copilot Chat (Basic) care redactează și corectează documente, fiecare sub limita de 8.000 de caractere: **IDD Redactare documente**, **IDD Revizuire documente**, **IDD Viață UL-IL documente**; configurare, pachet de cunoștințe, linkuri la articole, 14 teste. Versiunea 2.2. Începeți cu `00_CITESTE_INTAI.txt`. Agenții de întrebări din versiunea 1.2 sunt în ramura [v1.2](https://github.com/crnudal/idd-ro-agenti/tree/v1.2). |
+| [agenti/copilot-basic](agenti/copilot-basic) | Patru agenți pentru Microsoft 365 Copilot Chat (Basic), fiecare sub limita de 8.000 de caractere: **IDD Checklist conformitate** (punctul de pornire), **IDD Redactare documente**, **IDD Revizuire documente**, **IDD Viață UL-IL documente**; configurare, pachet de cunoștințe, linkuri la articole, 17 teste. Versiunea 2.3. Începeți cu `00_CITESTE_INTAI.txt`. Agenții de întrebări din versiunea 1.2 sunt în ramura [v1.2](https://github.com/crnudal/idd-ro-agenti/tree/v1.2). |
 | [agenti/portabil](agenti/portabil) | Un singur agent, cu toată baza de cunoștințe, ca system prompt pentru modele fără limită strictă de instrucțiuni. |
 | [documente/audit](documente/audit) | Auditul IDD (modificări, obligații pentru asigurători, termene, impact IT), auditul de proiectare a agenților pentru Copilot Chat (Basic) și [verificarea agenților față de textul documentelor](documente/audit/Verificare_agenti_vs_documente.md). |
 | [documente/text](documente/text) | Textul proiectului ASF din 17.12.2026, pe capitole, în fișiere .txt de atașat în conversațiile cu agenții. |
@@ -24,7 +24,7 @@ Agenți AI și documente de lucru pentru aplicarea noii norme ASF privind distri
 
 ## Configurarea în Microsoft 365 Copilot (aplicația desktop, Copilot Chat Basic)
 
-Cei trei agenți se creează manual, fiecare în aproximativ 5 minute. Aveți nevoie doar de contul de serviciu cu Copilot Chat; nu e nevoie de licența Microsoft 365 Copilot.
+Cei patru agenți se creează manual, fiecare în aproximativ 5 minute. Aveți nevoie doar de contul de serviciu cu Copilot Chat; nu e nevoie de licența Microsoft 365 Copilot.
 
 ### Înainte de a începe
 
@@ -36,10 +36,11 @@ Cei trei agenți se creează manual, fiecare în aproximativ 5 minute. Aveți ne
 
 ### Pașii pentru fiecare agent
 
-Repetați pașii de trei ori, câte o dată pentru fiecare rând din tabel:
+Repetați pașii de patru ori, câte o dată pentru fiecare rând din tabel:
 
 | Agent (Name) | Fișierul de instrucțiuni | Teste |
 | --- | --- | --- |
+| IDD Checklist conformitate | `D0_IDD_Checklist_instructiuni.txt` | T15–T17 |
 | IDD Redactare documente | `D1_IDD_Redactare_instructiuni.txt` | T1–T4, T14 |
 | IDD Revizuire documente | `D2_IDD_Revizuire_instructiuni.txt` | T5–T8, T13 |
 | IDD Viață UL-IL documente | `D3_IDD_Viata_UL_IL_documente_instructiuni.txt` | T9–T12 |
@@ -47,7 +48,7 @@ Repetați pașii de trei ori, câte o dată pentru fiecare rând din tabel:
 1. Alegeți **New agent**, apoi **Skip to configure** (sau tab-ul **Configure**). Nu folosiți tab-ul **Describe**: Copilot ar rescrie instrucțiunile.
 2. **Name** și **Description**: copiați-le din `Configurare_agenti.txt`, de la agentul respectiv. Limitele sunt 30 și 1.000 de caractere; textele din fișier le respectă.
 3. **Model**: lăsați **Auto**.
-4. **Instructions**: deschideți fișierul D1, D2 sau D3 în Notepad, **Ctrl+A**, **Ctrl+C**, apoi lipiți în câmp. Fiecare fișier are sub 7.900 de caractere (limita e 8.000). Verificați că textul lipit se termină cu secțiunea „CE FACI ACUM” și regulile pentru prompturi; dacă lipsesc, textul a fost tăiat.
+4. **Instructions**: deschideți fișierul D0, D1, D2 sau D3 în Notepad, **Ctrl+A**, **Ctrl+C**, apoi lipiți în câmp. Fiecare fișier are sub 7.900 de caractere (limita e 8.000). Verificați că textul lipit se termină cu secțiunea „CE FACI ACUM” și regulile pentru prompturi; dacă lipsesc, textul a fost tăiat.
 5. **Knowledge**: la **Enter URL** adăugați, pe rând, cu **Enter** după fiecare:
    - `https://asfromania.ro`
    - `https://eur-lex.europa.eu`
@@ -55,7 +56,7 @@ Repetați pașii de trei ori, câte o dată pentru fiecare rând din tabel:
    - `https://www.europarl.europa.eu`
 
    Apoi opriți **Search all websites** și porniți **Only use specified sources**. Nu încărcați fișiere aici: în Copilot Chat (Basic) fișierele ca surse permanente cer facturare contorizată.
-6. **Capabilities**: porniți **Create documents, charts, and code** (interpretorul de cod, care generează fișierul Word la final). Lăsați **Create images** oprit.
+6. **Capabilities**: porniți **Create documents, charts, and code** (interpretorul de cod, care generează fișierul Word sau Excel la final). Lăsați **Create images** oprit.
 7. **Starter prompts**: adăugați cele 4 prompturi de pornire din `Configurare_agenti.txt`.
 8. Testați în tab-ul **Try it** cu testele agentului din `Teste_agenti.txt`. Fiecare răspuns trebuie să citeze articolele și să se încheie cu blocul „CE FACI ACUM”.
 9. Apăsați **Create**. Agentul apare în panoul din stânga, la **Agents**.
@@ -74,6 +75,14 @@ Următorul prompt (copiază unul):
 Iterație: Continuă – mai sunt secțiuni
 Context: Suficient
 ```
+
+**Începeți cu checklistul** (agentul **IDD Checklist conformitate**). Parcurge cu voi 27 de cerințe, în 6 secțiuni: guvernanță, rețeaua de distribuție, produse și informare, online și IT, raportare, proiect.
+
+1. „Începe checklistul IDD.” Răspundeți la cele 4 întrebări de context (canale, produse, MGA, data publicării) sau scrieți „Folosește valorile implicite.”
+2. Pentru fiecare secțiune răspundeți scurt, cu codurile: „C01 da: Politica de distribuție v4; C02 parțial: fără praguri; C03 nu.” Ce nu știți marcați „nu știu”.
+3. Agentul notează starea (Avem, Parțial, Lipsește, Nu se aplică, Necunoscut), dovada, termenul, prioritatea și linkul la articol. „Avem” fără un document numit rămâne „de confirmat”.
+4. „Consolidează checklistul.” vă dă tabelul complet și primele 5 acțiuni, fiecare cu agentul și promptul de folosit. „Generează fișierul Excel.” vă dă checklistul de descărcat.
+5. Data viitoare atașați fișierul Excel și scrieți „Continuă checklistul din fișierul atașat.”
 
 **Cum primește agentul documentele.** Copilot nu are acces la calculator: nu poate deschide un folder sau o cale locală și nu caută singur fișiere. Agentul lucrează doar cu ce atașați în conversație, iar când are nevoie de textul normei vă spune exact ce fișier să atașați.
 
