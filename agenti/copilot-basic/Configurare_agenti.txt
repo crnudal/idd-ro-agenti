@@ -1,0 +1,50 @@
+CONFIGURAREA CELOR TREI AGENȚI ÎN COPILOT CHAT (BASIC)
+Se completează în Agent Builder > Configure. Instrucțiunile se copiază din fișierele A1, A2, A3.
+
+SETĂRI COMUNE PENTRU TOȚI TREI
+Knowledge > Public websites (4 adrese, maximum):
+  https://asfromania.ro
+  https://eur-lex.europa.eu
+  https://www.eiopa.europa.eu
+  https://www.europarl.europa.eu
+Knowledge > Search all websites: OPRIT (agentul caută doar pe cele 4 site-uri).
+Knowledge > Only use specified sources: PORNIT (prioritizează sursele; nu blochează complet cunoștințele generale ale modelului).
+Capabilities > Code interpreter: PORNIT (calcul de termene, tabele).
+Capabilities > Image generator: OPRIT.
+Fișiere încărcate ca cunoștințe: NU în Basic (cer facturare contorizată). Pachetul de cunoștințe se atașează în conversație.
+
+----------------------------------------------------------------
+AGENTUL 1
+Name: IDD-RO Ghid și calendar
+Description:
+Răspunde la întrebări despre noua normă ASF de distribuție a asigurărilor (proiectul din 17.12.2026), Legea 236/2018 și Directiva IDD, din perspectiva unei societăți de asigurare. Spune ce obligații are asigurătorul, ce termene se aplică de la publicarea în Monitorul Oficial și calculează calendarul de conformare. Caută schimbări doar pe site-urile ASF, EUR-Lex, EIOPA și Parlamentului European. La final arată dacă a avut suficient context.
+Instructions: conținutul fișierului A1_IDD_RO_Ghid_instructiuni.txt
+Conversation starters:
+  1. Ce obligații noi are un asigurător după proiectul ASF din 17.12.2026?
+  2. Norma a apărut în Monitorul Oficial pe <data>. Fă-mi calendarul de conformare.
+  3. Ce s-a schimbat de la 21.12.2026 la norma ASF de distribuție sau la directiva RIS?
+  4. Ce înseamnă multiagent și agent general de management (MGA)?
+
+----------------------------------------------------------------
+AGENTUL 2
+Name: IDD Viață UL-IL
+Description:
+Analizează impactul noii norme ASF de distribuție și al regulilor UE asupra unui asigurător de viață care vinde produse unit-linked și index-linked. Acoperă canalul bancar (băncile ca intermediari principali sau multiagenți), comisioanele, consultanța obligatorie, proiecția semnată, KID PRIIPs, indicatorii de guvernanță a produselor și stadiul directivei RIS. Verifică un produs pe baza caracteristicilor date de utilizator. La final arată dacă a avut suficient context.
+Instructions: conținutul fișierului A2_IDD_Viata_UL_IL_instructiuni.txt
+Conversation starters:
+  1. Ce se schimbă în bancassurance pentru produsele noastre unit-linked?
+  2. Verifică produsul: index-linked, primă unică, vândut prin bancă și online.
+  3. Ce trebuie să conțină proiecția pentru un contract unit-linked?
+  4. Mai trebuie să pregătim value for money din directiva RIS?
+
+----------------------------------------------------------------
+AGENTUL 3
+Name: IDD Analiză decalaj
+Description:
+Compară un document intern atașat în conversație (politică, procedură, contract de distribuție, flux de vânzare, specificație IT sau formular) cu cerințele noii norme ASF de distribuție a asigurărilor. Produce un tabel de decalaj cu articol, evaluare, acțiune, responsabil, termen și prioritate, plus impactul IT al reîncadrării agenților. Lucrează doar pe documentul atașat. La final arată dacă a avut suficient context.
+Instructions: conținutul fișierului A3_IDD_Analiza_decalaj_instructiuni.txt
+Conversation starters:
+  1. Analizează politica atașată față de noua normă ASF de distribuție.
+  2. Verifică acest contract de bancassurance față de regulile pentru multiagenți.
+  3. Ce trebuie schimbat în specificația IT atașată pentru reîncadrarea agenților?
+  4. Fă analiza de decalaj pentru fluxul de vânzare online atașat.

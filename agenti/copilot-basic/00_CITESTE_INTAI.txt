@@ -1,0 +1,32 @@
+AGENȚII IDD PENTRU COPILOT CHAT (BASIC) – CUM SE INSTALEAZĂ
+Versiune 1.2 · 21.12.2026
+
+CONȚINUTUL PACHETULUI
+- A1_IDD_RO_Ghid_instructiuni.txt – instrucțiunile agentului „IDD-RO Ghid și calendar”
+- A2_IDD_Viata_UL_IL_instructiuni.txt – instrucțiunile agentului „IDD Viață UL-IL”
+- A3_IDD_Analiza_decalaj_instructiuni.txt – instrucțiunile agentului „IDD Analiză decalaj”
+- Configurare_agenti.txt – nume, descrieri, site-uri, capabilități, întrebări de pornire
+- Pachet_cunostinte_IDD.txt – detaliile complete, de atașat în conversație la nevoie
+- Teste_agenti.txt – 14 întrebări de test cu răspunsurile așteptate
+
+PAȘI (pentru fiecare agent)
+1. Deschideți Microsoft 365 Copilot (m365.cloud.microsoft/chat) cu contul de serviciu.
+2. În panoul din stânga alegeți „New agent” / „Create agent”, apoi „Skip to configure” (sau tab-ul Configure).
+3. Completați Name și Description din Configurare_agenti.txt.
+4. Copiați integral fișierul de instrucțiuni (A1, A2 sau A3) în câmpul Instructions. Fiecare are sub 7.000 de caractere; limita e 8.000.
+5. La Knowledge adăugați cele 4 site-uri din Configurare_agenti.txt și setați opțiunile de căutare cum scrie acolo.
+6. La Capabilities porniți Code interpreter.
+7. Adăugați cele 4 întrebări de pornire.
+8. Apăsați Create. Rulați cele 4 teste ale agentului din Teste_agenti.txt.
+
+FOLOSIRE ZILNICĂ
+- Întrebările simple merg direct.
+- Pentru detalii (tabele complete, termene, surse), atașați Pachet_cunostinte_IDD.txt în conversație la începutul discuției.
+- Pentru analiza de decalaj, atașați documentul intern în conversația cu agentul 3.
+- Citiți la final paragraful „Verificare context”: dacă scrie „Iterație nouă: Da”, faceți ce cere (atașați fișierul, dați data T) sau actualizați agentul.
+
+DATE INTERNE
+Copilot Chat cu contul de serviciu are protecție a datelor de tip enterprise, dar respectați regulile interne înainte de a atașa documente confidențiale.
+
+ACTUALIZARE OBLIGATORIE
+Când norma ASF apare în Monitorul Oficial: verificați numerotarea articolelor și termenele, actualizați instrucțiunile A1–A3 și pachetul de cunoștințe, apoi repetați testele.

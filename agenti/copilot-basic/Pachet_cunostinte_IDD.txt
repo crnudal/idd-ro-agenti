@@ -1,0 +1,111 @@
+PACHET DE CUNOȘTINȚE IDD – ROMÂNIA
+Versiune 1.2 · la zi la 21.12.2026 · de atașat în conversație cu oricare dintre agenții IDD când e nevoie de detalii
+Statut: proiectul ASF din 17.12.2026 NU este în vigoare. Articolele citate sunt din proiect și se pot renumerota în forma finală.
+
+1. CADRUL ÎN VIGOARE
+- Directiva (UE) 2016/97 (IDD), transpusă prin Legea nr. 236/2018 privind distribuția de asigurări (în vigoare din 01.10.2018; sancțiuni în cap. VIII).
+- Regulamentul delegat (UE) 2017/2358 (guvernanța produselor) și 2017/2359 (IBIP: conflicte de interese, stimulente, adecvare), modificate prin Regulamentul delegat (UE) 2021/1257 (preferințe de sustenabilitate).
+- Norma ASF nr. 22/2021 privind distribuția de asigurări (M.Of. nr. 835/01.09.2021, în vigoare din 01.09.2021); a înlocuit Norma 19/2018.
+- Norma ASF nr. 28/2025 (M.Of. nr. 36/19.01.2026, în vigoare din 19.01.2026): autorizarea sucursalelor intermediarilor din state terțe aderente la Codurile OCDE.
+- Norma ASF nr. 23/2021 privind pregătirea profesională a distribuitorilor (în vigoare din 26.08.2021).
+- Regulamentul (UE) nr. 1286/2014 (PRIIPs): KID pentru IBIP.
+
+2. PROIECTUL ASF DIN 17.12.2026 – NORMĂ NOUĂ PRIVIND DISTRIBUȚIA DE ASIGURĂRI
+- Publicat pe 17.12.2026; consultare publică până la 27.12.2026, pe https://reglementare.asfromania.ro/.
+- Înlocuiește proiectul din 23.07.2026 (modificarea Normei 22/2021).
+- 10 capitole, 17 anexe. Intră în vigoare la publicarea în M.Of., Partea I, și abrogă Norma 22/2021 (art. 65).
+- Capitole: V „Relația cu clientul și consultanța” (art. 27–32); VI „Distribuția prin mijloace electronice” (art. 33–39); VII modificarea, suspendarea, încetarea (art. 40–43); VIII activitatea transfrontalieră (art. 44–55); IX raportare, supraveghere, cooperare (art. 56 și urm.).
+- Text: https://asfromania.ro/uploads/articole/attachments/6b23b51c71be2468985973.pdf
+- Referat: https://asfromania.ro/uploads/articole/attachments/6b23b51ca21c7755056121.pdf
+
+2.1 Categorii de distribuitori
+- Agent exclusiv: un singur asigurător sau un singur MGA.
+- Multiagent: intermediar secundar, persoană fizică sau juridică, care distribuie produsele mai multor societăți, în numele și sub răspunderea lor sau a unui MGA (art. 2 alin. 1 pct. 18).
+- Agentul afiliat dispare. Agenții afiliați persoane juridice devin multiagenți la T și respectă art. 24 până la 01.02.2027 (art. 64 alin. 1).
+- Băncile și firmele de investiții sunt intermediari principali (art. 3 alin. 1 lit. b–c), care acționează pentru client (art. 2 alin. 6); când distribuie ca intermediari secundari sunt încadrate ca multiagenți (art. 3 alin. 3).
+- Agent general de management (MGA): intermediar principal, persoană juridică română, autorizat ASF; acționează pentru unul sau mai mulți asigurători din România sau din alt stat membru, pe bază de mandat scris (art. 2 alin. 1 pct. 3). E mandatat pentru cel puțin una dintre: a) acceptarea riscurilor și încheierea contractelor în limitele claselor, plafoanelor și criteriilor din mandat, fără aprobare pentru fiecare risc; b) cel puțin două activități externalizate: consultanță tarifară, administrarea portofoliului, încasarea și restituirea primelor, gestionarea daunelor și plata indemnizațiilor (art. 23 alin. 3). Riscul de asigurare nu se transferă la MGA (alin. 6). Intermediarii din alte state membre care fac aceste activități în regim transfrontalier nu sunt autorizați de ASF ca MGA (alin. 8). Distribuie prin rețea proprie de agenți exclusivi, multiagenți și agenți auxiliari. ASF decide autorizarea în 120 de zile (art. 5). Notifică ASF în 5 zile mandatul primit (art. 11 alin. 24).
+- MGA separă distribuția de serviciile externalizate și remunerațiile lor; nu subcontractează serviciile externalizate către propria rețea (art. 23 alin. 7). Asigurătorul desemnează câte un MGA pentru fiecare rețea, dar poate folosi MGA diferiți pe rețele sau linii de produse (alin. 9). Asigurătorii rămân responsabili pentru cerințele de externalizare, inclusiv Reg. delegat (UE) 2015/35 (alin. 16). MGA informează clientul despre asigurător și statul membru de origine și publică lista asigurătorilor pentru care lucrează (art. 28 alin. 3–5).
+
+2.2 Multiagentul (art. 24)
+- Maximum 5 asigurători, direct sau prin MGA (alin. 1). Din 01.01.2030, fără limită.
+- Instituțiile de credit și firmele de investiții colaborează cu un număr nelimitat de societăți (alin. 2).
+- RCA: un singur asigurător până la 31.12.2029; din 01.01.2030 fără limită (alin. 3); băncile și firmele de investiții sunt exceptate (alin. 4).
+- Neclar: dacă un asigurător accesat prin MGA intră în plafonul de 5.
+- Produse care acoperă aceleași riscuri: permise, cu evitarea conflictelor de interese (alin. 1). Responsabil cu conformitatea, conflictele și supravegherea mandatelor; politici pentru mandate multiple (alin. 6–7).
+- Contractele nu pot condiționa remunerația de cota de portofoliu alocată unui asigurător (alin. 8).
+- Același produs nu se distribuie pentru același asigurător pe două căi, direct și prin MGA; raportul contractual se stabilește înainte de distribuție (alin. 9).
+- ASF a renunțat la acordul expres al tuturor asigurătorilor pentru produse pe aceleași riscuri.
+
+2.3 Obligațiile societății de asigurare
+| Arie | Cerință | Articol |
+| Multiagenți | Verificarea cerințelor, dosar ASF cu declarația conducerii, înregistrare după aviz | art. 10, 15 |
+| Registre | RA, RIS, persoană de coordonare, lista intermediarilor exceptați, radieri, actualizare imediată; proceduri de înregistrare a intermediarilor secundari și de verificare a angajaților | art. 11, 13, 16 alin. 9 |
+| Stabilitate intermediari | Politici privind fondurile proprii pozitive și virarea primelor | art. 16 alin. 7 |
+| Politici | Aprobarea produselor, conflicte, remunerare, stimulente, adecvare, litigii, protecția consumatorilor | art. 16 alin. 10 |
+| Canal intern de raportare | Independent, autonom | art. 16 alin. 13–14 |
+| Remunerare personal | Distribuitorul nu își remunerează și nu își evaluează personalul propriu diferit în funcție de asigurător | art. 16 alin. 17 |
+| Guvernanță | Indicatori de conduită, praguri de alertă, monitorizare post-vânzare, revizuire, documentare | art. 18–20 |
+| Creatori | Piață-țintă, testare, monitorizare | art. 18 alin. 11 |
+| Delegare | Nu exonerează societatea | art. 18 alin. 14 |
+| Cultură și formare | Instruire periodică; criterii de conduită în remunerare | art. 21 |
+| MGA | Un MGA pe rețea; externalizarea rămâne la asigurător | art. 23 alin. 9, 16 |
+| Co-creare | Produse cu intermediari principali: notificare și aviz ASF (anexa 4) | art. 25–26 |
+| Informare | PID / KID / anexa 13 pe site; font minim 10 | art. 27 |
+| Analiza nevoilor | Înaintea produselor; situație familială, financiară, obiective; exemplar client | art. 29 |
+| Proiecție IBIP | Semnată de ambele părți, două exemplare; suma redusă, costuri, scenarii 0%, pesimist, optimist; mențiunea că evoluția nu e garantată | art. 30 |
+| Consultanță | Fără renunțare la IBIP, viață cu economisire, produse desemnate; 600 EUR doar la cele desemnate | art. 31 |
+| Reînnoire automată | Informare înainte, inclusiv prima +10% | art. 32 |
+| Online | Anexa 14; notificare ASF în 15 zile lucrătoare; CAEN 6210; asigurătorul verifică soluțiile IT ale intermediarilor secundari și le avizează pe ale celor principali; confirmări înainte de emitere; ofertele comparative, când se fac, includ elementele din anexa 14 lit. D | art. 33–39 |
+| Acces IT distribuitori | Politică publicată, criterii obiective, documentație, mediu de test, refuz motivat în scris, notificarea schimbărilor, fără furnizor unic, monitorizare, anexa 17; fără obligație de a contracta | art. 38 |
+| Raportare | Anexele 11 (angajați proprii, online) și 12 (categorii de intermediari); trimestrial, până în ultima zi a lunii următoare; lista anuală a intermediarilor exceptați, odată cu situațiile financiare | art. 57, 59 |
+Termen general pentru societăți: obligațiile de mai sus se aplică de la T; excepții: art. 38 (12 luni), IT din cap. VI (30.06.2027), raportarea (6 luni). Cele 6 luni din art. 64 alin. 10 privesc intermediarii.
+Nota de acoperire a brokerului: maximum 30 de zile calendaristice, fără prelungire tacită (art. 2 pct. 19). Simplificări semnalate de presă (neoficial): brokerii nu mai cer oferte RCA de la toți asigurătorii; dispare codul unic pe oferte.
+
+2.4 Dispoziții tranzitorii (art. 64) și finale (art. 65); T = data publicării în M.Of.
+| Termen | Obligație | Articol |
+| T | Intrare în vigoare; abrogarea Normei 22/2021 | art. 65 |
+| T | Agenții afiliați devin automat multiagenți, fără aviz și taxă; trebuie să respecte art. 24 | art. 64 alin. 1 |
+| T | Formulele noi de identificare în toate documentele noi, inclusiv corespondența | art. 64 alin. 8 |
+| T | „Agent afiliat” din contracte, formulare, evidențe se citește „multiagent” | art. 64 alin. 9 |
+| 01.02.2027 | Foștii agenți afiliați, reclasificați la T, respectă condițiile art. 24 | art. 64 alin. 1 |
+| T+3 luni | Viitorii multiagenți notifică primul asigurător sau MGA, care depune dosarul la ASF; entitățile de tip MGA notifică ASF | art. 64 alin. 11–13 |
+| T+6 luni | Agenții aleg exclusiv sau multiagent (implicit exclusiv); intermediarii își adaptează documentele; raportări noi | art. 64 alin. 2–5, 10, 18 |
+| 30.06.2027 | Sisteme IT adaptate cap. VI (art. 33–39, inclusiv art. 38) | art. 64 alin. 15 |
+| T+12 luni | Politici, proceduri, contracte la art. 38; MGA neautorizate încetează | art. 64 alin. 14, 16 |
+| 31.12.2029 | Ultima zi a limitei RCA pentru multiagenți | art. 24 |
+Până la aviz și înregistrare, agenții rămân în categoria actuală (art. 64 alin. 12). Cererile în curs rămân sub regulile de la depunere (alin. 17).
+
+3. ASIGURĂTOR DE VIAȚĂ CU UNIT-LINKED ȘI INDEX-LINKED
+- Canal bancar: băncile sunt intermediari principali sau, când vând ca agenți ai asigurătorului, multiagenți fără plafon de 5 asigurători (art. 3 alin. 3, art. 24 alin. 2); exclusivitatea nu mai e susținută de regulă. În contractele multiagent, revizuiți bonusurile legate de cota de portofoliu (art. 24 alin. 8). Angajații băncii nu sunt remunerați diferit în funcție de asigurător (art. 16 alin. 17). Clientul poate întreba dacă remunerarea diferă între asigurători (art. 28 alin. 6).
+- Consultanță: obligatorie și fără renunțare la UL și IL, inclusiv online (art. 31 alin. 2 lit. a–b; art. 36 alin. 1).
+- Proiecție: suma asigurată, prime, valoarea contului sau participarea la profit, valoarea de răscumpărare, suma redusă, costuri, scenarii 0%, pesimist, optimist, mențiunea că evoluția nu e garantată (art. 30 alin. 3); comunicări periodice, inclusiv anual despre bonusuri și participare (alin. 4).
+- KID PRIIPs ca document-cheie (art. 27 alin. 3 lit. b).
+- Indicatori de guvernanță: petiții, rata comisioanelor, performanța investițiilor, rata de răscumpărare, rata renunțărilor, rata anulărilor (art. 18 alin. 8 lit. b); valoare raportat la preț (alin. 7 lit. a).
+- Regulile despre stimulente pentru IBIP rămân cele din Reg. delegat (UE) 2017/2359 (art. 19 alin. 5).
+
+4. IMPACT IT LA REÎNCADRAREA AGENȚILOR AFILIAȚI
+| Sistem | Schimbare | Când |
+| Date despre distribuitori | Categorie nouă cu dată de efect și istoric | T |
+| Generarea documentelor | Formula obligatorie de identificare | T |
+| Interfețe cu băncile | Câmpuri de categorie, texte de informare, testare comună | T |
+| Reguli produs–canal | Plafonul de 5 pentru multiagenți non-bancari; câmp de declarație a mandatelor | 01.02.2027 pentru foștii afiliați |
+| Comisioane | Grile remapate pe perioade, fără legătură cu cota de portofoliu | 01.02.2027 |
+| Raportare ASF | Categorii noi, trimestru de tranziție împărțit | T+6 |
+| Guvernanță și petiții | Piață-țintă și monitorizare pe noua categorie de canal | T+6 |
+Neclar: cine actualizează RA/RIS și dacă se schimbă codurile de înregistrare.
+
+5. NIVELUL UE (21.12.2026)
+- Directiva Omnibus RIS (procedura 2023/0167(COD); modifică IDD, MiFID II, Solvabilitate II, UCITS, AIFMD): acord politic 18.12.2025; COREPER 05.06.2026; ECON 23.06.2026; respinsă în plenul PE pe 12.11.2026 (300 contra, 286 pentru, 23 abțineri). Prima lectură rămâne deschisă. Conținut suspendat: value for money pentru IBIP, stimulente cu beneficiu tangibil, marketing, consultanță simplificată.
+- Regulamentul de modificare PRIIPs: aprobat de PE pe 12.11.2026 (311–261); urmează Consiliul și Jurnalul Oficial; intrare în vigoare la 20 de zile de la publicare; majoritatea modificărilor KID la circa 30 de luni (estimare: mijlocul lui 2029).
+- EIOPA: al treilea raport IDD (30.03.2026); metodologie value for money revizuită (06.07.2026, EIOPA-BoS-26-304); Call for Advice al Comisiei privind actele delegate IDD (30.07.2026, termen 01.10.2027); consultare privind supravegherea vânzării IBIP (08.10.2026, termen 04.01.2027, fără cerințe noi).
+
+6. PUNCTE DESCHISE
+1. Cine actualizează RA/RIS la reclasificare și dacă se schimbă codurile.
+2. Dacă asigurătorii accesați prin MGA intră în plafonul de 5.
+3. Lipsa unei perioade de tranziție pentru politicile societăților (de cerut la ASF în consultare).
+4. Soarta directivei RIS.
+
+7. SURSE
+Oficiale RO: proiect și referat (link-uri la secțiunea 2); Norma 22/2021: https://asfromania.ro/uploads/articole/attachments/6584557ec8b7b914323299.pdf ; Legea 236/2018: https://asfromania.ro/uploads/articole/attachments/65841a445fa25075434013.pdf ; Norma 23/2021: https://asfromania.ro/uploads/articole/attachments/65845562cc3e8425488167.pdf
+Oficiale UE: IDD https://eur-lex.europa.eu/eli/dir/2016/97/oj ; Legislative Train RIS https://www.europarl.europa.eu/legislative-train/package-retail-investment-package/file-retail-investment-strategy ; EIOPA raport IDD https://www.eiopa.europa.eu/publications/third-idd-application-report_en ; EIOPA consultare IBIP https://www.eiopa.europa.eu/consultations/consultation-draft-supervisory-statement-ibip-sales-processes_en
+Neoficiale (de marcat ca atare): 1asig.ro (17.12.2026), Economica.net (29.07.2026), Juridice.ro (sept. 2026), CMS (19.12.2025), A&O Shearman (13.11.2026), Lexology (nov. 2026).
