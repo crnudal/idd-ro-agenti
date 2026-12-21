@@ -21,14 +21,65 @@ Agenți AI și documente de lucru pentru aplicarea noii norme ASF privind distri
 - **Bănci:** sunt intermediari principali sau, când vând ca agenți ai asigurătorului, multiagenți fără plafon de 5 asigurători.
 - **Nivelul UE:** directiva Omnibus RIS, care ar fi modificat IDD, a fost respinsă de Parlamentul European pe 12.11.2026; regulamentul PRIIPs (KID nou) a fost aprobat de PE.
 
-## Instalarea agenților în Copilot Chat (Basic)
+## Configurarea în Microsoft 365 Copilot (aplicația desktop, Copilot Chat Basic)
 
-1. Deschideți Microsoft 365 Copilot > **New agent** > **Skip to configure**.
-2. Copiați numele, descrierea, instrucțiunile și cele 4 site-uri din `agenti/copilot-basic/Configurare_agenti.txt` și fișierele A1–A3.
-3. Porniți interpretorul de cod; opriți căutarea pe toate site-urile.
-4. Rulați testele din `Teste_agenti.txt`.
+Cei trei agenți se creează manual, fiecare în aproximativ 5 minute. Aveți nevoie doar de contul de serviciu cu Copilot Chat; nu e nevoie de licența Microsoft 365 Copilot.
 
-În Copilot Chat (Basic) fișierele nu pot fi încărcate ca cunoștințe permanente ale agentului, așa că `Pachet_cunostinte_IDD.txt` se atașează în conversație când e nevoie de detalii.
+### Înainte de a începe
+
+1. Descărcați repository-ul: **Code → Download ZIP**, apoi dezarhivați. Fișierele de care aveți nevoie sunt în `agenti/copilot-basic/`.
+2. Deschideți aplicația **Microsoft 365 Copilot** pe desktop și autentificați-vă cu contul de serviciu. Dacă sus apare comutatorul **Work / Web**, alegeți **Work**.
+3. Verificați că în panoul din stânga, la **Agents**, apare **New agent** (sau **Create agent**).
+   - Dacă nu apare în aplicația desktop, creați agenții din browser, la [m365.cloud.microsoft/chat](https://m365.cloud.microsoft/chat), sau din Teams. Microsoft listează oficial ca locuri de creare microsoft365.com/chat, office.com/chat și Teams. Agenții creați acolo apar apoi în lista **Agents**, inclusiv în aplicația desktop.
+   - Dacă nu apare nicăieri, agenții sunt dezactivați la nivelul organizației; doar administratorul îi poate activa.
+
+### Pașii pentru fiecare agent
+
+Repetați pașii de trei ori, câte o dată pentru fiecare rând din tabel:
+
+| Agent (Name) | Fișierul de instrucțiuni | Teste |
+| --- | --- | --- |
+| IDD-RO Ghid și calendar | `A1_IDD_RO_Ghid_instructiuni.txt` | T1–T4, T13 |
+| IDD Viață UL-IL | `A2_IDD_Viata_UL_IL_instructiuni.txt` | T5–T8, T14 |
+| IDD Analiză decalaj | `A3_IDD_Analiza_decalaj_instructiuni.txt` | T9–T12 |
+
+1. Alegeți **New agent**, apoi **Skip to configure** (sau tab-ul **Configure**). Nu folosiți tab-ul **Describe**: Copilot ar rescrie instrucțiunile.
+2. **Name** și **Description**: copiați-le din `Configurare_agenti.txt`, de la agentul respectiv. Limitele sunt 30 și 1.000 de caractere; textele din fișier le respectă.
+3. **Model**: lăsați **Auto**.
+4. **Instructions**: deschideți fișierul A1, A2 sau A3 în Notepad, **Ctrl+A**, **Ctrl+C**, apoi lipiți în câmp. Fiecare fișier are sub 7.300 de caractere (limita e 8.000). Verificați că ultimul paragraf lipit este cel care începe cu „VERIFICARE CONTEXT”; dacă lipsește, textul a fost tăiat.
+5. **Knowledge**: la **Enter URL** adăugați, pe rând, cu **Enter** după fiecare:
+   - `https://asfromania.ro`
+   - `https://eur-lex.europa.eu`
+   - `https://www.eiopa.europa.eu`
+   - `https://www.europarl.europa.eu`
+
+   Apoi opriți **Search all websites** și porniți **Only use specified sources**. Nu încărcați fișiere aici: în Copilot Chat (Basic) fișierele ca surse permanente cer facturare contorizată.
+6. **Capabilities**: porniți **Create documents, charts, and code** (interpretorul de cod, folosit pentru calculul termenelor). Lăsați **Create images** oprit.
+7. **Starter prompts**: adăugați cele 4 întrebări de pornire din `Configurare_agenti.txt`.
+8. Testați în tab-ul **Try it** cu întrebările agentului din `Teste_agenti.txt`. Fiecare răspuns trebuie să citeze articolul și să se încheie cu paragraful „Verificare context”.
+9. Apăsați **Create**. Agentul apare în panoul din stânga, la **Agents**.
+
+### Folosirea zilnică
+
+- Alegeți agentul din panoul **Agents** și puneți întrebarea.
+- Pentru tabele complete, termene și surse, atașați `Pachet_cunostinte_IDD.txt` la începutul conversației. Atașamentul nu se păstrează între conversații, deci se atașează din nou de fiecare dată.
+- Pentru analiza de decalaj, atașați documentul intern în conversația cu **IDD Analiză decalaj**. Respectați regulile interne înainte de a atașa documente confidențiale.
+- Citiți paragraful final „Verificare context”. Dacă scrie „Iterație nouă: Da”, faceți ce cere: atașați fișierul, dați data publicării T sau actualizați agentul.
+
+### Probleme frecvente
+
+| Problemă | Ce faceți |
+| --- | --- |
+| Nu apare **New agent** | Creați agenții din browser sau din Teams; dacă nu apare nici acolo, cereți administratorului să activeze agenții |
+| Un URL nu e acceptat | Adresele trebuie să aibă cel mult două niveluri și fără parametri după `?`, maximum 4; cele de mai sus respectă regulile |
+| Răspunsul nu citează articolul sau inventează detalii | Atașați `Pachet_cunostinte_IDD.txt` și repetați întrebarea |
+| Răspunsurile diferă de la o zi la alta | În Basic accesul la model e standard, nu prioritar; repetați întrebarea sau testați în afara orelor aglomerate |
+
+### Actualizarea agenților
+
+Când norma apare în Monitorul Oficial sau când repository-ul primește o versiune nouă, deschideți fiecare agent în modul de editare, înlocuiți textul din **Instructions** cu fișierul nou, salvați și repetați testele.
+
+Surse Microsoft: [Agent Builder](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder), [Build agents](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents), [Add knowledge sources](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-add-knowledge).
 
 ## Documentele oficiale
 

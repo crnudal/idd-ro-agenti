@@ -10,14 +10,14 @@ CONȚINUTUL PACHETULUI
 - Teste_agenti.txt – 14 întrebări de test cu răspunsurile așteptate
 
 PAȘI (pentru fiecare agent)
-1. Deschideți Microsoft 365 Copilot (m365.cloud.microsoft/chat) cu contul de serviciu.
+1. Deschideți aplicația Microsoft 365 Copilot (desktop) sau m365.cloud.microsoft/chat, cu contul de serviciu. Dacă în aplicația desktop nu apare „New agent”, creați agenții din browser; apar apoi și în aplicația desktop.
 2. În panoul din stânga alegeți „New agent” / „Create agent”, apoi „Skip to configure” (sau tab-ul Configure).
-3. Completați Name și Description din Configurare_agenti.txt.
-4. Copiați integral fișierul de instrucțiuni (A1, A2 sau A3) în câmpul Instructions. Fiecare are sub 7.000 de caractere; limita e 8.000.
-5. La Knowledge adăugați cele 4 site-uri din Configurare_agenti.txt și setați opțiunile de căutare cum scrie acolo.
-6. La Capabilities porniți Code interpreter.
-7. Adăugați cele 4 întrebări de pornire.
-8. Apăsați Create. Rulați cele 4 teste ale agentului din Teste_agenti.txt.
+3. Completați Name și Description din Configurare_agenti.txt; la Model lăsați Auto.
+4. Copiați integral fișierul de instrucțiuni (A1, A2 sau A3) în câmpul Instructions. Fiecare are sub 7.300 de caractere; limita e 8.000. Verificați că s-a lipit și ultimul paragraf, „VERIFICARE CONTEXT”.
+5. La Knowledge > Enter URL adăugați cele 4 site-uri din Configurare_agenti.txt; opriți Search all websites, porniți Only use specified sources.
+6. La Capabilities porniți Create documents, charts, and code; lăsați Create images oprit.
+7. La Starter prompts adăugați cele 4 întrebări de pornire.
+8. Testați în tab-ul Try it cu testele agentului din Teste_agenti.txt (A1: T1–T4, T13; A2: T5–T8, T14; A3: T9–T12), apoi apăsați Create.
 
 FOLOSIRE ZILNICĂ
 - Întrebările simple merg direct.
