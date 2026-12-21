@@ -12,7 +12,6 @@ Agenți AI și documente de lucru pentru aplicarea noii norme ASF privind distri
 | [agenti/portabil](agenti/portabil) | Un singur agent, cu toată baza de cunoștințe, ca system prompt pentru modele fără limită strictă de instrucțiuni. |
 | [documente/audit](documente/audit) | Auditul IDD (modificări, obligații pentru asigurători, termene, impact IT), auditul de proiectare a agenților pentru Copilot Chat (Basic) și [verificarea agenților față de textul documentelor](documente/audit/Verificare_agenti_vs_documente.md). |
 | [documente/oficiale](documente/oficiale) | 13 PDF-uri oficiale (proiectul ASF din 17.12.2026, actele UE, documentele Consiliului, Comisiei și EIOPA) și registrul celor 24 de documente, cu link-uri la sursă. |
-| [scripts](scripts) | `descarca_documente.py` descarcă în `documente/oficiale/` documentele care lipsesc (implicit nu suprascrie fișierele existente). |
 
 ## Pe scurt
 
@@ -33,13 +32,9 @@ Agenți AI și documente de lucru pentru aplicarea noii norme ASF privind distri
 
 ## Documentele oficiale
 
-13 PDF-uri sunt incluse în `documente/oficiale/` și au fost citite integral la verificarea din 21.12.2026. Celelalte 11 (în principal documentele ASF în vigoare) se descarcă de la sursă:
+13 PDF-uri sunt incluse în `documente/oficiale/` și au fost citite integral la verificarea din 21.12.2026. Celelalte 11 (în principal documentele ASF în vigoare) se descarcă direct de la sursă, din link-urile din [REGISTRU.md](documente/oficiale/REGISTRU.md).
 
-```
-python3 scripts/descarca_documente.py
-```
-
-Documentele aparțin emitenților lor și sunt listate cu sursa în [REGISTRU.md](documente/oficiale/REGISTRU.md); verificați versiunea curentă pe site-ul oficial. Dacă un site cere o verificare în browser, descărcați documentul manual de la adresa din registru.
+Documentele aparțin emitenților lor; verificați versiunea curentă pe site-ul oficial.
 
 ## Actualizare
 

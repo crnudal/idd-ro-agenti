@@ -21,13 +21,13 @@ Auditul acoperă tot ce s-a publicat până la 20.12.2026 despre modificarea nor
 
 - **Surse oficiale:** ASF, Parlamentul European, Consiliul UE, Comisia Europeană, EUR-Lex, EIOPA.
 - **Surse neoficiale:** presă de specialitate (1asig, Economica, Profit, Business24, Juridice.ro), case de avocatură și consultanți (CMS, A&O Shearman, Loyens & Loeff, William Fry, Matheson), asociații (ABBL) și publicații UE (RankiaPro, Versicherungsbote, MLex).
-- **Documente oficiale:** lista completă, cu link-uri, este în [documente/oficiale/REGISTRU.md](../oficiale/REGISTRU.md). 13 PDF-uri sunt incluse în [documente/oficiale](../oficiale), iar scriptul [scripts/descarca_documente.py](../../scripts/descarca_documente.py) le descarcă pe celelalte 11.
+- **Documente oficiale:** lista completă, cu link-uri, este în [documente/oficiale/REGISTRU.md](../oficiale/REGISTRU.md). 13 PDF-uri sunt incluse în [documente/oficiale](../oficiale); celelalte 11 se descarcă din link-urile din registru.
 - **Verificare:** afirmațiile agenților au fost comparate cu textul celor 13 PDF-uri; rezultatul este în [Verificare_agenti_vs_documente.md](Verificare_agenti_vs_documente.md).
 - **Limite:** proiectul ASF din decembrie a fost citit prin extragere de text; numerotarea articolelor poate diferi în forma finală. Unde un detaliu vine doar din presă, este marcat ca atare.
 
 ## Registrul documentelor oficiale
 
-Documentul central este proiectul ASF din 17.12.2026; restul arată cadrul în vigoare, istoricul modificărilor și direcția UE. Coloana „Fișier” dă numele sub care scriptul scripts/descarca_documente.py salvează documentul în documente/oficiale.
+Documentul central este proiectul ASF din 17.12.2026; restul arată cadrul în vigoare, istoricul modificărilor și direcția UE. Coloana „Fișier” dă numele documentului în folderul documente/oficiale; cele care nu sunt incluse se descarcă din link-ul de la sursă.
 
 ### România
 

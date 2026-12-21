@@ -78,19 +78,19 @@ Aceste afirmații rămân în agenți cu sursa lor web sau de presă:
 
 ## Documente lipsă din arhivă
 
-Se descarcă de la sursă cu `python3 scripts/descarca_documente.py`:
+Se descarcă de la sursă, din link-urile de mai jos (aceleași ca în [REGISTRU.md](../oficiale/REGISTRU.md)):
 
-1. ASF_2026-12_Referat_aprobare_Proiect_Norma_distributie.pdf
-2. ASF_2026-07_Proiect_modificare_Norma_22-2021_multiagent_MGA.pdf
-3. ASF_2026-07_Referat_aprobare_modificare_Norma_22-2021.pdf
-4. ASF_2025-12_Proiect_Norma_28-2025_sucursale_OCDE.pdf
-5. ASF_2025-12_Referat_Norma_28-2025_sucursale_OCDE.pdf
-6. ASF_Norma_22-2021_distributia_de_asigurari_consolidata.pdf
-7. Legea_236-2018_distributia_de_asigurari_consolidata.pdf
-8. ASF_Norma_23-2021_pregatire_profesionala_distribuitori.pdf
-9. ASF_Norma_19-2018_abrogata_consolidata_istoric.pdf
-10. Consiliu_WK-7356-2026_texte_Omnibus_si_PRIIPs.pdf
-11. Consiliu_WK-15847-2025_nonpaper_Comisie_VfM_IBIP.pdf
+1. [ASF_2026-12_Referat_aprobare_Proiect_Norma_distributie.pdf](https://asfromania.ro/uploads/articole/attachments/6b23b51ca21c7755056121.pdf)
+2. [ASF_2026-07_Proiect_modificare_Norma_22-2021_multiagent_MGA.pdf](https://asfromania.ro/uploads/articole/attachments/6a62098e95a68447900439.pdf)
+3. [ASF_2026-07_Referat_aprobare_modificare_Norma_22-2021.pdf](https://asfromania.ro/uploads/articole/attachments/6a62098ded92e374430076.pdf)
+4. [ASF_2025-12_Proiect_Norma_28-2025_sucursale_OCDE.pdf](https://asfromania.ro/uploads/articole/attachments/6942c8d0a0dd7562363596.pdf)
+5. [ASF_2025-12_Referat_Norma_28-2025_sucursale_OCDE.pdf](https://asfromania.ro/uploads/articole/attachments/6942c8d0d864b773925514.pdf)
+6. [ASF_Norma_22-2021_distributia_de_asigurari_consolidata.pdf](https://asfromania.ro/uploads/articole/attachments/6584557ec8b7b914323299.pdf)
+7. [Legea_236-2018_distributia_de_asigurari_consolidata.pdf](https://asfromania.ro/uploads/articole/attachments/65841a445fa25075434013.pdf)
+8. [ASF_Norma_23-2021_pregatire_profesionala_distribuitori.pdf](https://asfromania.ro/uploads/articole/attachments/65845562cc3e8425488167.pdf)
+9. [ASF_Norma_19-2018_abrogata_consolidata_istoric.pdf](https://asfromania.ro/uploads/articole/attachments/60890d2703572049615670.pdf)
+10. [Consiliu_WK-7356-2026_texte_Omnibus_si_PRIIPs.pdf](https://data.consilium.europa.eu/doc/document/WK-7356-2026-COR-1/en/pdf)
+11. [Consiliu_WK-15847-2025_nonpaper_Comisie_VfM_IBIP.pdf](https://data.consilium.europa.eu/doc/document/WK-15847-2025-INIT/en/pdf)
 
 ## Observații despre fișiere
 
