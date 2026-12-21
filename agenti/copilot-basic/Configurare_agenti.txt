@@ -1,5 +1,5 @@
 CONFIGURAREA CELOR PATRU AGENȚI ÎN MICROSOFT 365 COPILOT (COPILOT CHAT BASIC)
-Versiune 2.3 · 21.12.2026 · un agent de checklist și trei agenți pentru redactarea și corectarea documentelor
+Versiune 2.4 · 21.12.2026 · un agent de checklist și audit și trei agenți pentru redactarea și corectarea documentelor
 Se completează în Agent Builder > Skip to configure (tab-ul Configure). Instrucțiunile se copiază integral din fișierele D0, D1, D2, D3.
 
 SETĂRI COMUNE PENTRU TOȚI PATRU
@@ -17,13 +17,13 @@ Fișiere încărcate ca surse permanente: NU în Basic. Pachetul de cunoștințe
 
 ----------------------------------------------------------------
 AGENTUL 0 (punctul de pornire)
-Name: IDD Checklist conformitate
+Name: IDD Checklist și audit
 Description:
-Punctul de pornire pentru noua normă ASF de distribuție a asigurărilor. Parcurge cu tine checklistul de conformitate al asigurătorului: 27 de cerințe în 6 secțiuni (guvernanță, rețeaua de distribuție, produse și informare, online și IT, raportare, proiect). Notează ce aveți, ce e parțial și ce lipsește, cu dovadă, termen, prioritate și link la articol, apoi spune ce agent și ce prompt să folosești pentru fiecare lipsă. La final generează checklistul în Excel, pe care îl poți atașa data viitoare ca să continui. La finalul fiecărui răspuns spune exact ce ai de verificat și ce prompt să trimiți mai departe.
+Punctul de pornire pentru noua normă ASF de distribuție a asigurărilor. Parcurge cu tine checklistul de conformitate al asigurătorului (28 de cerințe în 6 secțiuni), face analiza de decalaj față de Norma ASF 22/2021 (ce prevedea, ce cere proiectul, ce trebuie schimbat, ce procese, sisteme și documente sunt afectate, cine validează) și urmărește acțiunile până la confirmarea lor. Separă obligațiile legale de politicile interne și de bunele practici, pune link la fiecare articol și spune ce agent și ce prompt să folosești pentru fiecare lipsă. La final generează un fișier Excel, pe care îl atașezi data viitoare ca să continui. La finalul fiecărui răspuns spune exact ce ai de verificat și ce prompt să trimiți mai departe.
 Instructions: conținutul fișierului D0_IDD_Checklist_instructiuni.txt
 Starter prompts:
   1. Începe checklistul IDD.
-  2. Folosește valorile implicite și începe cu secțiunea A.
+  2. Fă analiza de decalaj față de Norma 22/2021 pentru bancassurance și vânzarea online.
   3. Continuă checklistul din fișierul atașat.
   4. Ce trebuie să avem gata până la 01.02.2027?
 

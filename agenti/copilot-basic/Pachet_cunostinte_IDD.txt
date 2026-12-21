@@ -1,5 +1,5 @@
 PACHET DE CUNOȘTINȚE IDD – ROMÂNIA
-Versiune 2.3 · la zi la 21.12.2026 · de atașat în conversație cu oricare dintre agenții IDD când e nevoie de detalii
+Versiune 2.4 · la zi la 21.12.2026 · de atașat în conversație cu oricare dintre agenții IDD când e nevoie de detalii
 Statut: proiectul ASF din 17.12.2026 NU este în vigoare. Articolele citate sunt din proiect și se pot renumerota în forma finală.
 
 1. CADRUL ÎN VIGOARE
@@ -21,7 +21,7 @@ Statut: proiectul ASF din 17.12.2026 NU este în vigoare. Articolele citate sunt
 2.1 Categorii de distribuitori
 - Agent exclusiv: un singur asigurător sau un singur MGA.
 - Multiagent: intermediar secundar, persoană fizică sau juridică, care distribuie produsele mai multor societăți, în numele și sub răspunderea lor sau a unui MGA (art. 2 alin. 1 pct. 18).
-- Agentul afiliat dispare. Agenții afiliați persoane juridice devin multiagenți la T și respectă art. 24 până la 01.02.2027 (art. 64 alin. 1).
+- Agentul afiliat dispare. În Norma 22/2021, agentul afiliat era banca sau firma de investiții care lucra ca intermediar secundar și putea distribui produse concurente ale mai multor asigurători (N22 art. 2 și 3). Agenții afiliați devin multiagenți la T și respectă art. 24 până la 01.02.2027 (art. 64 alin. 1).
 - Băncile și firmele de investiții sunt intermediari principali (art. 3 alin. 1 lit. b–c), care acționează pentru client (art. 2 alin. 6); când distribuie ca intermediari secundari sunt încadrate ca multiagenți (art. 3 alin. 3).
 - Agent general de management (MGA): intermediar principal, persoană juridică română, autorizat ASF; acționează pentru unul sau mai mulți asigurători din România sau din alt stat membru, pe bază de mandat scris (art. 2 alin. 1 pct. 3). E mandatat pentru cel puțin una dintre: a) acceptarea riscurilor și încheierea contractelor în limitele claselor, plafoanelor și criteriilor din mandat, fără aprobare pentru fiecare risc; b) cel puțin două activități externalizate: consultanță tarifară, administrarea portofoliului, încasarea și restituirea primelor, gestionarea daunelor și plata indemnizațiilor (art. 23 alin. 3). Riscul de asigurare nu se transferă la MGA (alin. 6). Intermediarii din alte state membre care fac aceste activități în regim transfrontalier nu sunt autorizați de ASF ca MGA (alin. 8). Distribuie prin rețea proprie de agenți exclusivi, multiagenți și agenți auxiliari. ASF decide autorizarea în 120 de zile (art. 5). Notifică ASF în 5 zile mandatul primit (art. 11 alin. 24).
 - MGA separă distribuția de serviciile externalizate și remunerațiile lor; nu subcontractează serviciile externalizate către propria rețea (art. 23 alin. 7). Asigurătorul desemnează câte un MGA pentru fiecare rețea, dar poate folosi MGA diferiți pe rețele sau linii de produse (alin. 9). Asigurătorii rămân responsabili pentru cerințele de externalizare, inclusiv Reg. delegat (UE) 2015/35 (alin. 16). MGA informează clientul despre asigurător și statul membru de origine și publică lista asigurătorilor pentru care lucrează (art. 28 alin. 3–5).

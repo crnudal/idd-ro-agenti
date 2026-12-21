@@ -8,7 +8,7 @@ Agenți AI și documente de lucru pentru aplicarea noii norme ASF privind distri
 
 | Folder | Conținut |
 | --- | --- |
-| [agenti/copilot-basic](agenti/copilot-basic) | Patru agenți pentru Microsoft 365 Copilot Chat (Basic), fiecare sub limita de 8.000 de caractere: **IDD Checklist conformitate** (punctul de pornire), **IDD Redactare documente**, **IDD Revizuire documente**, **IDD Viață UL-IL documente**; configurare, pachet de cunoștințe, linkuri la articole, 17 teste. Versiunea 2.3. Începeți cu `00_CITESTE_INTAI.txt`. Agenții de întrebări din versiunea 1.2 sunt în ramura [v1.2](https://github.com/crnudal/idd-ro-agenti/tree/v1.2). |
+| [agenti/copilot-basic](agenti/copilot-basic) | Patru agenți pentru Microsoft 365 Copilot Chat (Basic), fiecare sub limita de 8.000 de caractere: **IDD Checklist și audit** (punctul de pornire), **IDD Redactare documente**, **IDD Revizuire documente**, **IDD Viață UL-IL documente**; configurare, pachet de cunoștințe, linkuri la articole, [analiza de decalaj față de Norma 22/2021](agenti/copilot-basic/Gap_N22-2021_vs_proiect_2026.txt), 19 teste. Versiunea 2.4. Începeți cu `00_CITESTE_INTAI.txt`. Agenții de întrebări din versiunea 1.2 sunt în ramura [v1.2](https://github.com/crnudal/idd-ro-agenti/tree/v1.2). |
 | [agenti/portabil](agenti/portabil) | Un singur agent, cu toată baza de cunoștințe, ca system prompt pentru modele fără limită strictă de instrucțiuni. |
 | [documente/audit](documente/audit) | Auditul IDD (modificări, obligații pentru asigurători, termene, impact IT), auditul de proiectare a agenților pentru Copilot Chat (Basic) și [verificarea agenților față de textul documentelor](documente/audit/Verificare_agenti_vs_documente.md). |
 | [documente/text](documente/text) | Textul proiectului ASF din 17.12.2026, pe capitole, în fișiere .txt de atașat în conversațiile cu agenții. |
@@ -40,7 +40,7 @@ Repetați pașii de patru ori, câte o dată pentru fiecare rând din tabel:
 
 | Agent (Name) | Fișierul de instrucțiuni | Teste |
 | --- | --- | --- |
-| IDD Checklist conformitate | `D0_IDD_Checklist_instructiuni.txt` | T15–T17 |
+| IDD Checklist și audit | `D0_IDD_Checklist_instructiuni.txt` | T15–T19 |
 | IDD Redactare documente | `D1_IDD_Redactare_instructiuni.txt` | T1–T4, T14 |
 | IDD Revizuire documente | `D2_IDD_Revizuire_instructiuni.txt` | T5–T8, T13 |
 | IDD Viață UL-IL documente | `D3_IDD_Viata_UL_IL_documente_instructiuni.txt` | T9–T12 |
@@ -76,12 +76,18 @@ Iterație: Continuă – mai sunt secțiuni
 Context: Suficient
 ```
 
-**Începeți cu checklistul** (agentul **IDD Checklist conformitate**). Parcurge cu voi 27 de cerințe, în 6 secțiuni: guvernanță, rețeaua de distribuție, produse și informare, online și IT, raportare, proiect.
+**Începeți cu checklistul și auditul** (agentul **IDD Checklist și audit**). Are trei moduri:
 
-1. „Începe checklistul IDD.” Răspundeți la cele 4 întrebări de context (canale, produse, MGA, data publicării) sau scrieți „Folosește valorile implicite.”
-2. Pentru fiecare secțiune răspundeți scurt, cu codurile: „C01 da: Politica de distribuție v4; C02 parțial: fără praguri; C03 nu.” Ce nu știți marcați „nu știu”.
-3. Agentul notează starea (Avem, Parțial, Lipsește, Nu se aplică, Necunoscut), dovada, termenul, prioritatea și linkul la articol. „Avem” fără un document numit rămâne „de confirmat”.
-4. „Consolidează checklistul.” vă dă tabelul complet și primele 5 acțiuni, fiecare cu agentul și promptul de folosit. „Generează fișierul Excel.” vă dă checklistul de descărcat.
+- **Checklist:** parcurge 28 de cerințe în 6 secțiuni (guvernanță, rețeaua de distribuție, produse și informare, online și IT, raportare, proiect) și notează ce aveți: Avem, Parțial, Lipsește, Nu se aplică sau Necunoscut, cu dovada, termenul, prioritatea și linkul la articol. „Avem” fără un document numit rămâne „de confirmat”.
+- **Audit (analiză de decalaj față de Norma 22/2021):** pentru fiecare cerință arată sursa, cerința explicată pe înțelesul afacerii, ce prevedea Norma 22/2021, ce trebuie schimbat, procesele, sistemele, documentele și controalele afectate, departamentul care validează, livrabilul și ambiguitățile pentru Juridic sau Conformitate. Separă obligațiile legale de politicile interne și de bunele practici. Pentru detalii pe articole atașați [Gap_N22-2021_vs_proiect_2026.txt](agenti/copilot-basic/Gap_N22-2021_vs_proiect_2026.txt).
+- **Acțiuni:** urmărește acțiunile cu responsabil, prioritate, ultima actualizare, pasul următor și stare. O acțiune devine „Finalizată – confirmat” doar când o confirmați explicit, cu dovada.
+
+Pașii:
+
+1. „Începe checklistul IDD.” Răspundeți la cele 4 întrebări de context sau scrieți „Folosește valorile implicite.”
+2. Pentru fiecare secțiune răspundeți scurt, cu codurile: „C01 da: Politica de distribuție v4; C02 parțial: fără praguri; C03 nu.”
+3. „Fă auditul pentru cerințele Parțial și Lipsește.”, cu fișierul de decalaj atașat.
+4. „Consolidează.” vă dă tabelul complet, primele 5 acțiuni, fiecare cu agentul și promptul de folosit, și lista ambiguităților. „Generează fișierul Excel.” vă dă foile Checklist, Audit și Acțiuni.
 5. Data viitoare atașați fișierul Excel și scrieți „Continuă checklistul din fișierul atașat.”
 
 **Cum primește agentul documentele.** Copilot nu are acces la calculator: nu poate deschide un folder sau o cale locală și nu caută singur fișiere. Agentul lucrează doar cu ce atașați în conversație, iar când are nevoie de textul normei vă spune exact ce fișier să atașați.
@@ -100,6 +106,7 @@ Context: Suficient
 | Documente pentru unit-linked și index-linked | `ASF_proiect_03_Cap_IV-V_art_22-32.txt` |
 | Notificări către agenți, termene | `ASF_proiect_06_Cap_IX-X_art_56-65.txt` |
 | Orice document, pentru rezumatul cerințelor | `agenti/copilot-basic/Pachet_cunostinte_IDD.txt` |
+| Analiza față de Norma 22/2021 | `agenti/copilot-basic/Gap_N22-2021_vs_proiect_2026.txt` |
 
 **Linkuri la articole.** Agenții pun link la fiecare articol citat, în text, în tabele și în constatări, în forma `[art. 38 alin. (2)](link)`:
 

@@ -1,5 +1,5 @@
 LINKURI LA ARTICOLE – NORMA IDD (ROMÂNIA ȘI UE)
-Versiune 2.3 · 21.12.2026 · de atașat în conversație când agentul trebuie să pună linkuri la articole
+Versiune 2.4 · 21.12.2026 · de atașat în conversație când agentul trebuie să pună linkuri la articole
 
 CUM SE FOLOSESC
 - Orice trimitere la un articol se scrie ca link: [art. 38 alin. (2)](URL).
